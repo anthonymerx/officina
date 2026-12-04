@@ -2799,9 +2799,50 @@
     },
     "tagline": "What time is it in Babylon? A clock for old calendars",
     "subjects": ["time", "astronomy"],
-    "languages": [],
-    "sources": [],
-    "note": "A modern instrument: it computes eleven calendars (Babylonian to Maya) and the Antikythera mechanism's cycles from published algorithms, and reads no single source text."
+    "languages": ["grc"],
+    "sources": [
+      {
+        "author": "Aristotle (attributed)",
+        "title": "Constitution of the Athenians",
+        "passage": "67.2–4 (the court water clocks)",
+        "language": "grc",
+        "place": {
+          "name": "Athens",
+          "region": "Greece and Asia Minor",
+          "lat": 37.9715,
+          "lon": 23.7257
+        },
+        "period": {
+          "start": -335,
+          "end": -322,
+          "circa": true
+        },
+        "note": "Read on the time-keepers page from Kenyon's 1920 text. The model pot is the Agora clepsydra P 2084, about 400 BCE (Young, Hesperia 1939)."
+      }
+    ],
+    "note": "The clock computes eleven calendars (Babylonian to Maya) and the Antikythera mechanism's cycles from published algorithms; its time-keepers page reads Constitution of the Athenians 67 beside a working model of the Agora water clock.",
+    "workshops": [
+      {
+        "id": "keepers",
+        "title": "The Athenian court water clock: stop the water for the law",
+        "url": "https://antonsoo.github.io/horologium/keepers.html",
+        "reviewUrl": "https://github.com/antonsoo/horologium#time-keepers-the-athenian-court-water-clock",
+        "searchTerms": [
+          "klepsydra",
+          "clepsydra",
+          "κλεψύδρα",
+          "water clock",
+          "Athenian court",
+          "Constitution of the Athenians",
+          "Agora",
+          "chous",
+          "Torricelli"
+        ],
+        "summary": "Pour a speech's water into a model of the Agora clepsydra, open its bronze tube and stop it while the clerk reads. The first of its two choes runs out in about 2 min 08 s, the second in 3 min 53 s.",
+        "thumbnail": "thumbs/horologium-keepers.webp"
+      }
+    ],
+    "searchTerms": ["water clock", "klepsydra"]
   },
   {
     "name": "gnomon",
