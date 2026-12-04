@@ -1,0 +1,136 @@
+/*
+ * Workshop kit tokens. A workshop themes itself by overriding these custom
+ * properties after importing this file: base values under
+ * ":root, [data-theme='light']", dark values under "[data-theme='dark']", and any
+ * theme it registers under "[data-theme='<id>']". Selectors match any element,
+ * so a swatch with data-theme="dark" shows dark colours on a light page.
+ * Put dark values inside "@media screen" as below, so printing stays light.
+ */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --kit-ground: #f4f5f2;
+  --kit-surface: #fcfcfa;
+  --kit-ink: #1f2526;
+  --kit-muted: #59625f;
+  --kit-rule: #c3c9c6;
+  --kit-accent: #2c5a85;
+  --kit-accent-ink: #ffffff;
+  --kit-positive: #2d6a3e;
+  --kit-warning: #8f5300;
+  --kit-focus: #1b5fc1;
+  --kit-shadow: 0 1px 2px rgb(0 0 0 / 0.08), 0 14px 36px rgb(0 0 0 / 0.16);
+  --kit-backdrop: rgb(20 24 26 / 0.18);
+}
+
+/* Screen only: a printed page keeps the light (paper) values whatever the theme. */
+@media screen {
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --kit-ground: #151a1b;
+    --kit-surface: #1d2324;
+    --kit-ink: #e6eae7;
+    --kit-muted: #a2aca9;
+    --kit-rule: #3b4545;
+    --kit-accent: #8fb6dc;
+    --kit-accent-ink: #10161a;
+    --kit-positive: #8cc79b;
+    --kit-warning: #e0b066;
+    --kit-focus: #8ec2ff;
+    --kit-shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 16px 40px rgb(0 0 0 / 0.5);
+    --kit-backdrop: rgb(0 0 0 / 0.4);
+  }
+}
+
+:root {
+  /* Spacing */
+  --kit-space-1: 0.25rem;
+  --kit-space-2: 0.5rem;
+  --kit-space-3: 0.75rem;
+  --kit-space-4: 1rem;
+  --kit-space-5: 1.5rem;
+  --kit-space-6: 2rem;
+  --kit-space-7: 3rem;
+  --kit-space-8: 4rem;
+  /* Type: a major-third scale on the root size */
+  --kit-root-size: 100%;
+  --kit-step--2: 0.72rem;
+  --kit-step--1: 0.85rem;
+  --kit-step-0: 1rem;
+  --kit-step-1: 1.25rem;
+  --kit-step-2: 1.563rem;
+  --kit-step-3: 1.953rem;
+  --kit-step-4: 2.441rem;
+  --kit-font-ui: inherit;
+  --kit-font-display: inherit;
+  --kit-text-scale: 1;
+  --kit-label-scale: 1;
+  /* Radii */
+  --kit-radius-s: 2px;
+  --kit-radius-m: 6px;
+  --kit-radius-l: 12px;
+  /* Motion */
+  --kit-duration-short: 120ms;
+  --kit-duration-medium: 220ms;
+  --kit-duration-long: 420ms;
+  --kit-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  font-size: calc(var(--kit-root-size) * var(--kit-text-scale));
+}
+
+/* Text size: four steps; the workshop's rem-based type follows the root. */
+:root[data-kit-text="0"] {
+  --kit-text-scale: 0.875;
+}
+:root[data-kit-text="2"] {
+  --kit-text-scale: 1.125;
+}
+:root[data-kit-text="3"] {
+  --kit-text-scale: 1.25;
+}
+/* Diagram labels: a multiplier the workshop applies to its SVG label sizes. */
+:root[data-kit-labels="0"] {
+  --kit-label-scale: 0.85;
+}
+:root[data-kit-labels="2"] {
+  --kit-label-scale: 1.2;
+}
+:root[data-kit-labels="3"] {
+  --kit-label-scale: 1.4;
+}
+
+/* Reduced motion: by the reader's choice in Settings, or the device's when they chose System. */
+:root[data-motion="reduced"] {
+  --kit-duration-short: 0ms;
+  --kit-duration-medium: 0ms;
+  --kit-duration-long: 0ms;
+  scroll-behavior: auto !important;
+}
+/* 0s, not the common 0.01ms: transition-property defaults to "all", so a tiny duration on
+   every element would turn each layout change into a transition, and script that changes a
+   class and measures at once would read the old size until the next frame. */
+:root[data-motion="reduced"] *,
+:root[data-motion="reduced"] *::before,
+:root[data-motion="reduced"] *::after {
+  animation-duration: 0s !important;
+  animation-delay: 0s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0s !important;
+  transition-delay: 0s !important;
+  scroll-behavior: auto !important;
+}
+
+/* Reading layers: mark elements with data-kit-layer="original|transliteration|translation". */
+:root[data-kit-hide~="original"] [data-kit-layer~="original"],
+:root[data-kit-hide~="transliteration"] [data-kit-layer~="transliteration"],
+:root[data-kit-hide~="translation"] [data-kit-layer~="translation"] {
+  display: none !important;
+}
+
+.kit-visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

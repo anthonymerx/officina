@@ -55,7 +55,9 @@
     "test:embater-measure": "node scripts/embater-measure-journeys.mjs",
     "test:grama": "node scripts/grama-listening-journeys.mjs",
     "test:pnigeus-timing": "node scripts/pnigeus-timing-journeys.mjs",
-    "test:akzent-inquiry": "node scripts/akzent-inquiry-journeys.mjs"
+    "test:akzent-inquiry": "node scripts/akzent-inquiry-journeys.mjs",
+    "kit:check": "node src/kit/kit-check.mjs",
+    "test:kit": "node src/kit/kit-browser-check.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",

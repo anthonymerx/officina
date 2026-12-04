@@ -152,10 +152,12 @@ test("themes remain usable when storage is unavailable", async ({ page }) => {
   });
   await page.emulateMedia({ colorScheme: "light" });
   await page.goto("./");
-  await page.getByRole("button", { name: "Switch to dark theme" }).click();
+  await page.getByRole("button", { name: "Settings" }).click();
+  await page.getByRole("radio", { name: "Dark" }).check();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
-  await page.getByRole("button", { name: "Switch to light theme" }).click();
+  await page.getByRole("radio", { name: "Light" }).check();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  await page.keyboard.press("Escape");
   await search(page).fill("traces");
   await expect(page.getByRole("status")).not.toContainText("Showing 0");
 });
@@ -175,7 +177,7 @@ for (const colorScheme of ["light", "dark"]) {
           const range = document.createRange();
           range.selectNodeContents(document.querySelector("h1"));
           const title = range.getBoundingClientRect();
-          const toggle = document.querySelector("#theme-toggle").getBoundingClientRect();
+          const toggle = document.querySelector(".kit-settings-button").getBoundingClientRect();
           return (
             title.left < toggle.right &&
             title.right > toggle.left &&
@@ -196,7 +198,7 @@ for (const colorScheme of ["light", "dark"]) {
       }
       // Full-page screenshots do not trigger every browser's lazy images. Scroll
       // through the actual cards and verify they decode before recording the page.
-      for (const image of await page.locator(".card:visible img").all()) {
+      for (const image of await page.locator(".card:visible img:visible").all()) {
         await image.scrollIntoViewIfNeeded();
         await expect.poll(() => image.evaluate((element) => element.naturalWidth)).toBeGreaterThan(0);
       }

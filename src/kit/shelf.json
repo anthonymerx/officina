@@ -1,0 +1,29 @@
+{
+  "officina": "https://antonsoo.github.io/officina/",
+  "self": {
+    "name": "officina",
+    "label": "Officina",
+    "description": "An index of open-source tools by Anthony Mercer.",
+    "url": "https://antonsoo.github.io/officina/"
+  },
+  "related": [
+    {
+      "name": "sammu",
+      "label": "Sammu",
+      "description": "Follow an Old Babylonian retuning procedure on nine strings. Retune by ear with isolated partials, hear overtones, learn Akkadian terms, and keep exact pitch histories from a Mesopotamian model.",
+      "url": "https://antonsoo.github.io/sammu/"
+    },
+    {
+      "name": "mcplint",
+      "label": "Mcplint",
+      "description": "Capture and compare actual MCP tool contracts: enum/type contradictions, dependency drift, token estimates, descriptions and hidden-instruction heuristics.",
+      "url": "https://antonsoo.github.io/mcplint/"
+    },
+    {
+      "name": "stutterscope",
+      "label": "Stutterscope",
+      "description": "Open native CapFrameX JSON or PresentMon 2.6 CSV, select a recording, and inspect frame-time gaps with CPU, GPU and latency source evidence.",
+      "url": "https://antonsoo.github.io/stutterscope/"
+    }
+  ]
+}

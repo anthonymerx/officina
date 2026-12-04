@@ -1,8 +1,14 @@
 import "./fonts/fonts.css";
+import "./kit/tokens.css";
+import "./kit/kit.css";
 import "./style.css";
 import { mountSelected } from "./selected";
 import type { Project, Workshop } from "./types";
 import { filterProjects, groupNames, matchingWorkshops, parseCatalogue } from "./catalogue";
+import { kitConfig } from "./kit.config";
+import { startSettings } from "./kit/dom";
+import { mountSettings } from "./kit/panel";
+import { storageKey } from "./kit/settings";
 
 const app = document.getElementById("app")!;
 
@@ -10,24 +16,16 @@ function esc(value: string): string {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 
-function currentTheme(): "light" | "dark" {
-  const attr = document.documentElement.getAttribute("data-theme");
-  if (attr === "light" || attr === "dark") return attr;
-  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-}
-
-function toggleTheme(): void {
-  const next = currentTheme() === "dark" ? "light" : "dark";
-  document.documentElement.setAttribute("data-theme", next);
+/** Carries a Light or Dark choice made with the old two-way button over to the kit's settings, once. */
+function migrateThemeChoice(): void {
   try {
-    localStorage.setItem("officina-theme", next);
+    const old = localStorage.getItem("officina-theme");
+    if ((old === "light" || old === "dark") && !localStorage.getItem(storageKey(kitConfig.workshop))) {
+      localStorage.setItem(storageKey(kitConfig.workshop), JSON.stringify({ theme: old }));
+    }
+    localStorage.removeItem("officina-theme");
   } catch {
-    /* private browsing - the toggle still works for this page view */
-  }
-  const btn = document.getElementById("theme-toggle");
-  if (btn) {
-    btn.textContent = next === "dark" ? "Light" : "Dark";
-    btn.setAttribute("aria-label", `Switch to ${next === "dark" ? "light" : "dark"} theme`);
+    /* storage unavailable: nothing to carry over */
   }
 }
 
@@ -289,7 +287,7 @@ async function main(): Promise<void> {
         <a href="#catalogue">Project index</a>
         <a href="https://github.com/antonsoo">GitHub ↗</a>
         <a href="https://praviel.com">PRAVIEL ↗</a>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to ${currentTheme() === "dark" ? "light" : "dark"} theme">${currentTheme() === "dark" ? "Light" : "Dark"}</button>
+        <div id="kit-settings"></div>
       </nav>
     </header>
     <main class="wrap">
@@ -306,7 +304,8 @@ async function main(): Promise<void> {
     </footer>
   `;
 
-  document.getElementById("theme-toggle")!.addEventListener("click", toggleTheme);
+  migrateThemeChoice();
+  mountSettings(document.getElementById("kit-settings")!, startSettings(kitConfig));
 
   await loadCatalogue(document.getElementById("catalogue")!);
 }

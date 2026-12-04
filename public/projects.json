@@ -2322,5 +2322,68 @@
       "finding": "Weekly 50% attempt starting on day 2: 9-day mean; day 7: 14 days. Checked against 134 rational models; calendar-time forecasts omitted.",
       "url": "https://github.com/antonsoo/am-i-unlucky/tree/7d3404163a60edec86ebbd179e1643bdd045785a/studies/next-batch"
     }
+  },
+  {
+    "name": "trivia",
+    "description": "Two evidence-linked trivia games: MINDMESH asks how well you read people and how sure you should be; The Human Edge tests the judgment behind strategy, learning, probability and money.",
+    "group": "Games",
+    "repoUrl": "https://github.com/antonsoo/trivia",
+    "demoUrl": "https://antonsoo.github.io/trivia/",
+    "thumbnail": "thumbs/trivia.webp",
+    "status": "published",
+    "searchTerms": [
+      "trivia",
+      "quiz",
+      "game",
+      "calibration",
+      "confidence",
+      "social intelligence",
+      "empathy",
+      "negotiation",
+      "game theory",
+      "probability",
+      "learning",
+      "cognitive bias",
+      "MINDMESH",
+      "Human Edge"
+    ],
+    "workshops": [
+      {
+        "id": "mindmesh",
+        "title": "MINDMESH: how well do you read people?",
+        "url": "https://antonsoo.github.io/trivia/mind_mesh/mindmesh_field_atlas_v3.html",
+        "reviewUrl": "https://github.com/antonsoo/trivia/blob/main/mind_mesh/MINDMESH_V3_AUDIT.md",
+        "searchTerms": [
+          "MINDMESH",
+          "field atlas",
+          "emotion",
+          "empathy",
+          "trust",
+          "conflict",
+          "influence",
+          "culture"
+        ],
+        "summary": "160 cards in 16 chapters on emotion, empathy, culture, trust and conflict. Price your confidence, then open the research behind the answer.",
+        "thumbnail": "thumbs/trivia-mindmesh.webp"
+      },
+      {
+        "id": "human-edge",
+        "title": "The Human Edge: knowledge that changes decisions",
+        "url": "https://antonsoo.github.io/trivia/the_human_edge/",
+        "reviewUrl": "https://github.com/antonsoo/trivia/blob/main/the_human_edge/docs/editorial-audit.md",
+        "searchTerms": [
+          "Human Edge",
+          "strategy",
+          "decisions",
+          "probability",
+          "causality",
+          "finance",
+          "systems",
+          "self-defence"
+        ],
+        "summary": "120 cards across 12 domains, from game theory to digital self-defence, with three sealed hints and the mechanism behind every answer. Play solo or host a table.",
+        "thumbnail": "thumbs/trivia-human-edge.webp"
+      }
+    ]
   }
 ]

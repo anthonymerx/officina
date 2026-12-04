@@ -1,5 +1,9 @@
 /* A working index: large type for selected questions, ruled rows for the archive. */
-:root {
+/* Officina's palette. The workshop kit's pre-paint script sets data-theme to light or dark
+   (System follows the device); selectors match any element so the Settings swatches show
+   each theme's real colours. */
+:root,
+[data-theme="light"] {
   --paper: #f4f3ec;
   --sheet: #e8e9df;
   --ink: #252c27;
@@ -7,12 +11,9 @@
   --line: #c2c7ba;
   --accent: #35533d;
   --wash: #e0e5d7;
-  --serif: "EB Garamond", Georgia, serif;
-  --sans: "Hanken Grotesk", sans-serif;
-  color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+@media screen {
+  [data-theme="dark"] {
     --paper: #1c231f;
     --sheet: #28322b;
     --ink: #eceee2;
@@ -20,18 +21,34 @@
     --line: #4e5d4f;
     --accent: #c5d99a;
     --wash: #344330;
-    color-scheme: dark;
   }
 }
-:root[data-theme="dark"] {
-  --paper: #1c231f;
-  --sheet: #28322b;
-  --ink: #eceee2;
-  --muted: #b7c0b0;
-  --line: #4e5d4f;
-  --accent: #c5d99a;
-  --wash: #344330;
-  color-scheme: dark;
+/* Without the script (JavaScript off), the device preference still applies. */
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --paper: #1c231f;
+    --sheet: #28322b;
+    --ink: #eceee2;
+    --muted: #b7c0b0;
+    --line: #4e5d4f;
+    --accent: #c5d99a;
+    --wash: #344330;
+  }
+}
+:root,
+[data-theme] {
+  --serif: "EB Garamond", Georgia, serif;
+  --sans: "Hanken Grotesk", sans-serif;
+  --kit-ground: var(--paper);
+  --kit-surface: var(--sheet);
+  --kit-ink: var(--ink);
+  --kit-muted: var(--muted);
+  --kit-rule: var(--line);
+  --kit-accent: var(--accent);
+  --kit-accent-ink: var(--paper);
+  --kit-focus: var(--accent);
+  --kit-font-ui: var(--sans);
+  --kit-font-display: var(--serif);
 }
 * {
   box-sizing: border-box;
@@ -47,7 +64,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 16px;
+  font-size: calc(16px * var(--kit-text-scale));
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
@@ -95,7 +112,7 @@ button:disabled {
   gap: 20px;
 }
 .owner {
-  font-size: 20px;
+  font-size: calc(20px * var(--kit-text-scale));
   font-weight: 600;
   text-decoration: none;
   letter-spacing: -0.04em;
@@ -104,7 +121,7 @@ button:disabled {
   display: flex;
   align-items: center;
   gap: clamp(12px, 2.5vw, 36px);
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .masthead nav a {
   text-decoration: none;
@@ -112,17 +129,6 @@ button:disabled {
 }
 .masthead nav a:hover {
   text-decoration: underline;
-}
-.theme-toggle {
-  border: 1px solid var(--line);
-  border-radius: 0;
-  background: transparent;
-  color: var(--ink);
-  min-height: 44px;
-  padding: 8px 14px;
-}
-.theme-toggle:hover {
-  border-color: var(--ink);
 }
 .title-block {
   display: flex;
@@ -145,7 +151,7 @@ button:disabled {
 }
 .title-block p {
   margin: 0 0 4px;
-  font-size: 15px;
+  font-size: calc(15px * var(--kit-text-scale));
   line-height: 1.5;
 }
 .title-block p a {
@@ -164,7 +170,7 @@ button:disabled {
   font: 400 27px/1.2 var(--serif);
 }
 .selection-heading > a {
-  font-size: 13px;
+  font-size: calc(13px * var(--kit-text-scale));
 }
 .question-desk {
   display: grid;
@@ -202,19 +208,19 @@ button:disabled {
 }
 .question-subject {
   display: block;
-  font-size: 11px;
+  font-size: calc(11px * var(--kit-text-scale));
   color: var(--muted);
   margin-bottom: 4px;
 }
 .question-tabs strong {
   font-weight: 500;
-  font-size: 17px;
+  font-size: calc(17px * var(--kit-text-scale));
   line-height: 1.2;
   display: block;
   max-width: 27ch;
 }
 .question-keyboard {
-  font-size: 11px;
+  font-size: calc(11px * var(--kit-text-scale));
   color: var(--muted);
   padding: 8px 26px;
 }
@@ -249,13 +255,13 @@ button:disabled {
   place-items: center;
   text-align: center;
   color: var(--muted);
-  font-size: 13px;
+  font-size: calc(13px * var(--kit-text-scale));
 }
 .question-copy {
   padding: 22px 30px 25px;
 }
 .question-project {
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
   color: var(--muted);
   margin: 0 0 8px;
 }
@@ -266,7 +272,7 @@ button:disabled {
   max-width: 24ch;
 }
 .question-copy > p:not(.question-project) {
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   line-height: 1.6;
   max-width: 66ch;
   margin: 0 0 16px;
@@ -276,13 +282,13 @@ button:disabled {
   align-items: center;
   flex-wrap: wrap;
   gap: 10px 24px;
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
 }
 .question-links a {
   padding-block: 10px;
 }
 .question-open {
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   font-weight: 500;
   text-decoration: none;
   border-bottom: 1px solid var(--ink);
@@ -305,7 +311,7 @@ button:disabled {
 .index-heading p {
   margin: 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .catalogue-controls {
   border-block: 1px solid var(--ink);
@@ -322,7 +328,7 @@ button:disabled {
 }
 .search-field label {
   display: block;
-  font-size: 13px;
+  font-size: calc(13px * var(--kit-text-scale));
   margin-bottom: 8px;
 }
 .search-field input {
@@ -344,7 +350,7 @@ button:disabled {
   background: transparent;
   color: var(--ink);
   padding: 10px 14px;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .clear-filters:hover {
   border-color: var(--ink);
@@ -365,7 +371,7 @@ button:disabled {
   color: var(--muted);
   min-height: 44px;
   padding: 8px 0;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .audiences button[aria-pressed="true"] {
   color: var(--ink);
@@ -376,23 +382,23 @@ button:disabled {
 }
 .audiences span {
   margin-left: 6px;
-  font-size: 11px;
+  font-size: calc(11px * var(--kit-text-scale));
   font-variant-numeric: tabular-nums;
 }
 .evidence-note {
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
   color: var(--muted);
   margin: 14px 0 0;
 }
 .result-count {
-  font-size: 13px;
+  font-size: calc(13px * var(--kit-text-scale));
   color: var(--muted);
   margin: 8px 0 24px;
 }
 .filter-link-note,
 .shared-filter-link {
   margin-block: 20px;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
 }
 .shared-filter-link label {
   display: block;
@@ -420,12 +426,12 @@ button:disabled {
   padding-top: 22px;
 }
 .group-title {
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   margin: 0 0 4px;
   font-weight: 600;
 }
 .group-size {
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
   color: var(--muted);
 }
 .grid {
@@ -462,13 +468,13 @@ button:disabled {
 }
 .card-desc {
   margin: 0 0 12px;
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   line-height: 1.65;
   max-width: 72ch;
 }
 .card-study {
   margin: 0 0 12px;
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
   line-height: 1.6;
   color: var(--muted);
 }
@@ -489,7 +495,7 @@ button:disabled {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 14px;
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
 }
 .card-links a {
   padding-block: 5px;
@@ -510,7 +516,7 @@ button:disabled {
   margin: 0;
 }
 .workshop-label {
-  font-size: 11px;
+  font-size: calc(11px * var(--kit-text-scale));
   color: var(--muted);
   margin: 0;
 }
@@ -537,13 +543,13 @@ button:disabled {
   padding-block: 4px;
 }
 .workshop-summary {
-  font-size: 14px;
+  font-size: calc(14px * var(--kit-text-scale));
   line-height: 1.65;
   margin: 12px 0;
 }
 .workshop-review {
   display: inline-block;
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
   color: var(--muted);
   padding-block: 8px;
 }
@@ -564,7 +570,7 @@ footer.wrap {
 }
 footer p {
   margin: 0;
-  font-size: 18px;
+  font-size: calc(18px * var(--kit-text-scale));
 }
 footer p span {
   color: var(--muted);
@@ -576,7 +582,7 @@ footer nav {
   flex-wrap: wrap;
   align-items: center;
   gap: 24px;
-  font-size: 12px;
+  font-size: calc(12px * var(--kit-text-scale));
 }
 .skip-link {
   position: fixed;
@@ -611,10 +617,7 @@ footer nav {
     width: 100%;
     gap: 20px;
     flex-wrap: wrap;
-    font-size: 13px;
-  }
-  .theme-toggle {
-    margin-left: auto;
+    font-size: calc(13px * var(--kit-text-scale));
   }
   .title-block {
     align-items: flex-start;
@@ -629,7 +632,7 @@ footer nav {
     display: none;
   }
   .title-block p {
-    font-size: 13px;
+    font-size: calc(13px * var(--kit-text-scale));
   }
   .title-block p a {
     margin-left: 4px;
@@ -638,10 +641,10 @@ footer nav {
     align-items: flex-start;
   }
   .selection-heading h2 {
-    font-size: 24px;
+    font-size: calc(24px * var(--kit-text-scale));
   }
   .selection-heading > a {
-    font-size: 12px;
+    font-size: calc(12px * var(--kit-text-scale));
   }
   .question-desk {
     grid-template-columns: 1fr;
@@ -658,7 +661,7 @@ footer nav {
   }
   .question-mobile {
     display: block;
-    font-size: 12px;
+    font-size: calc(12px * var(--kit-text-scale));
   }
   .question-mobile select {
     display: block;
@@ -671,7 +674,7 @@ footer nav {
     background: var(--paper);
     color: var(--ink);
     font: inherit;
-    font-size: 14px;
+    font-size: calc(14px * var(--kit-text-scale));
   }
   .question-preview {
     position: relative;
@@ -681,7 +684,7 @@ footer nav {
     padding: 20px;
   }
   .question-copy h3 {
-    font-size: 31px;
+    font-size: calc(31px * var(--kit-text-scale));
   }
   .question-links {
     gap: 8px 20px;
@@ -716,10 +719,10 @@ footer nav {
     gap: 18px;
   }
   .card-name {
-    font-size: 26px;
+    font-size: calc(26px * var(--kit-text-scale));
   }
   .card-desc {
-    font-size: 14px;
+    font-size: calc(14px * var(--kit-text-scale));
   }
   .card-workshops li:has(.workshop-thumb) {
     grid-template-columns: 1fr;

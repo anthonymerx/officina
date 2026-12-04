@@ -9,6 +9,8 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
+- Settings from the shared workshop kit: System (follows the device), Light or Dark, text size and motion, applied before the first paint. A theme chosen with the old two-way button carries over once.
+- The trivia games, MINDMESH and The Human Edge, are listed under Games with their own pages and thumbnails.
 ### Changed
 
 - Add Grāma’s concealed tuning and misplaced-count workshops, actual instrument

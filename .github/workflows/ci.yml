@@ -21,6 +21,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Vendored workshop kit is unedited
+        run: npm run kit:check
+
       - name: Typecheck
         run: npm run typecheck
 
@@ -41,3 +44,6 @@ jobs:
 
       - name: Browser regression tests
         run: npx playwright test
+
+      - name: Settings and accessibility (workshop kit check)
+        run: npm run test:kit
