@@ -17,6 +17,8 @@ All notable changes to this project are documented in this file.
   the front hall's map and time line.
 - The trivia games, MINDMESH and The Human Edge, are listed under Games with their
   own pages and thumbnails.
+- Horologium's new time-keepers page (the Athenian court water clock) is a workshop
+  entry, found by "klepsydra", "κλεψύδρα" or "water clock".
 
 ### Changed
 
