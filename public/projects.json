@@ -109,7 +109,30 @@
     "study": {
       "finding": "“Not even 500” allows 499. A deposition reporting 450 fixes the count conditionally; jars are not drachmas.",
       "url": "https://github.com/antonsoo/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work"
-    }
+    },
+    "tagline": "Change the voyage; read what the sea loan says",
+    "subjects": ["law"],
+    "languages": ["grc"],
+    "sources": [
+      {
+        "author": "[Demosthenes]",
+        "title": "Against Lacritus",
+        "passage": "35.10–13 (the agreement)",
+        "language": "grc",
+        "place": {
+          "name": "Athens",
+          "region": "Greece and Asia Minor",
+          "lat": 37.9715,
+          "lon": 23.7257
+        },
+        "period": {
+          "start": -350,
+          "end": -340,
+          "circa": true
+        },
+        "note": "A literary transmission in a forensic speech, not an excavated contract. The repository states no date; this is the conventional range."
+      }
+    ]
   },
   {
     "name": "akzent",
@@ -195,6 +218,29 @@
         ],
         "summary": "Withhold letters from Verner’s fictional word. Compare the best next reading for complete explanations with the best for accent positions; try a branch, undo it, inspect the shared output, and keep the exact reading plan.",
         "thumbnail": "thumbs/akzent-reading.png"
+      }
+    ],
+    "tagline": "Propose a sound law and test it against Gothic words",
+    "subjects": ["language"],
+    "languages": ["got", "de"],
+    "sources": [
+      {
+        "author": "Karl Verner",
+        "title": "Eine ausnahme der ersten lautverschiebung",
+        "passage": "Zeitschrift für vergleichende Sprachforschung 23, pp. 97–130",
+        "language": "de",
+        "place": {
+          "name": "Copenhagen",
+          "region": "Europe",
+          "lat": 55.6761,
+          "lon": 12.5683
+        },
+        "period": {
+          "start": 1875,
+          "end": 1877,
+          "circa": false
+        },
+        "note": "A later source: signed Copenhagen, July 1875, printed 1877. The Gothic words it explains come from Verner's own list."
       }
     ]
   },
@@ -310,6 +356,29 @@
         "summary": "Keep two tickets sharing a row, then move one. Both individual chances stay one half; their joint chance changes from one half to one sixth. Inspect every cube order, the placement assumption and the Greek inserter exception.",
         "thumbnail": "thumbs/psephos-allotment.png"
       }
+    ],
+    "tagline": "Operate the allotment machine and the ballot count",
+    "subjects": ["law"],
+    "languages": ["grc"],
+    "sources": [
+      {
+        "author": "Aristotle (attributed)",
+        "title": "Constitution of the Athenians",
+        "passage": "63.2–64.4, 68.2–69.1",
+        "language": "grc",
+        "place": {
+          "name": "Athens",
+          "region": "Greece and Asia Minor",
+          "lat": 37.9715,
+          "lon": 23.7257
+        },
+        "period": {
+          "start": -335,
+          "end": -322,
+          "circa": true
+        },
+        "note": "Authorship is debated; the repository dates the practice it describes to the late fourth century BCE."
+      }
     ]
   },
   {
@@ -356,13 +425,7 @@
         "title": "Count the spaces",
         "url": "https://antonsoo.github.io/embater/compare.html",
         "reviewUrl": "https://github.com/antonsoo/embater/blob/1004ec903438e38ae7409724cab4c5f02c733db2/docs/count-review.md",
-        "searchTerms": [
-          "intercolumnia",
-          "totidem bis",
-          "count columns",
-          "temple counts",
-          "Selinus C"
-        ],
+        "searchTerms": ["intercolumnia", "totidem bis", "count columns", "temple counts", "Selinus C"],
         "summary": "Choose which noun to double, compare 31 temple records, and save a source-backed illustrated reading. Two uncertain restorations can be included in the tally.",
         "thumbnail": "thumbs/embater-count.png"
       },
@@ -482,6 +545,29 @@
         "summary": "Measure a middle ornament at h/8, then read why the Latin gives h + h/8. Change the order, check the complete printed pages, and keep both drawings with their sources in a portable reading.",
         "thumbnail": "thumbs/embater-roof.png"
       }
+    ],
+    "tagline": "Draw Vitruvius's temples and check them against real ones",
+    "subjects": ["architecture", "geometry"],
+    "languages": ["la", "grc"],
+    "sources": [
+      {
+        "author": "Vitruvius",
+        "title": "De architectura",
+        "passage": "III.3 and IV.3 (temple fronts and the Doric order)",
+        "language": "la",
+        "place": {
+          "name": "Rome",
+          "region": "Italy",
+          "lat": 41.8925,
+          "lon": 12.4853
+        },
+        "period": {
+          "start": -100,
+          "end": -1,
+          "circa": true
+        },
+        "note": "The repository says first century BCE."
+      }
     ]
   },
   {
@@ -574,6 +660,43 @@
         ],
         "summary": "The seven string meetings do not force equal steps. Inspect a pure-ratio counterexample, compare the two fifths by ear, and follow the source and tunable model."
       }
+    ],
+    "tagline": "Hear the seven octave species and the twenty-two śrutis",
+    "subjects": ["music"],
+    "languages": ["grc", "sa"],
+    "sources": [
+      {
+        "author": "Cleonides",
+        "title": "Harmonic Introduction",
+        "passage": "octave species (Jan 1895, pp. 197–198)",
+        "language": "grc",
+        "place": {
+          "name": "Greek world (place not known)",
+          "region": "Greece and Asia Minor"
+        },
+        "period": {
+          "start": 100,
+          "end": 200,
+          "circa": true
+        },
+        "note": "Cleonides' date and place are uncertain; the repository states neither. The range given is a common estimate."
+      },
+      {
+        "author": "Bharata (attributed)",
+        "title": "Nāṭyaśāstra",
+        "passage": "28 and 29 (the two-vīṇā demonstration)",
+        "language": "sa",
+        "place": {
+          "name": "India (place not known)",
+          "region": "India"
+        },
+        "period": {
+          "start": -200,
+          "end": 200,
+          "circa": true
+        },
+        "note": "A composite work; its date is disputed and the repository asserts none."
+      }
     ]
   },
   {
@@ -634,6 +757,27 @@
         "summary": "Move front and rear errors separately. Make one pair equal, then narrow the whole assumption. Keep both bounds, the chosen pair and the Chinese evidence in a saved reading.",
         "thumbnail": "thumbs/haidao-errors.png"
       }
+    ],
+    "tagline": "Test a sea-island survey against two sightings",
+    "subjects": ["geometry"],
+    "languages": ["lzh"],
+    "sources": [
+      {
+        "author": "Liu Hui",
+        "title": "Sea Island Mathematical Manual",
+        "passage": "problem 1",
+        "language": "lzh",
+        "place": {
+          "name": "China (place not known)",
+          "region": "China"
+        },
+        "period": {
+          "start": 201,
+          "end": 300,
+          "circa": true
+        },
+        "note": "The repository calls it a third-century work. The printed witness it reads (Waseda ni02 00649) is catalogued as 1777."
+      }
     ]
   },
   {
@@ -680,6 +824,43 @@
         "summary": "Give four source procedures the same chosen cord-length errors. Compare their pegs, try an unreachable cord and keep the assumptions with the printed evidence.",
         "thumbnail": "thumbs/rajju-errors.png"
       }
+    ],
+    "tagline": "Turn a square into a circle with a cord, and back",
+    "subjects": ["geometry"],
+    "languages": ["sa"],
+    "sources": [
+      {
+        "author": "Baudhāyana",
+        "title": "Baudhāyana Śulbasūtra",
+        "passage": "the circle, square and diagonal rules",
+        "language": "sa",
+        "place": {
+          "name": "India (place not known)",
+          "region": "India"
+        },
+        "period": {
+          "start": -800,
+          "end": -200,
+          "circa": true
+        },
+        "note": "Dating of the Śulbasūtras is disputed. The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Āpastamba",
+        "title": "Āpastamba Śulbasūtra",
+        "passage": "laying out the ground with a marked cord",
+        "language": "sa",
+        "place": {
+          "name": "India (place not known)",
+          "region": "India"
+        },
+        "period": {
+          "start": -600,
+          "end": -200,
+          "circa": true
+        },
+        "note": "Dating is disputed. The repository states no date; this is the conventional range."
+      }
     ]
   },
   {
@@ -694,9 +875,7 @@
       "finding": "In the 80 cm model, a 30% pressure drop loses 49.97 L of chamber space but supplies 54.72 ambient L. Halving radius divides space by eight.",
       "url": "https://github.com/antonsoo/pnigeus/blob/2a1f13c6328bd3fd449bd0352a16f201c9805c62/docs/shapes-review.md#what-can-be-learned"
     },
-    "searchTerms": [
-      "music"
-    ],
+    "searchTerms": ["music"],
     "workshops": [
       {
         "id": "pump-timing",
@@ -715,6 +894,47 @@
         ],
         "summary": "Place pump strokes over twelve seconds. Change whether every stroke must be spent, keep a pressure history for comparison and reopen both accounts from an editable notebook.",
         "thumbnail": "thumbs/pnigeus-timing.png"
+      }
+    ],
+    "tagline": "Work the air regulator inside an ancient water organ",
+    "subjects": ["engineering", "music"],
+    "languages": ["la", "grc"],
+    "sources": [
+      {
+        "author": "Vitruvius",
+        "title": "De architectura",
+        "passage": "X.8.2 (the water organ)",
+        "language": "la",
+        "place": {
+          "name": "Rome",
+          "region": "Italy",
+          "lat": 41.8925,
+          "lon": 12.4853
+        },
+        "period": {
+          "start": -100,
+          "end": -1,
+          "circa": true
+        },
+        "note": "First century BCE, as the Embater repository states."
+      },
+      {
+        "author": "Hero of Alexandria",
+        "title": "Pneumatics",
+        "passage": "I.42, figure 76",
+        "language": "grc",
+        "place": {
+          "name": "Alexandria",
+          "region": "Egypt",
+          "lat": 31.2001,
+          "lon": 29.9187
+        },
+        "period": {
+          "start": 10,
+          "end": 85,
+          "circa": true
+        },
+        "note": "Hero's dates are uncertain. The repository states no date; this is the conventional range."
       }
     ]
   },
@@ -799,6 +1019,41 @@
         ],
         "thumbnail": "thumbs/sammu-routes.png"
       }
+    ],
+    "tagline": "Retune a Babylonian lyre one string pair at a time",
+    "subjects": ["music"],
+    "languages": ["akk"],
+    "sources": [
+      {
+        "title": "Old Babylonian tuning text UET VII 74",
+        "language": "akk",
+        "place": {
+          "name": "Ur",
+          "region": "Mesopotamia",
+          "lat": 30.9625,
+          "lon": 46.1031
+        },
+        "period": {
+          "start": -1900,
+          "end": -1600,
+          "circa": true
+        },
+        "note": "The catalogue's dating, as the repository records it."
+      },
+      {
+        "title": "String-pair list CBS 10996",
+        "language": "akk",
+        "place": {
+          "name": "Mesopotamia (findspot not stated)",
+          "region": "Mesopotamia"
+        },
+        "period": {
+          "start": -1400,
+          "end": -1100,
+          "circa": true
+        },
+        "note": "CDLI assigns Middle Babylonian; older publications say Neo-Babylonian. The repository records both."
+      }
     ]
   },
   {
@@ -827,6 +1082,41 @@
       "written numbers",
       "slope",
       "face and corner sections"
+    ],
+    "tagline": "Reckon a pyramid's slope in palms and fingers",
+    "subjects": ["geometry", "arithmetic", "architecture"],
+    "languages": ["egy"],
+    "sources": [
+      {
+        "title": "Rhind Mathematical Papyrus",
+        "passage": "problems 56–60",
+        "language": "egy",
+        "place": {
+          "name": "Egypt (findspot not stated)",
+          "region": "Egypt"
+        },
+        "period": {
+          "start": -1550,
+          "end": -1550,
+          "circa": true
+        },
+        "note": "The British Museum dates the copy to about 1550 BCE; its copyist refers to older writing."
+      },
+      {
+        "title": "Moscow Mathematical Papyrus",
+        "passage": "problem 14",
+        "language": "egy",
+        "place": {
+          "name": "Egypt (findspot not stated)",
+          "region": "Egypt"
+        },
+        "period": {
+          "start": -1850,
+          "end": -1650,
+          "circa": true
+        },
+        "note": "The repository states no date; this is the conventional range."
+      }
     ]
   },
   {
@@ -884,6 +1174,43 @@
           "same pitches"
         ],
         "thumbnail": "thumbs/shiguzhai-reference.webp"
+      }
+    ],
+    "tagline": "Hear ten bronze bells as they were measured",
+    "subjects": ["music", "engineering"],
+    "languages": ["lzh"],
+    "sources": [
+      {
+        "title": "Shiguzhai bronze bells",
+        "passage": "87 reported frequencies from ten bells",
+        "language": "lzh",
+        "place": {
+          "name": "Changsha, Hunan",
+          "region": "China",
+          "lat": 28.2282,
+          "lon": 112.9388
+        },
+        "period": {
+          "start": -1200,
+          "end": -1101,
+          "circa": true
+        },
+        "note": "Objects, not a text: the measurement study assigns their manufacture to the twelfth century BCE. The Chinese shown is from the Kaogongji."
+      },
+      {
+        "title": "Kaogongji (in the Zhouli)",
+        "passage": "the bell-maker's section",
+        "language": "lzh",
+        "place": {
+          "name": "China (place not known)",
+          "region": "China"
+        },
+        "period": {
+          "start": -500,
+          "end": -200,
+          "circa": true
+        },
+        "note": "The repository states no date; this is the conventional range."
       }
     ]
   },
@@ -1059,6 +1386,77 @@
         "summary": "Seventeen is halfway between sixteen and eighteen by addition, but 17/16 and 18/17 differ. Compare three middles, hear the halves, and inspect the whole-number premise of the Greek proof.",
         "thumbnail": "thumbs/pyknon-halves.png"
       }
+    ],
+    "tagline": "Hear the interval that falls between piano keys",
+    "subjects": ["music"],
+    "languages": ["grc", "la", "sa"],
+    "sources": [
+      {
+        "author": "Ptolemy",
+        "title": "Harmonics",
+        "passage": "I.8, I.13 (the Archytas report) and II.2",
+        "language": "grc",
+        "place": {
+          "name": "Alexandria",
+          "region": "Egypt",
+          "lat": 31.2001,
+          "lon": 29.9187
+        },
+        "period": {
+          "start": 125,
+          "end": 175,
+          "circa": true
+        },
+        "note": "Ptolemy reports and criticizes Archytas; the Latin is Wallis's 1682 translation. The repository states no date; this is the conventional range."
+      },
+      {
+        "title": "Seikilos epitaph",
+        "passage": "the complete song",
+        "language": "grc",
+        "place": {
+          "name": "Tralles (near modern Aydın)",
+          "region": "Greece and Asia Minor",
+          "lat": 37.8622,
+          "lon": 27.8389
+        },
+        "period": {
+          "start": 1,
+          "end": 200,
+          "circa": true
+        },
+        "note": "National Museum of Denmark 14897. The repository states no date; this is the conventional range."
+      },
+      {
+        "title": "Sectio canonis",
+        "passage": "propositions III and XVI",
+        "language": "grc",
+        "place": {
+          "name": "Greek world (place not known)",
+          "region": "Greece and Asia Minor"
+        },
+        "period": {
+          "start": -300,
+          "end": -200,
+          "circa": true
+        },
+        "note": "Attributed to Euclid; attribution and date are disputed. The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Bharata (attributed)",
+        "title": "Nāṭyaśāstra",
+        "passage": "28 (the two-vīṇā room)",
+        "language": "sa",
+        "place": {
+          "name": "India (place not known)",
+          "region": "India"
+        },
+        "period": {
+          "start": -200,
+          "end": 200,
+          "circa": true
+        },
+        "note": "A composite work; its date is disputed."
+      }
     ]
   },
   {
@@ -1130,6 +1528,27 @@
         ],
         "summary": "Make a deliberate reading error that preserves twenty-two counts, the octave, fourth and fifth. Hear why it moves Dha, then use the Sanskrit instruction to move Pa.",
         "thumbnail": "thumbs/grama-count-placement.png"
+      }
+    ],
+    "tagline": "Lower one string and hear the other grāma",
+    "subjects": ["music"],
+    "languages": ["sa"],
+    "sources": [
+      {
+        "author": "Bharata (attributed)",
+        "title": "Nāṭyaśāstra",
+        "passage": "28 (the two grāmas)",
+        "language": "sa",
+        "place": {
+          "name": "India (place not known)",
+          "region": "India"
+        },
+        "period": {
+          "start": -200,
+          "end": 200,
+          "circa": true
+        },
+        "note": "The repository: a composite work whose manuscript readings differ; no exact date for this passage is asserted."
       }
     ]
   },
@@ -1213,6 +1632,65 @@
         ],
         "summary": "Find one arm for every interior section, then test a proposed area against finite bounds. Reject wrong guesses, keep a close proposal’s layer-10 account distinct from the seven drawn refinements, and read the Greek/Latin proof qualification."
       }
+    ],
+    "tagline": "Balance a sphere and a cone against a cylinder",
+    "subjects": ["geometry", "engineering"],
+    "languages": ["grc", "la"],
+    "sources": [
+      {
+        "author": "Archimedes",
+        "title": "The Method",
+        "passage": "I and II",
+        "language": "grc",
+        "place": {
+          "name": "Syracuse",
+          "region": "Italy",
+          "lat": 37.0755,
+          "lon": 15.2866
+        },
+        "period": {
+          "start": -250,
+          "end": -212,
+          "circa": true
+        },
+        "note": "Read from the Archimedes Palimpsest, a much later copy. The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Archimedes",
+        "title": "Quadrature of the Parabola",
+        "passage": "XXI–XXIV",
+        "language": "grc",
+        "place": {
+          "name": "Syracuse",
+          "region": "Italy",
+          "lat": 37.0755,
+          "lon": 15.2866
+        },
+        "period": {
+          "start": -250,
+          "end": -212,
+          "circa": true
+        },
+        "note": "The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Archimedes",
+        "title": "On Floating Bodies",
+        "passage": "II.2 and II.4",
+        "language": "grc",
+        "place": {
+          "name": "Syracuse",
+          "region": "Italy",
+          "lat": 37.0755,
+          "lon": 15.2866
+        },
+        "period": {
+          "start": -250,
+          "end": -212,
+          "circa": true
+        },
+        "note": "The repository states no date; this is the conventional range."
+      }
     ]
   },
   {
@@ -1266,6 +1744,47 @@
           "Roman water measurement"
         ],
         "summary": "Compare opening area and maintained head. An opening four times the area can give the same model delivery at lower head; read Frontinus’s Latin qualification."
+      }
+    ],
+    "tagline": "Aim an unseen tunnel and calibrate a counter",
+    "subjects": ["engineering", "geometry"],
+    "languages": ["grc", "la"],
+    "sources": [
+      {
+        "author": "Hero of Alexandria",
+        "title": "Dioptra",
+        "passage": "15 and 34",
+        "language": "grc",
+        "place": {
+          "name": "Alexandria",
+          "region": "Egypt",
+          "lat": 31.2001,
+          "lon": 29.9187
+        },
+        "period": {
+          "start": 10,
+          "end": 85,
+          "circa": true
+        },
+        "note": "Hero's dates are uncertain. The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Frontinus",
+        "title": "De aquis urbis Romae",
+        "passage": "I.25–28, 35–36 and 43",
+        "language": "la",
+        "place": {
+          "name": "Rome",
+          "region": "Italy",
+          "lat": 41.8925,
+          "lon": 12.4853
+        },
+        "period": {
+          "start": 97,
+          "end": 97,
+          "circa": true
+        },
+        "note": "The workshop dates it to about 97 CE."
       }
     ]
   },
@@ -1383,14 +1902,7 @@
         "title": "The curve inside the taper · Entasis",
         "url": "https://antonsoo.github.io/gonia/entasis.html#entasis-workshop",
         "reviewUrl": "https://github.com/antonsoo/gonia/blob/7fab06429b9834fd1b2bc8409067e3460112fb61/docs/entasis-review.md#what-can-be-learned",
-        "searchTerms": [
-          "entasis",
-          "Penrose",
-          "Parthenon",
-          "measured taper",
-          "hyperbola",
-          "true scale"
-        ],
+        "searchTerms": ["entasis", "Penrose", "Parthenon", "measured taper", "hyperbola", "true scale"],
         "summary": "Compare Penrose’s measured offsets with a straight taper. Enlarge the departure explicitly, inspect a station and read the surviving Latin without supplying its lost diagram."
       },
       {
@@ -1466,6 +1978,62 @@
           "twelve centres",
           "diametros"
         ]
+      }
+    ],
+    "tagline": "Measure ancient buildings against their written rules",
+    "subjects": ["architecture", "geometry", "engineering"],
+    "languages": ["la", "grc", "akk"],
+    "sources": [
+      {
+        "author": "Vitruvius",
+        "title": "De architectura",
+        "passage": "III.3, IV.3.2 and the theatre plans of book V",
+        "language": "la",
+        "place": {
+          "name": "Rome",
+          "region": "Italy",
+          "lat": 41.8925,
+          "lon": 12.4853
+        },
+        "period": {
+          "start": -100,
+          "end": -1,
+          "circa": true
+        },
+        "note": "First century BCE, as the Embater repository states."
+      },
+      {
+        "title": "Erechtheion building accounts",
+        "passage": "two entries naming the same seven workers",
+        "language": "grc",
+        "place": {
+          "name": "Athens",
+          "region": "Greece and Asia Minor",
+          "lat": 37.9715,
+          "lon": 23.7257
+        },
+        "period": {
+          "start": -408,
+          "end": -407,
+          "circa": false
+        }
+      },
+      {
+        "title": "Esagil tablet",
+        "passage": "the storeys of Etemenanki",
+        "language": "akk",
+        "place": {
+          "name": "Babylon",
+          "region": "Mesopotamia",
+          "lat": 32.5364,
+          "lon": 44.4209
+        },
+        "period": {
+          "start": -300,
+          "end": -200,
+          "circa": true
+        },
+        "note": "Read from Scheil's 1914 edition. The repository states no date; this is the conventional range."
       }
     ]
   },
@@ -1550,6 +2118,28 @@
         ],
         "summary": "Choose front or side openings, move a viewer past a support and distinguish seeing two samples from following the Greek. Keep five readings, four printed pages and the complete portable study.",
         "thumbnail": "thumbs/syngraphe-seeing.png"
+      }
+    ],
+    "tagline": "Turn a Greek building contract into a measured plan",
+    "subjects": ["architecture", "language"],
+    "languages": ["grc"],
+    "sources": [
+      {
+        "title": "IG II² 1668, the naval storehouse specification",
+        "passage": "selected clauses",
+        "language": "grc",
+        "place": {
+          "name": "Zea harbour, Piraeus",
+          "region": "Greece and Asia Minor",
+          "lat": 37.9369,
+          "lon": 23.6475
+        },
+        "period": {
+          "start": -347,
+          "end": -346,
+          "circa": false
+        },
+        "note": "The modern inscription catalogue's date, as the repository states it."
       }
     ]
   },
@@ -1675,6 +2265,44 @@
         "summary": "Aulus owns the painted board, yet Lucius has the adapted recovery claim in Gaius 2.78. Change custody and reimbursement, pin a comparison, and read the good-faith qualification beside the complete page. Keep the wider craft dispute in the same notebook.",
         "thumbnail": "thumbs/traditio-craft.png"
       }
+    ],
+    "tagline": "Change one fact in a Roman ownership case",
+    "subjects": ["law"],
+    "languages": ["la"],
+    "sources": [
+      {
+        "author": "Gaius",
+        "title": "Institutes",
+        "passage": "book 2, including 2.22–23, 2.70–71 and 2.77–79",
+        "language": "la",
+        "place": {
+          "name": "Roman world (place not known)",
+          "region": "Italy"
+        },
+        "period": {
+          "start": 101,
+          "end": 200,
+          "circa": true
+        },
+        "note": "The repository calls it Gaius's second-century account; where Gaius worked is not known."
+      },
+      {
+        "title": "Digest",
+        "passage": "excerpts attributed to Gaius, Res cottidianae",
+        "language": "la",
+        "place": {
+          "name": "Constantinople",
+          "region": "Greece and Asia Minor",
+          "lat": 41.0082,
+          "lon": 28.9784
+        },
+        "period": {
+          "start": 533,
+          "end": 533,
+          "circa": false
+        },
+        "note": "A later compilation, dated in the repository to 533 CE. Its place, Constantinople, is the conventional one; the repository does not state it."
+      }
     ]
   },
   {
@@ -1777,6 +2405,45 @@
         ],
         "summary": "Hold the present facts fixed while changing the admitted cases. Compare two tests, diagnose an excluded present or vacuous pass, and read four ancient accounts without treating a modern table as their verdict.",
         "thumbnail": "thumbs/horos-conditionals.png"
+      }
+    ],
+    "tagline": "Find the counterexample that breaks a syllogism",
+    "subjects": ["logic"],
+    "languages": ["grc"],
+    "sources": [
+      {
+        "author": "Aristotle",
+        "title": "Prior Analytics",
+        "passage": "I.4, 26a2–9",
+        "language": "grc",
+        "place": {
+          "name": "Athens",
+          "region": "Greece and Asia Minor",
+          "lat": 37.9715,
+          "lon": 23.7257
+        },
+        "period": {
+          "start": -350,
+          "end": -322,
+          "circa": true
+        },
+        "note": "The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Sextus Empiricus",
+        "title": "Outlines of Pyrrhonism",
+        "passage": "II.110–114 (the dispute over “If it is day, I am talking”)",
+        "language": "grc",
+        "place": {
+          "name": "Greek world (place not known)",
+          "region": "Greece and Asia Minor"
+        },
+        "period": {
+          "start": 160,
+          "end": 210,
+          "circa": true
+        },
+        "note": "Where Sextus worked is not known. The repository states no date; this is the conventional range."
       }
     ]
   },
@@ -2035,6 +2702,83 @@
         ],
         "summary": "Choose circles, lines and their crossings to construct Euclid I.2 yourself. Work with the restricted compass, inspect a wrong branch and keep an editable construction."
       }
+    ],
+    "tagline": "Read Euclid in Greek and Latin beside working figures",
+    "subjects": ["geometry"],
+    "languages": ["grc", "la"],
+    "sources": [
+      {
+        "author": "Euclid",
+        "title": "Elements",
+        "passage": "I.1–23 and V.5",
+        "language": "grc",
+        "place": {
+          "name": "Alexandria",
+          "region": "Egypt",
+          "lat": 31.2001,
+          "lon": 29.9187
+        },
+        "period": {
+          "start": -300,
+          "end": -300,
+          "circa": true
+        },
+        "note": "The Latin is Heiberg's nineteenth-century translation, not an ancient text. The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Archimedes",
+        "title": "Measurement of a Circle",
+        "passage": "3",
+        "language": "grc",
+        "place": {
+          "name": "Syracuse",
+          "region": "Italy",
+          "lat": 37.0755,
+          "lon": 15.2866
+        },
+        "period": {
+          "start": -250,
+          "end": -212,
+          "circa": true
+        },
+        "note": "The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Eutocius, reporting Eratosthenes",
+        "title": "Commentary on Archimedes' Sphere and Cylinder",
+        "passage": "the mesolabe",
+        "language": "grc",
+        "place": {
+          "name": "Alexandria",
+          "region": "Egypt",
+          "lat": 31.2001,
+          "lon": 29.9187
+        },
+        "period": {
+          "start": -240,
+          "end": -194,
+          "circa": true
+        },
+        "note": "Eratosthenes' device, transmitted by Eutocius in the sixth century CE. The repository states no date; this is the conventional range."
+      },
+      {
+        "author": "Pappus",
+        "title": "Collection",
+        "passage": "IV.30–32 (the quadratrix)",
+        "language": "grc",
+        "place": {
+          "name": "Alexandria",
+          "region": "Egypt",
+          "lat": 31.2001,
+          "lon": 29.9187
+        },
+        "period": {
+          "start": 300,
+          "end": 350,
+          "circa": true
+        },
+        "note": "The repository states no date; this is the conventional range."
+      }
     ]
   },
   {
@@ -2052,7 +2796,12 @@
     "study": {
       "finding": "74 sites across 2026: 90 false solar crossings removed; marginal polar events withheld. Terrain and weather remain outside the model.",
       "url": "https://github.com/antonsoo/horologium/tree/122639f874a8f218dfe96894314ca9855a78b04d/studies/solar-events"
-    }
+    },
+    "tagline": "What time is it in Babylon? A clock for old calendars",
+    "subjects": ["time", "astronomy"],
+    "languages": [],
+    "sources": [],
+    "note": "A modern instrument: it computes eleven calendars (Babylonian to Maya) and the Antikythera mechanism's cycles from published algorithms, and reads no single source text."
   },
   {
     "name": "gnomon",
@@ -2065,7 +2814,12 @@
     "study": {
       "finding": "Pole-facing and opposite faces share one cut; polar azimuth corrected. Native checks: 1,383 SVG rays, 3,521 PDF ray copies. Physical assembly unverified.",
       "url": "https://github.com/antonsoo/gnomon/tree/2ce34ef5829c8b5ab45d5ff97232f5b19626b017/studies/equatorial-faces"
-    }
+    },
+    "tagline": "Design a sundial for your place and print it",
+    "subjects": ["time", "astronomy"],
+    "languages": [],
+    "sources": [],
+    "note": "A modern construction tool: it draws Roman temporal, Babylonian and Italian hours for any location and reads no source text."
   },
   {
     "name": "planisphere",
@@ -2078,12 +2832,35 @@
     "study": {
       "finding": "2,668 printable star positions: 1,164 mirrored positions corrected against independent outward-view geometry. Physical printing remains unverified.",
       "url": "https://github.com/antonsoo/planisphere/tree/1fef7f63e01f89297563746a983b0545e045ab5f/studies/sky-handedness"
-    }
+    },
+    "tagline": "Print a star wheel for any epoch and latitude",
+    "subjects": ["astronomy", "time"],
+    "languages": [],
+    "sources": [
+      {
+        "author": "Ptolemy",
+        "title": "Almagest",
+        "passage": "VII–VIII (the star catalogue)",
+        "language": "grc",
+        "place": {
+          "name": "Alexandria",
+          "region": "Egypt",
+          "lat": 31.2001,
+          "lon": 29.9187
+        },
+        "period": {
+          "start": 137,
+          "end": 137,
+          "circa": false
+        },
+        "note": "Compared as positions in Verbunt and van Gent's edition; the repository runs it at the catalogue's epochs, -128 and AD 137. The Greek text itself is not shown."
+      }
+    ]
   },
   {
     "name": "tonemirror",
     "description": "Practice with recorded Mandarin; preserve unvoiced gaps and choose separate stereo channels and a pitch search floor for each voice.",
-    "group": "Ancient world",
+    "group": "Language practice",
     "repoUrl": "https://github.com/antonsoo/tonemirror",
     "demoUrl": "https://antonsoo.github.io/tonemirror/",
     "thumbnail": "thumbs/tonemirror.webp",
@@ -2091,7 +2868,9 @@
     "study": {
       "finding": "580 recordings: 40 Hz improves reference agreement below 60 Hz but adds false voicing. Separate voice floors; default 60 Hz. Pronunciation untested.",
       "url": "https://github.com/antonsoo/tonemirror/tree/83db3423af49dcfac7c9b3ed5c2518c9a8a1a956/studies/pitch-floor"
-    }
+    },
+    "tagline": "See your Mandarin pitch contour beside a recording",
+    "kinds": ["web app"]
   },
   {
     "name": "errorbars",
@@ -2104,12 +2883,16 @@
     "spaceUrl": "https://huggingface.co/spaces/tonymerx/errorbars",
     "package": {
       "registry": "PyPI",
-      "url": "https://pypi.org/project/errorbars/"
+      "url": "https://pypi.org/project/errorbars/",
+      "name": "errorbars"
     },
     "study": {
       "finding": "A public SWE-bench file records 441/500 tasks. Removing 59 invented failures changes paired-task p from 0.000060 to 0.644; official score unchanged.",
       "url": "https://github.com/antonsoo/errorbars/tree/661ff9988b1bb8f78854b8068423a3b87045099e/studies/observed-cohorts"
-    }
+    },
+    "tagline": "Is model B better, or are you reading noise?",
+    "kinds": ["CLI", "web app", "Space"],
+    "install": "pip install errorbars"
   },
   {
     "name": "mergeglass",
@@ -2122,7 +2905,10 @@
     "study": {
       "finding": "44 native MoE saves: omitted experts give gain 0; wrong B order changes a zero-reference expert. Saved-head and bias controls stay replayable.",
       "url": "https://github.com/antonsoo/mergeglass/tree/b4b3eea478dacbd4b0c6610bbdf00e2480a9e7c3/studies/expert-parameters"
-    }
+    },
+    "tagline": "Audit saved adapter merges without loading a model",
+    "kinds": ["CLI"],
+    "install": "python -m pip install \"mergeglass @ git+https://github.com/antonsoo/mergeglass\""
   },
   {
     "name": "contextscope",
@@ -2134,12 +2920,16 @@
     "status": "published",
     "package": {
       "registry": "npm",
-      "url": "https://www.npmjs.com/package/@anthonymercer/contextscope"
+      "url": "https://www.npmjs.com/package/@anthonymercer/contextscope",
+      "name": "@anthonymercer/contextscope"
     },
     "study": {
       "finding": "MCP URLs do not reveal model-visible tools: 11 SDK workflows now keep token/cache totals unknown; two local-tool controls retain known totals.",
       "url": "https://github.com/antonsoo/contextscope/tree/16d98ecf53f38287e0bb019b2fdd0c767036a45d/studies/mcp-context"
-    }
+    },
+    "tagline": "Find out why a prompt cache missed",
+    "kinds": ["CLI", "web app"],
+    "install": "npx @anthonymercer/contextscope analyze requests.jsonl"
   },
   {
     "name": "fieldproof",
@@ -2151,12 +2941,16 @@
     "status": "published",
     "package": {
       "registry": "PyPI",
-      "url": "https://pypi.org/project/fieldproof/"
+      "url": "https://pypi.org/project/fieldproof/",
+      "name": "fieldproof"
     },
     "study": {
       "finding": "Source upgrade: a scanned CORD receipt opens locally; 12 API cases retain OCR provenance and eight archives. Hosted example is precomputed.",
       "url": "https://github.com/antonsoo/fieldproof/tree/0504f8e85cd783554d7f0a9a9f8c0800b00590ad/studies/server-ocr"
-    }
+    },
+    "tagline": "Review receipt fields against the words on the page",
+    "kinds": ["CLI", "web app"],
+    "install": "pip install fieldproof"
   },
   {
     "name": "mcplint",
@@ -2168,12 +2962,16 @@
     "status": "published",
     "package": {
       "registry": "npm",
-      "url": "https://www.npmjs.com/package/@anthonymercer/mcplint"
+      "url": "https://www.npmjs.com/package/@anthonymercer/mcplint",
+      "name": "@anthonymercer/mcplint"
     },
     "study": {
       "finding": "Four native enum/type contradictions across three SVGverseAI tools; empty calls stay valid. Retained 25,799-tool audits preserve previous findings.",
       "url": "https://github.com/antonsoo/mcplint/tree/49e98dcb9fba7b560a1e1a8010e85b2febcb793e/studies/finite-choices"
-    }
+    },
+    "tagline": "Capture an MCP server's real tool contracts",
+    "kinds": ["CLI", "web app"],
+    "install": "npx @anthonymercer/mcplint stdio -- node your-server.js"
   },
   {
     "name": "veil",
@@ -2186,12 +2984,16 @@
     "spaceUrl": "https://huggingface.co/spaces/tonymerx/veil",
     "package": {
       "registry": "PyPI",
-      "url": "https://pypi.org/project/veil-pii/"
+      "url": "https://pypi.org/project/veil-pii/",
+      "name": "veil-pii"
     },
     "study": {
       "finding": "16,082 held-out phone numbers with a +: masking rose from 53.9% to 99.3%. International numbers without + remain a detection gap.",
       "url": "https://github.com/antonsoo/veil/tree/4a404a632f94892aef6af0e39d5985fe99d4a984/studies/real-text"
-    }
+    },
+    "tagline": "Mask personal data before an LLM call, then restore it",
+    "kinds": ["library", "CLI", "web app", "Space"],
+    "install": "pip install veil-pii"
   },
   {
     "name": "tracelens",
@@ -2203,12 +3005,16 @@
     "status": "published",
     "package": {
       "registry": "npm",
-      "url": "https://www.npmjs.com/package/@anthonymercer/tracelens"
+      "url": "https://www.npmjs.com/package/@anthonymercer/tracelens",
+      "name": "@anthonymercer/tracelens"
     },
     "study": {
       "finding": "Native Collector exports: all 5,001 SDK spans survive compressed imports offline. Damaged streams refuse; this is a controlled local workload.",
       "url": "https://github.com/antonsoo/tracelens/tree/1e67140e7f08f08b87ede5facc145809d0539c53/studies/zstd-collector"
-    }
+    },
+    "tagline": "Read OTLP and Jaeger traces and their token costs",
+    "kinds": ["web app", "CLI"],
+    "install": "npx @anthonymercer/tracelens summary trace.json"
   },
   {
     "name": "trainspotter",
@@ -2221,12 +3027,16 @@
     "spaceUrl": "https://huggingface.co/spaces/tonymerx/trainspotter",
     "package": {
       "registry": "PyPI",
-      "url": "https://pypi.org/project/trainspotter/"
+      "url": "https://pypi.org/project/trainspotter/",
+      "name": "trainspotter"
     },
     "study": {
       "finding": "Native W&B: 400 history packets match independent SDK/Go readers; text NaN remains a gap while observed overflow stays divergence.",
       "url": "https://huggingface.co/spaces/tonymerx/trainspotter/blob/d29692cfe4f3dd7a0e3fbcdc989c0f335874f256/evidence/wandb-browser/README.md"
-    }
+    },
+    "tagline": "Spot what went wrong in a training run",
+    "kinds": ["CLI", "web app", "Space"],
+    "install": "pip install trainspotter"
   },
   {
     "name": "ghostchars",
@@ -2238,12 +3048,16 @@
     "status": "published",
     "package": {
       "registry": "npm",
-      "url": "https://www.npmjs.com/package/@anthonymercer/ghostchars"
+      "url": "https://www.npmjs.com/package/@anthonymercer/ghostchars",
+      "name": "@anthonymercer/ghostchars"
     },
     "study": {
       "finding": "Source upgrade: 31 JavaScript controls with escaped identifiers expose 124 missed confusable spans; parsing checks names without resolving scope.",
       "url": "https://github.com/antonsoo/ghostchars/blob/3c95cad49cb464b4bf5e9795f6b618415985b63f/studies/javascript-names/README.md"
-    }
+    },
+    "tagline": "See the characters you can't",
+    "kinds": ["CLI", "library", "web app"],
+    "install": "npx @anthonymercer/ghostchars ."
   },
   {
     "name": "logdelta",
@@ -2255,12 +3069,16 @@
     "status": "published",
     "package": {
       "registry": "crates.io",
-      "url": "https://crates.io/crates/logdelta"
+      "url": "https://crates.io/crates/logdelta",
+      "name": "logdelta"
     },
     "study": {
       "finding": "264 failed Kubernetes builds: excerpts show the recorded reason in 212/239 eligible cases, at 40.5 median lines. The rule was tuned on these logs.",
       "url": "https://github.com/antonsoo/logdelta/tree/1baa53b7dcab2631a420bf7710c44e78aca45d3d/studies/kubernetes-ci"
-    }
+    },
+    "tagline": "Diff logs by meaning, not by bytes",
+    "kinds": ["CLI", "library", "web app"],
+    "install": "cargo install logdelta"
   },
   {
     "name": "flakemap",
@@ -2273,12 +3091,16 @@
     "spaceUrl": "https://huggingface.co/spaces/tonymerx/flakemap",
     "package": {
       "registry": "PyPI",
-      "url": "https://pypi.org/project/flakemap/"
+      "url": "https://pypi.org/project/flakemap/",
+      "name": "flakemap"
     },
     "study": {
       "finding": "44,724 native NUnit case records from unchanged NodaTime and Math.NET suites match an independent identity/outcome oracle.",
       "url": "https://github.com/antonsoo/flakemap/tree/0ba3d6e5e64dd6fd6ef097a4e81587c41d645bb0/studies/nunit3"
-    }
+    },
+    "tagline": "Find the failures that green retries hide",
+    "kinds": ["CLI", "web app", "Space"],
+    "install": "pip install flakemap"
   },
   {
     "name": "stutterscope",
@@ -2290,12 +3112,16 @@
     "status": "published",
     "package": {
       "registry": "npm",
-      "url": "https://www.npmjs.com/package/@anthonymercer/stutterscope"
+      "url": "https://www.npmjs.com/package/@anthonymercer/stutterscope",
+      "name": "@anthonymercer/stutterscope"
     },
     "study": {
       "finding": "Native PresentMon 2.6: 174 filtered frames retain CPU/GPU and latency; 83 clock gaps leave 90 observed pacing pairs.",
       "url": "https://github.com/antonsoo/stutterscope/tree/070ccc1b1e76ebc05478a6057b04099152177655/studies/presentmon-default"
-    }
+    },
+    "tagline": "Find the frame-time gaps in a capture",
+    "kinds": ["web app", "CLI"],
+    "install": "npx @anthonymercer/stutterscope summary capture.csv"
   },
   {
     "name": "splitscope",
@@ -2308,7 +3134,9 @@
     "study": {
       "finding": "Re-Loaded: 10 Desert resets total 3:56; four Monestary resets total 48:18. Elapsed clocks include pauses; missing and overlapping clocks stay explicit.",
       "url": "https://github.com/antonsoo/splitscope/tree/e1f31bbd4efcf6b2b4d71b68a7f47d05f360503b/studies/time-budget"
-    }
+    },
+    "tagline": "See the attempts behind your speedrun splits",
+    "kinds": ["web app"]
   },
   {
     "name": "am-i-unlucky",
@@ -2321,7 +3149,9 @@
     "study": {
       "finding": "Weekly 50% attempt starting on day 2: 9-day mean; day 7: 14 days. Checked against 134 rational models; calendar-time forecasts omitted.",
       "url": "https://github.com/antonsoo/am-i-unlucky/tree/7d3404163a60edec86ebbd179e1643bdd045785a/studies/next-batch"
-    }
+    },
+    "tagline": "Exact drop-rate odds: unlucky, or the system?",
+    "kinds": ["web app"]
   },
   {
     "name": "trivia",
@@ -2384,6 +3214,8 @@
         "summary": "120 cards across 12 domains, from game theory to digital self-defence, with three sealed hints and the mechanism behind every answer. Play solo or host a table.",
         "thumbnail": "thumbs/trivia-human-edge.webp"
       }
-    ]
+    ],
+    "tagline": "Two trivia games that ask how sure you are",
+    "kinds": ["web app"]
   }
 ]

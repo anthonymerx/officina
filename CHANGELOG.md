@@ -9,9 +9,21 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
-- Settings from the shared workshop kit: System (follows the device), Light or Dark, text size and motion, applied before the first paint. A theme chosen with the old two-way button carries over once.
-- The trivia games, MINDMESH and The Human Edge, are listed under Games with their own pages and thumbnails.
+### Added
+
+- Every record has a tagline; ancient-world records name their source works with
+  place, period, language and subjects, and tools their kinds and install command.
+  The build-time check requires them. Nothing new is rendered yet; the data is for
+  the front hall's map and time line.
+- The trivia games, MINDMESH and The Human Edge, are listed under Games with their
+  own pages and thumbnails.
+
 ### Changed
+
+- tonemirror moves from Ancient world to a group of its own, Language practice.
+- Settings from the shared workshop kit: System (follows the device), Light or
+  Dark, text size and motion, applied before the first paint. A theme chosen with
+  the old two-way button carries over once.
 
 - Add Grāma’s concealed tuning and misplaced-count workshops, actual instrument
   previews, source-word search and an immutable source/operation audit.

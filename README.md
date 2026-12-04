@@ -81,7 +81,17 @@ thumbnail and publication status. `soon` records are kept out of the rendered
 index. Optional registry, study and search-term fields make the same data useful
 for software tools and source-based lessons.
 
-`src/catalogue.ts` validates the data at build time and in the browser.
+Every record also has a tagline of at most 60 characters. Ancient-world records
+list the source works they read (author, title, passage, language, a place with
+its region and coordinates where known, and a period in years, negative for BCE),
+the languages of the text shown and their subjects from a fixed list; a modern
+instrument with no source text says so in `note`. A source's `note` marks a
+disputed date or place, or a conventional date the workshop's repository does not
+state. Tool records give their kinds (CLI, library, web app, Space), the package
+name and the install command.
+
+`src/catalogue.ts` validates the data in the browser; `npm run check:catalogue`
+also requires the fields above for every record (`checkComplete`).
 `src/selected.ts` contains the deliberately small opening selection, which only
 renders published projects. `src/main.ts` keeps search controls and result nodes
 mounted so filtering preserves keyboard focus.
