@@ -27,7 +27,7 @@ test("the question menu exposes every experiment, review and source with a keybo
     await expect(panel.locator(".question-review")).toHaveAttribute("href", /\/(blob|tree)\/[a-f0-9]{40}\//);
     await expect(panel.getByRole("link", { name: "Project source" })).toHaveAttribute(
       "href",
-      /github\.com\/antonsoo\//,
+      /github\.com\/anthonymerx\//,
     );
   }
   await page.keyboard.press("Home");

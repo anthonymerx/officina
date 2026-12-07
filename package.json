@@ -5,10 +5,10 @@
   "description": "An index of open-source tools by Anthony Mercer.",
   "author": "Anthony Mercer",
   "license": "MIT",
-  "homepage": "https://antonsoo.github.io/officina/",
+  "homepage": "https://anthonymerx.github.io/officina/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/antonsoo/officina"
+    "url": "https://github.com/anthonymerx/officina"
   },
   "type": "module",
   "engines": {

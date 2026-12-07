@@ -267,7 +267,7 @@ async function loadCatalogue(container: HTMLElement, restoreFocus = false): Prom
   } catch {
     container.innerHTML = `
       <div class="catalogue-message">
-        <p role="alert">The tool list couldn't be loaded. Try again, or browse <a href="https://github.com/antonsoo">GitHub</a> directly.</p>
+        <p role="alert">The tool list couldn't be loaded. Try again, or browse <a href="https://github.com/anthonymerx">GitHub</a> directly.</p>
         <button class="clear-filters" id="retry" type="button">Try again</button>
       </div>`;
     container.querySelector("#retry")!.addEventListener("click", () => void loadCatalogue(container, true));
@@ -282,10 +282,10 @@ async function main(): Promise<void> {
   app.innerHTML = `
     <a class="skip-link" href="#catalogue">Skip to tools</a>
     <header class="masthead wrap">
-      <a class="owner" href="https://github.com/antonsoo">Anthony Mercer</a>
+      <a class="owner" href="https://github.com/anthonymerx">Anthony Mercer</a>
       <nav aria-label="Main navigation">
         <a href="#catalogue">Project index</a>
-        <a href="https://github.com/antonsoo">GitHub ↗</a>
+        <a href="https://github.com/anthonymerx">GitHub ↗</a>
         <a href="https://praviel.com">PRAVIEL ↗</a>
         <div id="kit-settings"></div>
       </nav>
@@ -293,14 +293,14 @@ async function main(): Promise<void> {
     <main class="wrap">
       <div class="title-block">
         <h1>Officina<span aria-hidden="true">.</span></h1>
-        <p>Open-source work<br> by <a href="https://github.com/antonsoo">Anthony Mercer</a></p>
+        <p>Open-source work<br> by <a href="https://github.com/anthonymerx">Anthony Mercer</a></p>
       </div>
       <section id="selected" aria-label="Selected work"></section>
       <div id="catalogue" tabindex="-1"></div>
     </main>
     <footer class="wrap">
       <p>Officina <span lang="la">/ workshop</span></p>
-      <nav aria-label="Footer"><a href="https://github.com/antonsoo/officina">Page source</a><a href="mailto:anthony@praviel.com">Get in touch</a><a href="${import.meta.env.BASE_URL}FONT-LICENSE.txt">Font licenses</a><span>Code: MIT</span></nav>
+      <nav aria-label="Footer"><a href="https://github.com/anthonymerx/officina">Page source</a><a href="mailto:anthony@praviel.com">Get in touch</a><a href="${import.meta.env.BASE_URL}FONT-LICENSE.txt">Font licenses</a><span>Code: MIT</span></nav>
     </footer>
   `;
 

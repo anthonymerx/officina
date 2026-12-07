@@ -24,7 +24,7 @@ const selections: Selection[] = [
     description:
       "Vitruvius makes the middle ornament an eighth taller. Move a measuring envelope, read the Latin and keep the drawing with its complete printed sources.",
     action: "Measure the ornament",
-    url: "https://antonsoo.github.io/embater/#order=doric&columns=6&view=roof&trial=0.5",
+    url: "https://anthonymerx.github.io/embater/#order=doric&columns=6&view=roof&trial=0.5",
     thumbnail: "thumbs/embater-roof.png",
     workshop: "roof",
   },
@@ -37,7 +37,7 @@ const selections: Selection[] = [
     description:
       "Aristotle changes a horse into a stone. Build both worlds: keep the premise forms true while moving the object that changes the conclusion.",
     action: "Build a counterexample",
-    url: "https://antonsoo.github.io/horos/?investigation=two-worlds#workshop",
+    url: "https://anthonymerx.github.io/horos/?investigation=two-worlds#workshop",
     thumbnail: "thumbs/horos.png",
     workshop: "two-worlds",
   },
@@ -50,7 +50,7 @@ const selections: Selection[] = [
     description:
       "Start on the same pitch. Hear the two degrees that differ between Greek and modern Dorian, then check Cleonides’ printed page.",
     action: "Hear the two Dorians",
-    url: "https://antonsoo.github.io/harmoniai/compare.html?name=dorian#listen",
+    url: "https://anthonymerx.github.io/harmoniai/compare.html?name=dorian#listen",
     thumbnail: "thumbs/harmoniai-names.png",
     workshop: "names",
   },
@@ -63,7 +63,7 @@ const selections: Selection[] = [
     description:
       "Double a polygon’s sides in Archimedes’ circle argument. Alter a root estimate and inspect the point where the chain of inequalities stops supporting the claim.",
     action: "Try the circle argument",
-    url: "https://antonsoo.github.io/stoicheia/circle.html",
+    url: "https://anthonymerx.github.io/stoicheia/circle.html",
     thumbnail: "thumbs/stoicheia-circle.png",
     workshop: "circle",
   },
@@ -76,7 +76,7 @@ const selections: Selection[] = [
     description:
       "Give four source procedures the same chosen length errors. Compare their pegs, inspect the Sanskrit and printed pages, and keep the stated modern assumptions with your work.",
     action: "Compare the four cords",
-    url: "https://antonsoo.github.io/rajju/field.html?corner=en&nearerr=10&farerr=0#cord-errors",
+    url: "https://anthonymerx.github.io/rajju/field.html?corner=en&nearerr=10&farerr=0#cord-errors",
     thumbnail: "thumbs/rajju-errors.png",
     workshop: "cord-errors",
   },
@@ -89,7 +89,7 @@ const selections: Selection[] = [
     description:
       "Open an OTLP or Jaeger trace, follow the spans, and inspect recorded token costs. The reader keeps your files in your browser.",
     action: "Open the trace reader",
-    url: "https://antonsoo.github.io/tracelens/",
+    url: "https://anthonymerx.github.io/tracelens/",
     thumbnail: "thumbs/tracelens.webp",
   },
 ];
