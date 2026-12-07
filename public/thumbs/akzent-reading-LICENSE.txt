@@ -1,9 +1,9 @@
 Akzent next-reading inquiry screenshot, copied without modification from
-https://github.com/antonsoo/akzent/blob/cc1ba2d99ddabb0325a4dad91dde277e32cd5e46/docs/assets/inquiry-desktop.png
+https://github.com/anthonymerx/akzent/blob/cc1ba2d99ddabb0325a4dad91dde277e32cd5e46/docs/assets/inquiry-desktop.png
 
 Officina's MIT license does not replace the source license for this image.
 
-Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/antonsoo/akzent)
+Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/akzent)
 
 # PolyForm Noncommercial License 1.0.0
 

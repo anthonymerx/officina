@@ -13,8 +13,8 @@ await mkdir(output, { recursive: true });
 const { reviewPreview } = await import(pathToFileURL(path.join(source, "scripts/review-preview.mjs")));
 const catalogueServer = publicReview ? null : reviewPreview(process.cwd(), 4418);
 const workshopServer = publicReview ? null : reviewPreview(source, 4419);
-const catalogue = publicReview ? "https://antonsoo.github.io/officina/" : "http://127.0.0.1:4418/officina/";
-const workshop = publicReview ? "https://antonsoo.github.io/sammu/" : "http://127.0.0.1:4419/sammu/";
+const catalogue = publicReview ? "https://anthonymerx.github.io/officina/" : "http://127.0.0.1:4418/officina/";
+const workshop = publicReview ? "https://anthonymerx.github.io/sammu/" : "http://127.0.0.1:4419/sammu/";
 const edition = /const EDITION = "([a-f0-9]+)"/.exec(await readFile(path.join(source, "dist/sw.js"), "utf8"))[1];
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const rows = [];
@@ -41,7 +41,7 @@ try {
         try {
           const page = await context.newPage(), errors = [];
           page.on("pageerror", (error) => errors.push(error.message));
-          if (!publicReview) await page.route("https://antonsoo.github.io/sammu/**", (route) => {
+          if (!publicReview) await page.route("https://anthonymerx.github.io/sammu/**", (route) => {
             const url = new URL(route.request().url());
             return route.fulfill({ status: 302, headers: { location: `${workshop}${url.pathname.slice(7)}${url.search}${url.hash}` } });
           });
@@ -62,7 +62,7 @@ try {
           const document = execFileSync("git", ["-C", source, "show", `${pin}:docs/routes-review.md`]);
           assert.match(document.toString(), /modern modeling choices/);
           if (publicReview) {
-            const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/sammu/${pin}/docs/routes-review.md`, { signal: AbortSignal.timeout(20000) });
+            const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/sammu/${pin}/docs/routes-review.md`, { signal: AbortSignal.timeout(20000) });
             assert.equal(raw.status, 200); assert.deepEqual(Buffer.from(await raw.arrayBuffer()), document);
             await row.locator(".workshop-review").focus(); await page.keyboard.press("Enter");
             await expect(page).toHaveURL(review); await expect(page.locator("article")).toContainText("The learning gap");

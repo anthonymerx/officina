@@ -40,7 +40,7 @@ for (const [engine, launcher] of Object.entries({ chromium, firefox })) {
       const commit = /\/blob\/([a-f0-9]{40})\/docs\/name-audit.md#try-the-actual-work$/.exec(review)?.[1];
       assert(commit);
       const expected = execFileSync("git", ["-C", "../harmoniai", "show", `${commit}:docs/name-audit.md`]);
-      const response = await fetch(`https://raw.githubusercontent.com/antonsoo/harmoniai/${commit}/docs/name-audit.md`);
+      const response = await fetch(`https://raw.githubusercontent.com/anthonymerx/harmoniai/${commit}/docs/name-audit.md`);
       assert.equal(response.status, 200);
       assert.deepEqual(Buffer.from(await response.arrayBuffer()), expected);
       await row.locator("img").evaluate((img) => img.decode());

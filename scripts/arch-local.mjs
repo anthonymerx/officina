@@ -39,7 +39,7 @@ for (const [engine, launcher] of [
         page.on("pageerror", (e) => errors.push(String(e)));
         // This is an unpublished local addition. Only the future lesson entry is
         // redirected; the catalogue's actual canonical link is checked separately.
-        await page.route("https://antonsoo.github.io/gonia/arch.html*", (route) => {
+        await page.route("https://anthonymerx.github.io/gonia/arch.html*", (route) => {
           const canonical = new URL(route.request().url()),
             local = new URL("arch.html", lesson);
           local.search = canonical.search;

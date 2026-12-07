@@ -18,7 +18,7 @@ const match = /\/blob\/([a-f0-9]{40})\/docs\/visibility-review\.md#try-the-actua
 );
 assert(match, "The staged review must identify an immutable source revision.");
 const review = execFileSync("git", ["-C", "../syngraphe", "show", `${match[1]}:docs/visibility-review.md`]);
-const rawReviewURL = `https://raw.githubusercontent.com/antonsoo/syngraphe/${match[1]}/docs/visibility-review.md`;
+const rawReviewURL = `https://raw.githubusercontent.com/anthonymerx/syngraphe/${match[1]}/docs/visibility-review.md`;
 if (publicRun) {
   const response = await fetch(rawReviewURL, { signal: AbortSignal.timeout(15000) });
   assert.equal(response.status, 200);
@@ -69,7 +69,7 @@ const server = createServer(async (req, res) => {
   }
 });
 await new Promise((r) => server.listen(0, "127.0.0.1", r));
-const base = publicRun ? "https://antonsoo.github.io" : `http://127.0.0.1:${server.address().port}`;
+const base = publicRun ? "https://anthonymerx.github.io" : `http://127.0.0.1:${server.address().port}`;
 const aliases = [
   "ἀμφοτέρους",
   "αμφοτερους",
@@ -95,7 +95,7 @@ try {
         // Canonical links remain in the catalogue. This review explicitly redirects
         // their navigation to local source/build fixtures; it makes no public claim.
         if (!publicRun) {
-          await c.route("https://antonsoo.github.io/syngraphe/**", (r) => {
+          await c.route("https://anthonymerx.github.io/syngraphe/**", (r) => {
             const u = new URL(r.request().url());
             return r.fulfill({ status: 302, headers: { location: base + u.pathname + u.search } });
           });

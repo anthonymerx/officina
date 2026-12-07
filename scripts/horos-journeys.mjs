@@ -62,7 +62,7 @@ for (const [name, engine] of [
         assert.ok(match);
         const pinned = execFileSync("git", ["-C", repo, "show", `${match[1]}:${match[2]}`]);
         const response = await fetch(
-          `https://raw.githubusercontent.com/antonsoo/horos/${match[1]}/${match[2]}`,
+          `https://raw.githubusercontent.com/anthonymerx/horos/${match[1]}/${match[2]}`,
         );
         assert.equal(response.status, 200);
         assert.deepEqual(Buffer.from(await response.arrayBuffer()), pinned);
@@ -178,5 +178,5 @@ for (const [name, engine] of [
 }
 await writeFile(
   resolve(output, "review.json"),
-  `${JSON.stringify({ date: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "antonsoo.github.io", publicLessonAndReview: true, requestRedirection: false, records }, null, 2)}\n`,
+  `${JSON.stringify({ date: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "anthonymerx.github.io", publicLessonAndReview: true, requestRedirection: false, records }, null, 2)}\n`,
 );

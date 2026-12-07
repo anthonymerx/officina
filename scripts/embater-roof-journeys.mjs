@@ -15,7 +15,7 @@ const workshop = catalogue.find((p) => p.name === "embater").workshops.find((w) 
 const commit = /\/blob\/([a-f0-9]{40})\/docs\/roof-audit.md#/.exec(workshop.reviewUrl)?.[1];
 assert(commit, "The review must use an immutable full source revision");
 const document = execFileSync("git", ["-C", "../embater", "show", `${commit}:docs/roof-audit.md`]);
-const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/embater/${commit}/docs/roof-audit.md`);
+const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/embater/${commit}/docs/roof-audit.md`);
 assert.equal(raw.status, 200);
 assert.deepEqual(Buffer.from(await raw.arrayBuffer()), document);
 const manifest = JSON.parse(await readFile("../embater/public/sources/vocabulary/manifest.json", "utf8"));

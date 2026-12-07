@@ -27,7 +27,7 @@ for (const [engine, launcher] of [["chromium", chromium], ["firefox", firefox]])
         page.on("pageerror", (e) => errors.push(String(e)));
         // The feature is local. Redirect its future canonical route explicitly;
         // an unpublished pin is inspected from Git, not asserted to be public.
-        if (!publicDelivery) await page.route("https://antonsoo.github.io/stoicheia/areas.html*", (route) => {
+        if (!publicDelivery) await page.route("https://anthonymerx.github.io/stoicheia/areas.html*", (route) => {
           const canonical = new URL(route.request().url()), local = new URL("areas.html", lesson);
           local.search = canonical.search; local.hash = canonical.hash;
           return route.fulfill({ status: 302, headers: { location: local.href } });
@@ -48,7 +48,7 @@ for (const [engine, launcher] of [["chromium", chromium], ["firefox", firefox]])
         const pinned = execFileSync("git", ["-C", repo, "show", `${pin[1]}:docs/areas-review.md`]);
         assert.ok(pinned.toString().includes("## Try the actual work"));
         if (publicDelivery) {
-          const raw = `https://raw.githubusercontent.com/antonsoo/stoicheia/${pin[1]}/docs/areas-review.md`;
+          const raw = `https://raw.githubusercontent.com/anthonymerx/stoicheia/${pin[1]}/docs/areas-review.md`;
           const response = await fetch(raw); assert.equal(response.status, 200);
           assert.deepEqual(Buffer.from(await response.arrayBuffer()), pinned);
         }

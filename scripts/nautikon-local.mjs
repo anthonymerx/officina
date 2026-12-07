@@ -9,7 +9,7 @@ await mkdir(out, { recursive: true });
 const projects = JSON.parse(await readFile("dist/projects.json", "utf8"));
 const entry = projects.find((p) => p.name === "nautikon");
 assert.equal(entry.status, "published");
-assert.equal(entry.demoUrl, "https://antonsoo.github.io/nautikon/");
+assert.equal(entry.demoUrl, "https://anthonymerx.github.io/nautikon/");
 const pin = /\/blob\/([a-f0-9]{40})\/docs\/review.md/.exec(entry.workshops[0].reviewUrl)?.[1];
 assert(pin, "The staged review must identify a local source commit");
 const review = execFileSync("git", ["-C", "../nautikon", "show", `${pin}:docs/review.md`]);
@@ -59,14 +59,14 @@ try {
         const p = await context.newPage();
         const errors = [];
         p.on("pageerror", (e) => errors.push(e.message));
-        await context.route("https://antonsoo.github.io/nautikon/**", async (route) => {
+        await context.route("https://anthonymerx.github.io/nautikon/**", async (route) => {
           try {
             await route.fulfill(await response("../nautikon/dist", route.request().url(), "/nautikon/"));
           } catch {
             await route.fulfill({ status: 404, body: "Not found" });
           }
         });
-        await context.route("https://github.com/antonsoo/nautikon/blob/**", (r) =>
+        await context.route("https://github.com/anthonymerx/nautikon/blob/**", (r) =>
           r.fulfill({ contentType: "text/plain; charset=utf-8", body: review }),
         );
         await p.goto(base);

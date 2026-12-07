@@ -42,7 +42,7 @@ for (const [engine, launcher] of [
         // The feature is local. Redirect its future canonical route explicitly;
         // an unpublished pin is inspected from Git, not asserted to be public.
         if (!publicDelivery)
-          await page.route("https://antonsoo.github.io/zygon/parabola.html*", (route) => {
+          await page.route("https://anthonymerx.github.io/zygon/parabola.html*", (route) => {
             const canonical = new URL(route.request().url()),
               local = new URL("parabola.html", lesson);
             local.search = canonical.search;
@@ -72,7 +72,7 @@ for (const [engine, launcher] of [
         const pinned = execFileSync("git", ["-C", repo, "show", `${pin[1]}:docs/parabola-review.md`]);
         assert.ok(pinned.toString().includes("## Try the actual work"));
         if (publicDelivery) {
-          const raw = `https://raw.githubusercontent.com/antonsoo/zygon/${pin[1]}/docs/parabola-review.md`;
+          const raw = `https://raw.githubusercontent.com/anthonymerx/zygon/${pin[1]}/docs/parabola-review.md`;
           const response = await fetch(raw);
           assert.equal(response.status, 200);
           assert.deepEqual(Buffer.from(await response.arrayBuffer()), pinned);

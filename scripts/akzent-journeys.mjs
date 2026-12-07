@@ -68,7 +68,7 @@ for (const [name, engine] of [
         if (!reviews.has(review)) {
           const pinned = execFileSync("git", ["-C", repo, "show", `${match[1]}:docs/audit.md`]);
           const response = await fetch(
-            `https://raw.githubusercontent.com/antonsoo/akzent/${match[1]}/docs/audit.md`,
+            `https://raw.githubusercontent.com/anthonymerx/akzent/${match[1]}/docs/audit.md`,
           );
           assert.equal(response.status, 200);
           assert.deepEqual(Buffer.from(await response.arrayBuffer()), pinned);
@@ -188,5 +188,5 @@ for (const [name, engine] of [
 }
 await writeFile(
   resolve(output, "review.json"),
-  `${JSON.stringify({ date: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "antonsoo.github.io", publicLessonAndReview: true, requestRedirection: false, records }, null, 2)}\n`,
+  `${JSON.stringify({ date: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "anthonymerx.github.io", publicLessonAndReview: true, requestRedirection: false, records }, null, 2)}\n`,
 );

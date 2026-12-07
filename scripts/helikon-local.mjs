@@ -32,7 +32,7 @@ for (const [engine, launcher] of [
         page.on("pageerror", (e) => errors.push(String(e)));
         // This addition is intentionally local. Redirect only its future canonical
         // lesson entry to the reviewed local build; do not imply public delivery.
-        await page.route("https://antonsoo.github.io/pyknon/helikon.html*", async (route) => {
+        await page.route("https://anthonymerx.github.io/pyknon/helikon.html*", async (route) => {
           const canonical = new URL(route.request().url()),
             local = new URL("helikon.html", lesson);
           local.search = canonical.search;

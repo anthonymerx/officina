@@ -292,7 +292,7 @@ async function exploreEarlier(page, id) {
     await page.getByRole("link", { name: "Temple plan", exact: true }).click();
     assert.ok((await page.locator("h1").innerText()).length > 10);
     await page.goto(
-      "https://antonsoo.github.io/gonia/transport.html?kind=wheels&w=8&h=6&r=7.5&angle=53&unit=feet&page=231#transport-workshop",
+      "https://anthonymerx.github.io/gonia/transport.html?kind=wheels&w=8&h=6&r=7.5&angle=53&unit=feet&page=231#transport-workshop",
     );
 
     assert.equal(await page.locator("#full-clearance").textContent(), "2.5 source feet");
@@ -429,9 +429,9 @@ async function exploreEarlier(page, id) {
 
 const earlierRoutes = {
   pyknon:
-    "https://antonsoo.github.io/pyknon/trial.html?string=repeat&density=2.25&test=1&a=220&sound=compare&p=2&page=37#trial",
-  gonia: "https://antonsoo.github.io/gonia/echea.html#ec-workshop",
-  stoicheia: "https://antonsoo.github.io/stoicheia/mesolabe.html#r=2&l=0.12&q=0.47&m=first&s=0&p=3&page=109",
+    "https://anthonymerx.github.io/pyknon/trial.html?string=repeat&density=2.25&test=1&a=220&sound=compare&p=2&page=37#trial",
+  gonia: "https://anthonymerx.github.io/gonia/echea.html#ec-workshop",
+  stoicheia: "https://anthonymerx.github.io/stoicheia/mesolabe.html#r=2&l=0.12&q=0.47&m=first&s=0&p=3&page=109",
 };
 async function nativeReading(page, selector, expected, scans) {
   const pending = page.waitForEvent("download");
@@ -466,7 +466,7 @@ async function explore(page, id) {
     await page.locator("#source-window img").evaluate(image=>image.decode());
     assert.match(await page.locator("#source-caption").innerText(), /102/);
     const packet=await nativeReading(page,"#save-reading","seked-frustum-reading.html",3);
-    await page.goto("https://antonsoo.github.io/seked/?p=59&rows=3&step=3&reading=written#reader");
+    await page.goto("https://anthonymerx.github.io/seked/?p=59&rows=3&step=3&reading=written#reader");
     return {exactNewVolume:74,recordedCalculationUnchanged:true,cornerPyramidsIsolated:true,editorNoteRead:true,nativePacket:packet,earlierLesson:await exploreEarlier(page,id)};
   }
   if (id === "pyknon" && new URL(page.url()).pathname.endsWith("tension.html")) {
@@ -485,7 +485,7 @@ async function explore(page, id) {
     await page.locator("#ts-source-status").filter({hasText:/page verified/}).waitFor();
     assert.match(await page.locator("#ts-passage-text").innerText(),/aeque graves/);
     const packet=await nativeReading(page,"#ts-save-html","pyknon-weighted-strings-reading.html",8);
-    await page.goto("https://antonsoo.github.io/pyknon/rhythm.html?total=6&up=2&unit=300&texture=joined&between=middle&sound=compare#rhythm");
+    await page.goto("https://anthonymerx.github.io/pyknon/rhythm.html?total=6&up=2&unit=300&texture=joined&between=middle&sound=compare#rhythm");
     return {originalIdealIntervalCents:600,claimedIntervalCents:1200,repairedLoad:24,sourceLoadRemains:12,LatinDifferenceRead:true,nativePacket:packet,earlierLesson:await explore(page,id)};
   }
   if (id === "haidao") {

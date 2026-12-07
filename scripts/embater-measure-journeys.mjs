@@ -14,7 +14,7 @@ const workshop = projects.find((p) => p.name === "embater").workshops.find((w) =
 const commit = /\/blob\/([a-f0-9]{40})\/docs\/count-audit.md$/.exec(workshop.reviewUrl)?.[1];
 assert(commit, "Use an immutable review revision");
 const review = execFileSync("git", ["-C", "../embater", "show", `${commit}:docs/count-audit.md`]);
-const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/embater/${commit}/docs/count-audit.md`);
+const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/embater/${commit}/docs/count-audit.md`);
 assert.equal(raw.status, 200);
 assert.deepEqual(Buffer.from(await raw.arrayBuffer()), review);
 const sha = (b) => createHash("sha256").update(b).digest("hex");

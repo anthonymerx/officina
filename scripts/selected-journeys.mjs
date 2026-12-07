@@ -3,7 +3,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { chromium, firefox, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/officina/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/officina/";
 const output = process.argv[3] ?? "/tmp/officina-selected";
 await mkdir(output, { recursive: true });
 const receipts = [];

@@ -12,14 +12,14 @@ assert(["local", "public"].includes(mode));
 await mkdir(output, { recursive: true });
 const projects = JSON.parse(await readFile("public/projects.json", "utf8"));
 const workshop = projects.find((p) => p.name === "grama").workshops.find((w) => w.id === "listening");
-const match = /^https:\/\/github.com\/antonsoo\/grama\/blob\/([a-f0-9]{40})\/(.+)$/.exec(
+const match = /^https:\/\/github.com\/anthonymerx\/grama\/blob\/([a-f0-9]{40})\/(.+)$/.exec(
   workshop.reviewUrl.split("#")[0],
 );
 assert(match, "Review is pinned to an immutable commit");
 const digest = (b) => createHash("sha256").update(b).digest("hex");
 const review = execFileSync("git", ["-C", "../grama", "show", `${match[1]}:${match[2]}`]);
 if (mode === "public") {
-  const response = await fetch(`https://raw.githubusercontent.com/antonsoo/grama/${match[1]}/${match[2]}`, {
+  const response = await fetch(`https://raw.githubusercontent.com/anthonymerx/grama/${match[1]}/${match[2]}`, {
     signal: AbortSignal.timeout(20000),
   });
   assert.equal(response.status, 200);
@@ -49,7 +49,7 @@ for (const [engine, launcher] of Object.entries({ chromium, firefox }).filter(
         serviceWorkers: mode === "local" ? "block" : "allow",
       });
       if (mode === "local")
-        await context.route("https://antonsoo.github.io/grama/**", async (route) => {
+        await context.route("https://anthonymerx.github.io/grama/**", async (route) => {
           const path = new URL(route.request().url()).pathname.slice("/grama/".length) || "index.html";
           assert(!path.includes(".."));
           const body = await readFile(resolve("../grama/dist", path));

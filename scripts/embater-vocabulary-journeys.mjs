@@ -47,7 +47,7 @@ for (const [engine, launcher] of Object.entries({ chromium, firefox })) {
       assert(commit);
       const doc = execFileSync("git", ["-C", "../embater", "show", `${commit}:docs/vocabulary-audit.md`]);
       const raw = await fetch(
-        `https://raw.githubusercontent.com/antonsoo/embater/${commit}/docs/vocabulary-audit.md`,
+        `https://raw.githubusercontent.com/anthonymerx/embater/${commit}/docs/vocabulary-audit.md`,
       );
       assert.equal(raw.status, 200);
       assert.deepEqual(Buffer.from(await raw.arrayBuffer()), doc);

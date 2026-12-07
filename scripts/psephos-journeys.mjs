@@ -20,7 +20,7 @@ const canonicalFiles = await Promise.all(
         file: resolve("dist", path),
       }),
     ),
-    { url: "https://antonsoo.github.io/psephos/", file: resolve(repo, "dist/index.html") },
+    { url: "https://anthonymerx.github.io/psephos/", file: resolve(repo, "dist/index.html") },
   ].map(async (item) => ({ url: item.url, bytes: await readFile(item.file) })),
 );
 async function canonical() {
@@ -93,7 +93,7 @@ for (const [name, engine] of [
         assert.ok(match);
         const pinned = execFileSync("git", ["-C", repo, "show", `${match[1]}:docs/audit.md`]);
         const response = await fetch(
-          `https://raw.githubusercontent.com/antonsoo/psephos/${match[1]}/docs/audit.md`,
+          `https://raw.githubusercontent.com/anthonymerx/psephos/${match[1]}/docs/audit.md`,
         );
         assert.equal(response.status, 200);
         assert.deepEqual(Buffer.from(await response.arrayBuffer()), pinned);
@@ -201,7 +201,7 @@ await writeFile(
     {
       date: new Date().toISOString(),
       catalogue,
-      publicCatalogue: new URL(catalogue).hostname === "antonsoo.github.io",
+      publicCatalogue: new URL(catalogue).hostname === "anthonymerx.github.io",
       publicLessonAndReview: true,
       requestRedirection: false,
       canonicalRecheckedAfterEveryJourney: true,

@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/antonsoo/gonia)
+Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/gonia)
 
 # PolyForm Noncommercial License 1.0.0
 

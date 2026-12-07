@@ -6,8 +6,8 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { chromium, firefox } from "@playwright/test";
-const base = "https://antonsoo.github.io/officina/",
-  lesson = "https://antonsoo.github.io/nautikon/",
+const base = "https://anthonymerx.github.io/officina/",
+  lesson = "https://anthonymerx.github.io/nautikon/",
   out = resolve("studies/nautikon-public");
 await mkdir(out, { recursive: true });
 const remote = await fetch(`${base}projects.json`);
@@ -19,7 +19,7 @@ assert.equal(entry.status, "published");
 assert.equal(entry.demoUrl, lesson);
 const pin = /\/blob\/([a-f0-9]{40})\/docs\/review.md/.exec(entry.workshops[0].reviewUrl)?.[1];
 assert(pin);
-const rawReview = await fetch(`https://raw.githubusercontent.com/antonsoo/nautikon/${pin}/docs/review.md`);
+const rawReview = await fetch(`https://raw.githubusercontent.com/anthonymerx/nautikon/${pin}/docs/review.md`);
 assert.equal(rawReview.status, 200);
 assert.equal(
   await rawReview.text(),

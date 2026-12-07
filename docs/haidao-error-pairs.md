@@ -4,7 +4,7 @@ Review date: 2026-11-04. Search **shared offset**, **independent errors** or the
 source term **相多** within Ancient world. The new matching workshop opens the
 actual Haidao uncertainty section and an immutable source review.
 
-The [pinned Haidao audit](https://github.com/antonsoo/haidao/blob/355abcc85c84853d47f2807da08daec7d45c8183/docs/audit.md#try-the-actual-work)
+The [pinned Haidao audit](https://github.com/anthonymerx/haidao/blob/355abcc85c84853d47f2807da08daec7d45c8183/docs/audit.md#try-the-actual-work)
 contains the learner operation, exact bounds, source/model limits and reproduced
 failure evidence. Its public-delivery review is separate. The existing project
 route still opens the original disputed-divisor lesson; its finding now explicitly
@@ -79,7 +79,7 @@ the new thumbnail, fonts, licenses and assets. It uses ordinary canonical URLs.
 
 [The public journey](evidence/haidao-error-pairs/public-journeys.json) repeats
 the complete procedure above in all four browser/width configurations. Start
-from [the saved catalogue search](https://antonsoo.github.io/officina/?q=shared+offset&audience=Ancient+world#catalogue).
+from [the saved catalogue search](https://anthonymerx.github.io/officina/?q=shared+offset&audience=Ancient+world#catalogue).
 The review is pinned to Haidao `355abcc85c84853d47f2807da08daec7d45c8183`;
 its anonymous raw bytes equal that commit. The actual lesson lands at its native
 fragment, accepts keyboard operations and exports its selected record. A
@@ -87,7 +87,7 @@ separate [Python Fraction artifact review](evidence/haidao-error-pairs/public-ar
 checks the twelve downloaded records by intersecting the point-defined sight
 lines, all original JPEG hashes, diagram markers and embedded CSV parity. The
 public app's offline export equals its online export. Haidao's own
-[real TLS outage review](https://github.com/antonsoo/haidao/blob/355abcc85c84853d47f2807da08daec7d45c8183/docs/audit-publication.md#a-real-public-https-outage)
+[real TLS outage review](https://github.com/anthonymerx/haidao/blob/355abcc85c84853d47f2807da08daec7d45c8183/docs/audit-publication.md#a-real-public-https-outage)
 is separate from the catalogue journey's browser-offline check.
 
 [The final cross-site pass](evidence/haidao-error-pairs/haidao-hosted-after.json)

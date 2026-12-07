@@ -43,14 +43,14 @@ for (const [name, engine] of [
       await expect(row).toBeVisible();
       const destination = await row.locator(".workshop-demo").getAttribute("href");
       const review = await row.locator(".workshop-review").getAttribute("href");
-      assert.equal(destination, "https://antonsoo.github.io/akzent/#inquiry");
+      assert.equal(destination, "https://anthonymerx.github.io/akzent/#inquiry");
       const match = /\/blob\/([a-f0-9]{40})\/docs\/inquiry-audit\.md#two-questions-two-rankings$/.exec(
         review,
       );
       assert.ok(match, "The review must name the immutable audited source and its two goals");
       const local = execFileSync("git", ["-C", lessonRepo, "show", `${match[1]}:docs/inquiry-audit.md`]);
       const raw = await fetch(
-        `https://raw.githubusercontent.com/antonsoo/akzent/${match[1]}/docs/inquiry-audit.md`,
+        `https://raw.githubusercontent.com/anthonymerx/akzent/${match[1]}/docs/inquiry-audit.md`,
       );
       assert.equal(raw.status, 200);
       assert.deepEqual(Buffer.from(await raw.arrayBuffer()), local);

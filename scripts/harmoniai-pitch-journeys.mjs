@@ -15,7 +15,7 @@ const commit = /\/blob\/([a-f0-9]{40})\/docs\/edition-audit.md#/.exec(workshop.r
 assert(commit, "The review must pin a complete immutable source revision");
 const document = execFileSync("git", ["-C", "../harmoniai", "show", `${commit}:docs/edition-audit.md`]);
 const raw = await fetch(
-  `https://raw.githubusercontent.com/antonsoo/harmoniai/${commit}/docs/edition-audit.md`,
+  `https://raw.githubusercontent.com/anthonymerx/harmoniai/${commit}/docs/edition-audit.md`,
 );
 assert.equal(raw.status, 200);
 assert.deepEqual(Buffer.from(await raw.arrayBuffer()), document);

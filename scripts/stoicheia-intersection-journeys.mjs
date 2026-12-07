@@ -16,7 +16,7 @@ assert.ok(pin);
 const review = execFileSync("git", ["-C", "../stoicheia", "show", `${pin[1]}:${pin[2]}`]);
 const hash = (b) => createHash("sha256").update(b).digest("hex");
 if (!localCourse) {
-  const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/stoicheia/${pin[1]}/${pin[2]}`);
+  const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/stoicheia/${pin[1]}/${pin[2]}`);
   assert.equal(raw.status, 200);
   assert.deepEqual(Buffer.from(await raw.arrayBuffer()), review);
 }
@@ -171,5 +171,5 @@ for (const [engine, launcher] of [
 }
 await writeFile(
   resolve(output, "receipt.json"),
-  `${JSON.stringify({ checkedAt: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "antonsoo.github.io", records }, null, 2)}\n`,
+  `${JSON.stringify({ checkedAt: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "anthonymerx.github.io", records }, null, 2)}\n`,
 );

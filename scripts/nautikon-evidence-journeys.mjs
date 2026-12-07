@@ -18,11 +18,11 @@ const match = /\/blob\/([a-f0-9]{40})\/(docs\/[^#]+)(?:#.*)?$/.exec(workshop.rev
 assert(match, "The review needs an immutable source commit");
 const review = execFileSync("git", ["-C", "../nautikon", "show", `${match[1]}:${match[2]}`]);
 let server;
-let base = "https://antonsoo.github.io/officina/";
-let lesson = "https://antonsoo.github.io/nautikon/";
+let base = "https://anthonymerx.github.io/officina/";
+let lesson = "https://anthonymerx.github.io/nautikon/";
 if (published) {
   assert.equal(await (await fetch(`${base}projects.json`)).text(), catalogue);
-  const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/nautikon/${match[1]}/${match[2]}`);
+  const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/nautikon/${match[1]}/${match[2]}`);
   assert.equal(raw.status, 200);
   assert.deepEqual(Buffer.from(await raw.arrayBuffer()), review);
   assert.equal(
@@ -90,11 +90,11 @@ try {
         });
         c.setDefaultTimeout(45000);
         if (!published) {
-          await c.route("https://antonsoo.github.io/nautikon/**", (r) =>
+          await c.route("https://anthonymerx.github.io/nautikon/**", (r) =>
             r.fulfill({
               status: 302,
               headers: {
-                Location: r.request().url().replace("https://antonsoo.github.io/nautikon/", lesson),
+                Location: r.request().url().replace("https://anthonymerx.github.io/nautikon/", lesson),
               },
             }),
           );

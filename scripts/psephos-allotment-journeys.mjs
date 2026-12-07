@@ -34,7 +34,7 @@ const canonicalFiles = await Promise.all(
       }),
     ),
     ...["attendance.html", "allotment.html"].map((path) => ({
-      url: `https://antonsoo.github.io/psephos/${path}`,
+      url: `https://anthonymerx.github.io/psephos/${path}`,
       file: resolve("../psephos/dist", path),
     })),
   ].map(async (item) => ({ ...item, bytes: await readFile(item.file) })),
@@ -92,7 +92,7 @@ for (const [name, engine] of [
         const match = /\/blob\/([a-f0-9]{40})\/(docs\/attendance-review\.md)#/.exec(review);
         assert(match);
         const pinned = execFileSync("git", ["-C", "../psephos", "show", `${match[1]}:${match[2]}`]);
-        const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/psephos/${match[1]}/${match[2]}`);
+        const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/psephos/${match[1]}/${match[2]}`);
         assert.equal(raw.status, 200);
         assert.deepEqual(Buffer.from(await raw.arrayBuffer()), pinned);
         await page.screenshot({ path: resolve(output, `${name}-${width}-${experiment.id}-catalogue.png`) });
@@ -233,5 +233,5 @@ for (const [name, engine] of [
 }
 await writeFile(
   resolve(output, "receipt.json"),
-  `${JSON.stringify({ date: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "antonsoo.github.io", publicLessons: true, canonicalRecheckedAfterEveryJourney: true, canonicalFiles: canonicalFiles.map((f) => ({ url: f.url, sha256: sha(f.bytes), bytes: f.bytes.length })), records }, null, 2)}\n`,
+  `${JSON.stringify({ date: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "anthonymerx.github.io", publicLessons: true, canonicalRecheckedAfterEveryJourney: true, canonicalFiles: canonicalFiles.map((f) => ({ url: f.url, sha256: sha(f.bytes), bytes: f.bytes.length })), records }, null, 2)}\n`,
 );

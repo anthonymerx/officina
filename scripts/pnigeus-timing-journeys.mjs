@@ -15,7 +15,7 @@ const workshop = project.workshops.find((w) => w.id === "pump-timing");
 const pin = /\/blob\/([a-f0-9]{40})\/docs\/audit.md#try-the-actual-work$/.exec(workshop.reviewUrl)?.[1];
 assert(pin);
 const pinned = execFileSync("git", ["-C", "../pnigeus", "show", `${pin}:docs/audit.md`]);
-const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/pnigeus/${pin}/docs/audit.md`);
+const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/pnigeus/${pin}/docs/audit.md`);
 assert(raw.ok);
 assert.deepEqual(Buffer.from(await raw.arrayBuffer()), pinned);
 const rows = [];

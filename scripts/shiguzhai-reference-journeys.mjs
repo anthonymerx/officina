@@ -49,9 +49,9 @@ const server = http.createServer(async (request, response) => {
 });
 await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
 const origin = `http://127.0.0.1:${server.address().port}`;
-const base = publicMode ? "https://antonsoo.github.io/officina/" : `${origin}/officina/`;
+const base = publicMode ? "https://anthonymerx.github.io/officina/" : `${origin}/officina/`;
 if (publicMode) {
-  const raw = `https://raw.githubusercontent.com/antonsoo/shiguzhai/${commit}/${reviewPath}`;
+  const raw = `https://raw.githubusercontent.com/anthonymerx/shiguzhai/${commit}/${reviewPath}`;
   const response = await fetch(raw, { signal: AbortSignal.timeout(20000) });
   assert.equal(response.status, 200);
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), review);
@@ -71,7 +71,7 @@ try {
         // These URLs retain their actual destinations while all bytes are from
         // local builds / the immutable local commit. This is not a hosted review.
         if (!publicMode)
-          await context.route("https://antonsoo.github.io/shiguzhai/**", async (route) => {
+          await context.route("https://anthonymerx.github.io/shiguzhai/**", async (route) => {
             const requested = new URL(route.request().url());
             const response = await fetch(origin + requested.pathname + requested.search);
             await route.fulfill({
@@ -81,7 +81,7 @@ try {
             });
           });
         if (!publicMode)
-          await context.route("https://github.com/antonsoo/shiguzhai/blob/**", async (route) => {
+          await context.route("https://github.com/anthonymerx/shiguzhai/blob/**", async (route) => {
             assert.equal(new URL(route.request().url()).pathname, new URL(workshop.reviewUrl).pathname);
             await route.fulfill({ contentType: "text/plain; charset=utf-8", body: review });
           });

@@ -56,7 +56,7 @@ const out = process.argv[2] ?? "/tmp/operated-portable.json",
 for (const p of packets)
   for (const ext of [p.htmlExtension ?? "html", "pdf"]) {
     const file = `examples/${p.stem}.${ext}`,
-      url = `https://raw.githubusercontent.com/antonsoo/${p.project}/${p.revision}/${file}`,
+      url = `https://raw.githubusercontent.com/anthonymerx/${p.project}/${p.revision}/${file}`,
       local = await readFile(path.join("..", p.project, file)),
       response = await fetch(url, { signal: AbortSignal.timeout(30000) });
     assert.equal(response.status, 200, url);

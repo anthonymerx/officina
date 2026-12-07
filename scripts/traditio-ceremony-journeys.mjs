@@ -56,7 +56,7 @@ for (const [engine, launcher] of Object.entries({ chromium, firefox })) {
       assert(commit);
       const expected = execFileSync("git", ["-C", "../traditio", "show", `${commit}:docs/ceremony-audit.md`]);
       const response = await fetch(
-        `https://raw.githubusercontent.com/antonsoo/traditio/${commit}/docs/ceremony-audit.md`,
+        `https://raw.githubusercontent.com/anthonymerx/traditio/${commit}/docs/ceremony-audit.md`,
       );
       assert.equal(response.status, 200);
       assert.deepEqual(Buffer.from(await response.arrayBuffer()), expected);

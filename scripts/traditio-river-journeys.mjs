@@ -75,7 +75,7 @@ for (const [name, engine] of [
       assert(commit);
       const reviewBytes = execFileSync("git", ["-C", "../traditio", "show", `${commit}:docs/river-audit.md`]);
       const response = await fetch(
-        `https://raw.githubusercontent.com/antonsoo/traditio/${commit}/docs/river-audit.md`,
+        `https://raw.githubusercontent.com/anthonymerx/traditio/${commit}/docs/river-audit.md`,
       );
       assert.equal(response.status, 200);
       assert.deepEqual(Buffer.from(await response.arrayBuffer()), reviewBytes);

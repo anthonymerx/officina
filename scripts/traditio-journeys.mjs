@@ -17,7 +17,7 @@ const workshop = project.workshops.find((item) => item.id === "counterexample");
 const pin = /\/blob\/([a-f0-9]{40})\/docs\/review\.md#try-the-actual-work$/.exec(workshop.reviewUrl);
 assert.ok(pin);
 const review = execFileSync("git", ["-C", source, "show", `${pin[1]}:docs/review.md`]);
-const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/traditio/${pin[1]}/docs/review.md`);
+const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/traditio/${pin[1]}/docs/review.md`);
 assert.equal(raw.status, 200);
 assert.deepEqual(Buffer.from(await raw.arrayBuffer()), review);
 const sha = (bytes) => createHash("sha256").update(bytes).digest("hex");

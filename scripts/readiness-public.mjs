@@ -94,7 +94,7 @@ const [project, destination] = process.argv.slice(2);
 assert.ok(Object.hasOwn(config, project), "Supply psephos, horos or traditio and an output directory.");
 assert.ok(destination);
 const repo = fileURLToPath(new URL(`../../${project}/`, import.meta.url));
-const base = `https://antonsoo.github.io/${project}/`;
+const base = `https://anthonymerx.github.io/${project}/`;
 const output = resolve(destination);
 await mkdir(output, { recursive: true });
 const sha = (b) => createHash("sha256").update(b).digest("hex");
@@ -154,11 +154,11 @@ proxy.on("connect", (request, client, head) => {
     client.end("HTTP/1.1 503 Offline audit\r\n\r\n");
     return;
   }
-  if (request.url !== "antonsoo.github.io:443") {
+  if (request.url !== "anthonymerx.github.io:443") {
     client.end("HTTP/1.1 403 Forbidden\r\n\r\n");
     return;
   }
-  const upstream = connect(443, "antonsoo.github.io");
+  const upstream = connect(443, "anthonymerx.github.io");
   for (const socket of [client, upstream]) {
     sockets.add(socket);
     socket.on("close", () => sockets.delete(socket));

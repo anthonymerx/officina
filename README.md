@@ -2,7 +2,7 @@
 
 Open-source work by Anthony Mercer.
 
-[Browse the site](https://antonsoo.github.io/officina/) · [GitHub](https://github.com/antonsoo) · [MIT](LICENSE)
+[Browse the site](https://anthonymerx.github.io/officina/) · [GitHub](https://github.com/anthonymerx) · [MIT](LICENSE)
 
 ![Officina's question menu beside the roof-proportion experiment](docs/assets/hero.png)
 
@@ -47,7 +47,7 @@ different version. [Source update history](docs/source-history.md).
 Node 24 or later:
 
 ```sh
-git clone https://github.com/antonsoo/officina && cd officina
+git clone https://github.com/anthonymerx/officina && cd officina
 npm ci
 npm run dev
 ```
@@ -67,7 +67,7 @@ search, explicit sharing, retry, phone layouts, themes and accessibility.
 To compare every hosted file with a local build:
 
 ```sh
-npm run verify:pages -- https://antonsoo.github.io/officina/ dist --out /tmp/officina-pages.json
+npm run verify:pages -- https://anthonymerx.github.io/officina/ dist --out /tmp/officina-pages.json
 ```
 
 Use `node scripts/verify-pages.mjs --help` for the exact options. Source publication,

@@ -17,7 +17,7 @@ const workshop = project.workshops.find((w) => w.id === "error-pairs");
 const pin = /\/blob\/([a-f0-9]{40})\/docs\/audit.md#try-the-actual-work$/.exec(workshop.reviewUrl)?.[1];
 assert(pin, "The review must be pinned to a source revision.");
 const local = execFileSync("git", ["-C", "../haidao", "show", `${pin}:docs/audit.md`]);
-const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/haidao/${pin}/docs/audit.md`);
+const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/haidao/${pin}/docs/audit.md`);
 assert(raw.ok);
 assert.ok(Buffer.from(await raw.arrayBuffer()).equals(local));
 const expectedIndex = await readFile("../haidao/dist/index.html");
@@ -121,7 +121,7 @@ for (const [engine, launcher] of [
       assert.ok(offline.equals(html));
       await context.setOffline(false);
       for (const suffix of ["", "index.html"]) {
-        const response = await fetch(new URL(suffix, "https://antonsoo.github.io/haidao/"));
+        const response = await fetch(new URL(suffix, "https://anthonymerx.github.io/haidao/"));
         assert.equal(response.status, 200);
         assert.ok(Buffer.from(await response.arrayBuffer()).equals(expectedIndex));
       }

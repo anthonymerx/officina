@@ -72,7 +72,7 @@ Actual screenshot of the measured circuit, outside aiming pegs and signed
 ledger. No scanned source page is included. Original diagram: Anthony Mercer,
 MIT. Original teaching text: Anthony Mercer, CC BY-SA 4.0; the screenshot is
 redistributed under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/
-Source: https://github.com/antonsoo/dioptra ; no visual alterations.
+Source: https://github.com/anthonymerx/dioptra ; no visual alterations.
 
 Stoicheia interior-route thumbnail (stoicheia.png, updated 2026-10-23)
 

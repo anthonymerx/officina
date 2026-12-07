@@ -37,7 +37,7 @@ for (const [engine, api] of [["chromium", chromium], ["firefox", firefox]]) {
       const match = /\/blob\/([a-f0-9]{40})\/docs\/conditional-review\.md#try-the-actual-work$/.exec(review);
       assert.ok(match);
       const pinned = execFileSync("git", ["-C", "../horos", "show", `${match[1]}:docs/conditional-review.md`]);
-      const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/horos/${match[1]}/docs/conditional-review.md`);
+      const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/horos/${match[1]}/docs/conditional-review.md`);
       assert.equal(raw.status, 200);
       assert.deepEqual(Buffer.from(await raw.arrayBuffer()), pinned);
       await row.locator("img").evaluate((i) => i.decode());
@@ -94,4 +94,4 @@ for (const [engine, api] of [["chromium", chromium], ["firefox", firefox]]) {
     }
   } finally { await browser.close(); }
 }
-await writeFile(resolve(output, "receipt.json"), JSON.stringify({ date: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "antonsoo.github.io", journeys }, null, 2) + "\n");
+await writeFile(resolve(output, "receipt.json"), JSON.stringify({ date: new Date().toISOString(), catalogue, publicCatalogue: new URL(catalogue).hostname === "anthonymerx.github.io", journeys }, null, 2) + "\n");

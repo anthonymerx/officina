@@ -29,7 +29,7 @@ const commit = /\/blob\/([a-f0-9]{40})\/docs\/craft-review.md#what-the-learner-c
 assert(commit);
 const reviewBytes = execFileSync("git", ["-C", "../traditio", "show", `${commit}:docs/craft-review.md`]);
 const sourceResponse = await fetch(
-  `https://raw.githubusercontent.com/antonsoo/traditio/${commit}/docs/craft-review.md`,
+  `https://raw.githubusercontent.com/anthonymerx/traditio/${commit}/docs/craft-review.md`,
 );
 assert.equal(sourceResponse.status, 200);
 assert.deepEqual(Buffer.from(await sourceResponse.arrayBuffer()), reviewBytes);
@@ -84,7 +84,7 @@ for (const [name, engine] of [
       const journey = await retainedRoomJourney({
         context,
         page,
-        base: "https://antonsoo.github.io/traditio/",
+        base: "https://anthonymerx.github.io/traditio/",
         kind: "craft",
         name,
         width,

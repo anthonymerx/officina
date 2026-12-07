@@ -13,8 +13,8 @@ await mkdir(output, { recursive: true });
 const { reviewPreview } = await import(pathToFileURL(path.join(source, "scripts/review-preview.mjs")));
 const catalogueServer = publicReview ? null : reviewPreview(process.cwd(), 4414);
 const workshopServer = publicReview ? null : reviewPreview(source, 4415);
-const catalogue = publicReview ? "https://antonsoo.github.io/officina/" : "http://127.0.0.1:4414/officina/";
-const workshop = publicReview ? "https://antonsoo.github.io/sammu/" : "http://127.0.0.1:4415/sammu/";
+const catalogue = publicReview ? "https://anthonymerx.github.io/officina/" : "http://127.0.0.1:4414/officina/";
+const workshop = publicReview ? "https://anthonymerx.github.io/sammu/" : "http://127.0.0.1:4415/sammu/";
 const rows = [];
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const edition = /const EDITION = "([a-f0-9]+)"/.exec(
@@ -50,7 +50,7 @@ try {
           // explicitly redirects its public destination to the reviewed build.
           // No public response or publication claim is substituted by this test.
           if (!publicReview)
-            await page.route("https://antonsoo.github.io/sammu/**", (route) => {
+            await page.route("https://anthonymerx.github.io/sammu/**", (route) => {
               const url = new URL(route.request().url());
               return route.fulfill({
                 status: 302,
@@ -80,7 +80,7 @@ try {
           const document = execFileSync("git", ["-C", source, "show", `${pin}:docs/audit.md`]);
           assert.match(document.toString(), /modern teaching signal/);
           if (publicReview) {
-            const raw = await fetch(`https://raw.githubusercontent.com/antonsoo/sammu/${pin}/docs/audit.md`);
+            const raw = await fetch(`https://raw.githubusercontent.com/anthonymerx/sammu/${pin}/docs/audit.md`);
             assert.equal(raw.status, 200);
             assert.deepEqual(Buffer.from(await raw.arrayBuffer()), document);
             await row.locator(".workshop-review").focus();

@@ -18,7 +18,7 @@ const pin = /\/blob\/([a-f0-9]{40})\/docs\/hoist-audit\.md#try-the-actual-work$/
 )?.[1];
 assert(pin, "The source review must use an immutable revision.");
 const document = execFileSync("git", ["-C", "../gonia", "show", `${pin}:docs/hoist-audit.md`]);
-const response = await fetch(`https://raw.githubusercontent.com/antonsoo/gonia/${pin}/docs/hoist-audit.md`);
+const response = await fetch(`https://raw.githubusercontent.com/anthonymerx/gonia/${pin}/docs/hoist-audit.md`);
 assert(response.ok);
 assert.deepEqual(Buffer.from(await response.arrayBuffer()), document);
 const manifest = JSON.parse(await readFile("../gonia/public/sources/hoist/manifest.json", "utf8"));

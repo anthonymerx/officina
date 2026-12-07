@@ -22,11 +22,11 @@ const report = {
 async function pinnedReview(url) {
   if (reviews.has(url)) return reviews.get(url);
   const u = new URL(url);
-  const m = /^\/antonsoo\/([^/]+)\/(blob|tree)\/([a-f0-9]{40})\/(.+)$/.exec(u.pathname);
+  const m = /^\/anthonymerx\/([^/]+)\/(blob|tree)\/([a-f0-9]{40})\/(.+)$/.exec(u.pathname);
   assert(m, `Expected immutable review: ${url}`);
   const file = m[4] + (m[2] === "tree" ? "/README.md" : "");
   const local = execFileSync("git", ["-C", resolve("..", m[1]), "show", `${m[3]}:${file}`]);
-  const raw = `https://raw.githubusercontent.com/antonsoo/${m[1]}/${m[3]}/${file}`;
+  const raw = `https://raw.githubusercontent.com/anthonymerx/${m[1]}/${m[3]}/${file}`;
   const response = await fetch(raw);
   assert.equal(response.status, 200, raw);
   const bytes = Buffer.from(await response.arrayBuffer());
