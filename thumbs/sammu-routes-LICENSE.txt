@@ -1,9 +1,9 @@
 Sammu route-comparison screenshot, copied without modification from
-https://github.com/antonsoo/sammu/blob/aac9654eb15c32397c043b14971721eee7a44757/docs/assets/routes-desktop.png
+https://github.com/anthonymerx/sammu/blob/aac9654eb15c32397c043b14971721eee7a44757/docs/assets/routes-desktop.png
 
 The MIT license for Officina does not replace the source license for this image.
 
-Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/antonsoo/sammu)
+Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/sammu)
 
 # PolyForm Noncommercial License 1.0.0
 
