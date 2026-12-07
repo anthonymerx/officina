@@ -3,8 +3,8 @@
     "name": "nautikon",
     "description": "Read an Athenian sea-loan agreement in Greek. Test a debt against missing voyage evidence, keep the facts behind a claim, and compare the transmitted cargo reports.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/nautikon",
-    "demoUrl": "https://antonsoo.github.io/nautikon/",
+    "repoUrl": "https://github.com/anthonymerx/nautikon",
+    "demoUrl": "https://anthonymerx.github.io/nautikon/",
     "thumbnail": "thumbs/nautikon-voyage.png",
     "status": "published",
     "searchTerms": [
@@ -36,8 +36,8 @@
       {
         "id": "departure",
         "title": "Which event changes the rate?",
-        "url": "https://antonsoo.github.io/nautikon/#bench",
-        "reviewUrl": "https://github.com/antonsoo/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/nautikon/#bench",
+        "reviewUrl": "https://github.com/anthonymerx/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work",
         "searchTerms": [
           "Arcturus",
           "ἐκπλεύσωσιν",
@@ -52,8 +52,8 @@
       {
         "id": "shortfall",
         "title": "Who bears the shortfall?",
-        "url": "https://antonsoo.github.io/nautikon/#default",
-        "reviewUrl": "https://github.com/antonsoo/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/nautikon/#default",
+        "reviewUrl": "https://github.com/anthonymerx/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work",
         "searchTerms": [
           "ὑποθήκη",
           "ἐλλείπῃ",
@@ -69,8 +69,8 @@
       {
         "id": "testimony",
         "title": "Does “not even 500” force 450?",
-        "url": "https://antonsoo.github.io/nautikon/testimony.html#evidence",
-        "reviewUrl": "https://github.com/antonsoo/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/nautikon/testimony.html#evidence",
+        "reviewUrl": "https://github.com/anthonymerx/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work",
         "searchTerms": [
           "οὐδὲ πεντακόσια",
           "τετρακόσια πεντήκοντα",
@@ -89,8 +89,8 @@
       {
         "id": "missing-evidence",
         "title": "A missing date. Two debts?",
-        "url": "https://antonsoo.github.io/nautikon/#evidence",
-        "reviewUrl": "https://github.com/antonsoo/nautikon/blob/df3b407e48adc1bf746e8fdaf47c58ac85d68a16/docs/departure-review.md#operate-the-investigation",
+        "url": "https://anthonymerx.github.io/nautikon/#evidence",
+        "reviewUrl": "https://github.com/anthonymerx/nautikon/blob/df3b407e48adc1bf746e8fdaf47c58ac85d68a16/docs/departure-review.md#operate-the-investigation",
         "searchTerms": [
           "missing departure",
           "missing date",
@@ -108,7 +108,7 @@
     ],
     "study": {
       "finding": "“Not even 500” allows 499. A deposition reporting 450 fixes the count conditionally; jars are not drachmas.",
-      "url": "https://github.com/antonsoo/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work"
+      "url": "https://github.com/anthonymerx/nautikon/blob/c355b44066979dd0744c770c64ce5fcd124cb076/docs/review.md#try-the-actual-work"
     },
     "tagline": "Change the voyage; read what the sea loan says",
     "subjects": ["law"],
@@ -138,13 +138,13 @@
     "name": "akzent",
     "description": "Risk an accent rule on Gothic and Sanskrit, keep the comparisons that resist it, then ask which older accents the fictional consonants can actually determine. Read Verner’s German beside complete source pages.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/akzent",
-    "demoUrl": "https://antonsoo.github.io/akzent/",
+    "repoUrl": "https://github.com/anthonymerx/akzent",
+    "demoUrl": "https://anthonymerx.github.io/akzent/",
     "thumbnail": "thumbs/akzent-comparison.png",
     "status": "published",
     "study": {
       "finding": "h / z / d singles out accent 1 with voicing first, yet permits all four when either order is allowed. The invented word keeps the assumptions visible.",
-      "url": "https://github.com/antonsoo/akzent/blob/a5fd8d20abcf80246d1d1bcc5a5a3635f4364be6/docs/audit.md#try-the-actual-work"
+      "url": "https://github.com/anthonymerx/akzent/blob/a5fd8d20abcf80246d1d1bcc5a5a3635f4364be6/docs/audit.md#try-the-actual-work"
     },
     "searchTerms": [
       "Verner",
@@ -163,8 +163,8 @@
       {
         "id": "resistant",
         "title": "Keep the word that resists the rule",
-        "url": "https://antonsoo.github.io/akzent/?word=which#selected-title",
-        "reviewUrl": "https://github.com/antonsoo/akzent/blob/a5fd8d20abcf80246d1d1bcc5a5a3635f4364be6/docs/audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/akzent/?word=which#selected-title",
+        "reviewUrl": "https://github.com/anthonymerx/akzent/blob/a5fd8d20abcf80246d1d1bcc5a5a3635f4364be6/docs/audit.md#try-the-actual-work",
         "searchTerms": [
           "katará",
           "hvaþar",
@@ -183,8 +183,8 @@
       {
         "id": "inverse",
         "title": "Can the consonants give the accent back?",
-        "url": "https://antonsoo.github.io/akzent/#infer",
-        "reviewUrl": "https://github.com/antonsoo/akzent/blob/a5fd8d20abcf80246d1d1bcc5a5a3635f4364be6/docs/audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/akzent/#infer",
+        "reviewUrl": "https://github.com/anthonymerx/akzent/blob/a5fd8d20abcf80246d1d1bcc5a5a3635f4364be6/docs/audit.md#try-the-actual-work",
         "searchTerms": [
           "akasatam",
           "inverse accent",
@@ -203,8 +203,8 @@
       {
         "id": "next-reading",
         "title": "Which consonant would you read next?",
-        "url": "https://antonsoo.github.io/akzent/#inquiry",
-        "reviewUrl": "https://github.com/antonsoo/akzent/blob/66610a4c480120d0fd16dd926c5e325cb6e78163/docs/inquiry-audit.md#two-questions-two-rankings",
+        "url": "https://anthonymerx.github.io/akzent/#inquiry",
+        "reviewUrl": "https://github.com/anthonymerx/akzent/blob/66610a4c480120d0fd16dd926c5e325cb6e78163/docs/inquiry-audit.md#two-questions-two-rankings",
         "searchTerms": [
           "next consonant",
           "accent positions",
@@ -248,13 +248,13 @@
     "name": "psephos",
     "description": "Exchange who attends, move juror tickets and cast a concealed Athenian vote. Inspect exact chances, unequal count-pattern weights and what a total can reveal; read the Greek beside full printed witnesses.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/psephos",
-    "demoUrl": "https://antonsoo.github.io/psephos/",
+    "repoUrl": "https://github.com/anthonymerx/psephos",
+    "demoUrl": "https://anthonymerx.github.io/psephos/",
     "thumbnail": "thumbs/psephos-casting.png",
     "status": "published",
     "study": {
       "finding": "Five/five permits 252 assignments when no individual choices are known. Knowing the five pierced choices forces the remaining five solid.",
-      "url": "https://github.com/antonsoo/psephos/blob/2deaf7db790c343b8a6fbfedb6f88ee2755a04e1/docs/audit.md#try-the-actual-work"
+      "url": "https://github.com/anthonymerx/psephos/blob/2deaf7db790c343b8a6fbfedb6f88ee2755a04e1/docs/audit.md#try-the-actual-work"
     },
     "searchTerms": [
       "ψῆφος",
@@ -278,8 +278,8 @@
       {
         "id": "casting",
         "title": "Two ballots. One unseen vote.",
-        "url": "https://antonsoo.github.io/psephos/#workbench",
-        "reviewUrl": "https://github.com/antonsoo/psephos/blob/2deaf7db790c343b8a6fbfedb6f88ee2755a04e1/docs/audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/psephos/#workbench",
+        "reviewUrl": "https://github.com/anthonymerx/psephos/blob/2deaf7db790c343b8a6fbfedb6f88ee2755a04e1/docs/audit.md#try-the-actual-work",
         "searchTerms": [
           "πιέζων",
           "κύριος",
@@ -298,8 +298,8 @@
       {
         "id": "inference",
         "title": "What can the count reveal?",
-        "url": "https://antonsoo.github.io/psephos/#inference",
-        "reviewUrl": "https://github.com/antonsoo/psephos/blob/2deaf7db790c343b8a6fbfedb6f88ee2755a04e1/docs/audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/psephos/#inference",
+        "reviewUrl": "https://github.com/anthonymerx/psephos/blob/2deaf7db790c343b8a6fbfedb6f88ee2755a04e1/docs/audit.md#try-the-actual-work",
         "searchTerms": [
           "εὐαρίθμητοι",
           "known votes",
@@ -317,8 +317,8 @@
       {
         "id": "attendance",
         "title": "Enough in total. One group empty.",
-        "url": "https://antonsoo.github.io/psephos/attendance.html#attendance",
-        "reviewUrl": "https://github.com/antonsoo/psephos/blob/93aef778494fc053c2c31226be5c5cc8f99c6701/docs/attendance-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/psephos/attendance.html#attendance",
+        "reviewUrl": "https://github.com/anthonymerx/psephos/blob/93aef778494fc053c2c31226be5c5cc8f99c6701/docs/attendance-review.md#try-the-actual-work",
         "searchTerms": [
           "παραπλησίως ἴσοι",
           "turnout",
@@ -338,8 +338,8 @@
       {
         "id": "allotment",
         "title": "One cube. Five tickets.",
-        "url": "https://antonsoo.github.io/psephos/allotment.html#allotment",
-        "reviewUrl": "https://github.com/antonsoo/psephos/blob/93aef778494fc053c2c31226be5c5cc8f99c6701/docs/attendance-review.md#try-the-row-selection-comparison",
+        "url": "https://anthonymerx.github.io/psephos/allotment.html#allotment",
+        "reviewUrl": "https://github.com/anthonymerx/psephos/blob/93aef778494fc053c2c31226be5c5cc8f99c6701/docs/attendance-review.md#try-the-row-selection-comparison",
         "searchTerms": [
           "κατὰ πέντε πινάκια εἷς",
           "κύβοι",
@@ -385,13 +385,13 @@
     "name": "embater",
     "description": "Read Vitruvius in Latin, hold a temple count fixed and change its proportions. Compare uncertain plans, roofs and a measured Erechtheion doorway; keep illustrated readings with complete sources.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/embater",
-    "demoUrl": "https://antonsoo.github.io/embater/compare.html",
+    "repoUrl": "https://github.com/anthonymerx/embater",
+    "demoUrl": "https://anthonymerx.github.io/embater/compare.html",
     "thumbnail": "thumbs/embater-count.png",
     "status": "published",
     "study": {
       "finding": "For six columns across, doubling five spaces gives eleven along the side. Compare the prescription with 31 Perseus records; two restorations are uncertain.",
-      "url": "https://github.com/antonsoo/embater/blob/1004ec903438e38ae7409724cab4c5f02c733db2/docs/count-review.md"
+      "url": "https://github.com/anthonymerx/embater/blob/1004ec903438e38ae7409724cab4c5f02c733db2/docs/count-review.md"
     },
     "searchTerms": [
       "Vitruvius",
@@ -423,8 +423,8 @@
       {
         "id": "count",
         "title": "Count the spaces",
-        "url": "https://antonsoo.github.io/embater/compare.html",
-        "reviewUrl": "https://github.com/antonsoo/embater/blob/1004ec903438e38ae7409724cab4c5f02c733db2/docs/count-review.md",
+        "url": "https://anthonymerx.github.io/embater/compare.html",
+        "reviewUrl": "https://github.com/anthonymerx/embater/blob/1004ec903438e38ae7409724cab4c5f02c733db2/docs/count-review.md",
         "searchTerms": ["intercolumnia", "totidem bis", "count columns", "temple counts", "Selinus C"],
         "summary": "Choose which noun to double, compare 31 temple records, and save a source-backed illustrated reading. Two uncertain restorations can be included in the tally.",
         "thumbnail": "thumbs/embater-count.png"
@@ -432,8 +432,8 @@
       {
         "id": "measure",
         "title": "Same columns. A different rectangle?",
-        "url": "https://antonsoo.github.io/embater/compare.html?temple=priene-temple-of-athena&measure=record#count-measuring",
-        "reviewUrl": "https://github.com/antonsoo/embater/blob/558f5b194758bcb2172404d3ec9d9dc230fd8024/docs/count-audit.md",
+        "url": "https://anthonymerx.github.io/embater/compare.html?temple=priene-temple-of-athena&measure=record#count-measuring",
+        "reviewUrl": "https://github.com/anthonymerx/embater/blob/558f5b194758bcb2172404d3ec9d9dc230fd8024/docs/count-audit.md",
         "searchTerms": [
           "longitudo operis",
           "axial pitch",
@@ -448,8 +448,8 @@
       {
         "id": "plans",
         "title": "34 or 38 columns? Read the assumptions",
-        "url": "https://antonsoo.github.io/embater/plans.html#type=dipteral&clear=2&flank=17",
-        "reviewUrl": "https://github.com/antonsoo/embater/blob/2c49ccf3ccc80dc08e53cd38e9858bc11f6433e8/docs/plan-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/embater/plans.html#type=dipteral&clear=2&flank=17",
+        "reviewUrl": "https://github.com/anthonymerx/embater/blob/2c49ccf3ccc80dc08e53cd38e9858bc11f6433e8/docs/plan-audit.md#try-the-actual-work",
         "searchTerms": [
           "amphiprostyle",
           "ἀμφιπρόστυλος",
@@ -467,8 +467,8 @@
       {
         "id": "doorways",
         "title": "A half changes the doorway",
-        "url": "https://antonsoo.github.io/embater/doorways.html",
-        "reviewUrl": "https://github.com/antonsoo/embater/blob/db1abef0c1885407e764aa4618431f9d2d2ab29d/docs/doorway-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/embater/doorways.html",
+        "reviewUrl": "https://github.com/anthonymerx/embater/blob/db1abef0c1885407e764aa4618431f9d2d2ab29d/docs/doorway-review.md#try-the-actual-work",
         "searchTerms": [
           "semis",
           "thyromaton",
@@ -488,8 +488,8 @@
       {
         "id": "erechtheion",
         "title": "Almost a double square",
-        "url": "https://antonsoo.github.io/embater/doorways.html#measured-doorway",
-        "reviewUrl": "https://github.com/antonsoo/embater/blob/db1abef0c1885407e764aa4618431f9d2d2ab29d/docs/doorway-review.md#almost-a-double-square",
+        "url": "https://anthonymerx.github.io/embater/doorways.html#measured-doorway",
+        "reviewUrl": "https://github.com/anthonymerx/embater/blob/db1abef0c1885407e764aa4618431f9d2d2ab29d/docs/doorway-review.md#almost-a-double-square",
         "searchTerms": [
           "Erechtheion",
           "Erechtheum",
@@ -510,8 +510,8 @@
       {
         "id": "vocabulary",
         "title": "Find a column's eye",
-        "url": "https://antonsoo.github.io/embater/drill.html#deck=ionic&lang=la&mode=study&part=oculus",
-        "reviewUrl": "https://github.com/antonsoo/embater/blob/8fc4d7b5576391d81a54e7c32d22767e6d065f78/docs/vocabulary-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/embater/drill.html#deck=ionic&lang=la&mode=study&part=oculus",
+        "reviewUrl": "https://github.com/anthonymerx/embater/blob/8fc4d7b5576391d81a54e7c32d22767e6d065f78/docs/vocabulary-audit.md#try-the-actual-work",
         "searchTerms": [
           "centrum oculi",
           "oculus",
@@ -528,8 +528,8 @@
       {
         "id": "roof",
         "title": "How tall is the ornament?",
-        "url": "https://antonsoo.github.io/embater/#order=doric&columns=6&view=roof&trial=0.5",
-        "reviewUrl": "https://github.com/antonsoo/embater/blob/a19a6129bfb759b7c931f3e825714f475fabc429/docs/roof-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/embater/#order=doric&columns=6&view=roof&trial=0.5",
+        "reviewUrl": "https://github.com/anthonymerx/embater/blob/a19a6129bfb759b7c931f3e825714f475fabc429/docs/roof-audit.md#try-the-actual-work",
         "searchTerms": [
           "acroterion",
           "acroteria",
@@ -574,13 +574,13 @@
     "name": "harmoniai",
     "description": "Compare the pitch of one named Greek string across stated tuning models, hear Greek and modern Dorian from the same starting note, and explore Bharata’s two-vīṇā demonstration.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/harmoniai",
-    "demoUrl": "https://antonsoo.github.io/harmoniai/",
+    "repoUrl": "https://github.com/anthonymerx/harmoniai",
+    "demoUrl": "https://anthonymerx.github.io/harmoniai/",
     "thumbnail": "thumbs/harmoniai.webp",
     "status": "published",
     "study": {
       "finding": "Cleonides' two descriptions of the octaves agree; on white keys his Dorian is today's Phrygian, and his Phrygian today's Dorian.",
-      "url": "https://github.com/antonsoo/harmoniai/blob/1a59ffde9daff9f3e3215e9ec182df9c4116a087/README.md#cleonides-checks-himself"
+      "url": "https://github.com/anthonymerx/harmoniai/blob/1a59ffde9daff9f3e3215e9ec182df9c4116a087/README.md#cleonides-checks-himself"
     },
     "searchTerms": [
       "Cleonides",
@@ -612,8 +612,8 @@
       {
         "id": "pitches",
         "title": "Does a Greek string name fix its pitch?",
-        "url": "https://antonsoo.github.io/harmoniai/?species=6&mese=330&selected=12&orientation=pitch#pitches",
-        "reviewUrl": "https://github.com/antonsoo/harmoniai/blob/a7bc7542e3f518039e649f11ffb102e876d5b650/docs/edition-audit.md#what-the-learner-sees",
+        "url": "https://anthonymerx.github.io/harmoniai/?species=6&mese=330&selected=12&orientation=pitch#pitches",
+        "reviewUrl": "https://github.com/anthonymerx/harmoniai/blob/a7bc7542e3f518039e649f11ffb102e876d5b650/docs/edition-audit.md#what-the-learner-sees",
         "searchTerms": [
           "τρίτη ὑπερβολαίων",
           "tritē hyperbolaiōn",
@@ -630,8 +630,8 @@
       {
         "id": "names",
         "title": "Which Dorian? Hear the names move",
-        "url": "https://antonsoo.github.io/harmoniai/compare.html?name=dorian#listen",
-        "reviewUrl": "https://github.com/antonsoo/harmoniai/blob/ea7d7170c0aa0e2199f7f7f6b8b5d9a2a1c2ab23/docs/name-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/harmoniai/compare.html?name=dorian#listen",
+        "reviewUrl": "https://github.com/anthonymerx/harmoniai/blob/ea7d7170c0aa0e2199f7f7f6b8b5d9a2a1c2ab23/docs/name-audit.md#try-the-actual-work",
         "searchTerms": [
           "Dorian",
           "Phrygian",
@@ -649,8 +649,8 @@
       {
         "id": "assumptions",
         "title": "The same meetings, unequal lowerings",
-        "url": "https://antonsoo.github.io/harmoniai/vina.html#assumptions",
-        "reviewUrl": "https://github.com/antonsoo/harmoniai/blob/1a59ffde9daff9f3e3215e9ec182df9c4116a087/docs/publication-review.md",
+        "url": "https://anthonymerx.github.io/harmoniai/vina.html#assumptions",
+        "reviewUrl": "https://github.com/anthonymerx/harmoniai/blob/1a59ffde9daff9f3e3215e9ec182df9c4116a087/docs/publication-review.md",
         "searchTerms": [
           "unequal lowerings",
           "equal srutis",
@@ -703,13 +703,13 @@
     "name": "haidao",
     "description": "Test Liu Hui’s sea-island recipe against two sightings, read Classical Chinese, and compare independent errors with shared additive offsets.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/haidao",
-    "demoUrl": "https://antonsoo.github.io/haidao/?pole=5&gap=1000&front=123&rear=127&error=0&choice=gap&step=0&read=6&page=11#survey",
+    "repoUrl": "https://github.com/anthonymerx/haidao",
+    "demoUrl": "https://anthonymerx.github.io/haidao/?pole=5&gap=1000&front=123&rear=127&error=0&choice=gap&step=0&read=6&page=11#survey",
     "thumbnail": "thumbs/haidao.png",
     "status": "published",
     "study": {
       "finding": "The pole-gap divisor passes the first sighting but misses the second by 4980/127 bu. Independent ±2 bu retreat errors leave no finite upper height bound.",
-      "url": "https://github.com/antonsoo/haidao/blob/f42a7c4681799710aa617a7bcc14e29a21335580/docs/review.md#try-the-received-wording"
+      "url": "https://github.com/anthonymerx/haidao/blob/f42a7c4681799710aa617a7bcc14e29a21335580/docs/review.md#try-the-received-wording"
     },
     "searchTerms": [
       "Liu Hui",
@@ -740,8 +740,8 @@
       {
         "id": "error-pairs",
         "title": "Same allowance. Different islands.",
-        "url": "https://antonsoo.github.io/haidao/?error=2&probe=99&rearProbe=-99&read=6&page=11&step=6#uncertainty",
-        "reviewUrl": "https://github.com/antonsoo/haidao/blob/355abcc85c84853d47f2807da08daec7d45c8183/docs/audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/haidao/?error=2&probe=99&rearProbe=-99&read=6&page=11&step=6#uncertainty",
+        "reviewUrl": "https://github.com/anthonymerx/haidao/blob/355abcc85c84853d47f2807da08daec7d45c8183/docs/audit.md#try-the-actual-work",
         "searchTerms": [
           "shared offset",
           "equal errors",
@@ -784,13 +784,13 @@
     "name": "rajju",
     "description": "Place Āpastamba’s four corner pegs with marked cords. Separate the grip from the stake, compare four procedures, and read Sanskrit beside original pages; explore circle and diagonal rules too.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/rajju",
-    "demoUrl": "https://antonsoo.github.io/rajju/field.html?corner=en&method=one&grip=1500&stake=mark#field-workshop",
+    "repoUrl": "https://github.com/anthonymerx/rajju",
+    "demoUrl": "https://anthonymerx.github.io/rajju/field.html?corner=en&method=one&grip=1500&stake=mark#field-workshop",
     "thumbnail": "thumbs/rajju.png",
     "status": "published",
     "study": {
       "finding": "Holding at 15 makes a perpendicular; staking at 12 gives the prescribed ground. Staking both eastern grips changes area from 972 to 1080.",
-      "url": "https://github.com/antonsoo/rajju/blob/12e1ddf3b0b53ca65f48c0f39a0cb2439fbcf02e/docs/field-model.md#what-can-be-learned"
+      "url": "https://github.com/anthonymerx/rajju/blob/12e1ddf3b0b53ca65f48c0f39a0cb2439fbcf02e/docs/field-model.md#what-can-be-learned"
     },
     "searchTerms": [
       "Āpastamba",
@@ -808,8 +808,8 @@
       {
         "id": "cord-errors",
         "title": "Same error. Different miss.",
-        "url": "https://antonsoo.github.io/rajju/field.html?corner=en&nearerr=10&farerr=0#cord-errors",
-        "reviewUrl": "https://github.com/antonsoo/rajju/blob/cf3126955c2c61179a13700c48326856f136e274/docs/readiness-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/rajju/field.html?corner=en&nearerr=10&farerr=0#cord-errors",
+        "reviewUrl": "https://github.com/anthonymerx/rajju/blob/cf3126955c2c61179a13700c48326856f136e274/docs/readiness-audit.md#try-the-actual-work",
         "searchTerms": [
           "cord errors",
           "measurement errors",
@@ -867,21 +867,21 @@
     "name": "pnigeus",
     "description": "Read Hero’s Greek beside the source page. Compare a water-organ hemisphere, cylinder and cone; explore pressure, air reserve, pumping and Vitruvius’s Latin.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/pnigeus",
-    "demoUrl": "https://antonsoo.github.io/pnigeus/shapes.html?r=40&fill=roof&plan=octagon&drop=30&form=hemisphere&phase=after#shape-workshop",
+    "repoUrl": "https://github.com/anthonymerx/pnigeus",
+    "demoUrl": "https://anthonymerx.github.io/pnigeus/shapes.html?r=40&fill=roof&plan=octagon&drop=30&form=hemisphere&phase=after#shape-workshop",
     "thumbnail": "thumbs/pnigeus.png",
     "status": "published",
     "study": {
       "finding": "In the 80 cm model, a 30% pressure drop loses 49.97 L of chamber space but supplies 54.72 ambient L. Halving radius divides space by eight.",
-      "url": "https://github.com/antonsoo/pnigeus/blob/2a1f13c6328bd3fd449bd0352a16f201c9805c62/docs/shapes-review.md#what-can-be-learned"
+      "url": "https://github.com/anthonymerx/pnigeus/blob/2a1f13c6328bd3fd449bd0352a16f201c9805c62/docs/shapes-review.md#what-can-be-learned"
     },
     "searchTerms": ["music"],
     "workshops": [
       {
         "id": "pump-timing",
         "title": "Must you spend all your air?",
-        "url": "https://antonsoo.github.io/pnigeus/timing.html?tank=6&pipes=1&strokes=7.0.0.0.0.0#timing",
-        "reviewUrl": "https://github.com/antonsoo/pnigeus/blob/dea993263241af26ed5aad4561ea19736d6544c0/docs/audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/pnigeus/timing.html?tank=6&pipes=1&strokes=7.0.0.0.0.0#timing",
+        "reviewUrl": "https://github.com/anthonymerx/pnigeus/blob/dea993263241af26ed5aad4561ea19736d6544c0/docs/audit.md#try-the-actual-work",
         "searchTerms": [
           "pump timing",
           "unused air",
@@ -942,13 +942,13 @@
     "name": "sammu",
     "description": "Follow an Old Babylonian retuning procedure on nine strings. Retune by ear with isolated partials, hear overtones, learn Akkadian terms, and keep exact pitch histories from a Mesopotamian model.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/sammu",
-    "demoUrl": "https://antonsoo.github.io/sammu/?start=isartum&a=440&companions=octave&sound=plucked&moves=LLLLLLL#cycle",
+    "repoUrl": "https://github.com/anthonymerx/sammu",
+    "demoUrl": "https://anthonymerx.github.io/sammu/?start=isartum&a=440&companions=octave&sound=plucked&moves=LLLLLLL#cycle",
     "thumbnail": "thumbs/sammu.png",
     "status": "published",
     "study": {
       "finding": "Seven retunings return the name while shifting every pitch in the 4/3–3/2 model; reversing the route restores the exact starting frequencies.",
-      "url": "https://github.com/antonsoo/sammu/blob/c671f39ca9405933132831a0a2f88c4f568f47af/docs/review.md#what-can-be-learned"
+      "url": "https://github.com/anthonymerx/sammu/blob/c671f39ca9405933132831a0a2f88c4f568f47af/docs/review.md#what-can-be-learned"
     },
     "searchTerms": [
       "music",
@@ -976,8 +976,8 @@
       {
         "id": "live",
         "title": "Turn the string while it sounds",
-        "url": "https://antonsoo.github.io/sammu/practice.html?moves=LL&listen=partials&cents=110#practice",
-        "reviewUrl": "https://github.com/antonsoo/sammu/blob/c26656e1f9b0b4e572c95a744c51bb956b4582bb/docs/audit.md#hear-the-adjustment",
+        "url": "https://anthonymerx.github.io/sammu/practice.html?moves=LL&listen=partials&cents=110#practice",
+        "reviewUrl": "https://github.com/anthonymerx/sammu/blob/c26656e1f9b0b4e572c95a744c51bb956b4582bb/docs/audit.md#hear-the-adjustment",
         "summary": "Keep the pair sounding as you adjust one string. Hear the beats slow down, then rise beyond the alignment; reveal the measurements afterward. This is a modern numerical realization of the reconstructed procedure.",
         "searchTerms": [
           "Mesopotamia",
@@ -1002,8 +1002,8 @@
       {
         "id": "routes",
         "title": "Two roads, one tuning",
-        "url": "https://antonsoo.github.io/sammu/routes.html?moves=LLLLLLL&target=embubum#comparison",
-        "reviewUrl": "https://github.com/antonsoo/sammu/blob/edc9a242021d0cc8c1df05f0849da73fbe61387c/docs/routes-review.md#the-learning-gap",
+        "url": "https://anthonymerx.github.io/sammu/routes.html?moves=LLLLLLL&target=embubum#comparison",
+        "reviewUrl": "https://github.com/anthonymerx/sammu/blob/edc9a242021d0cc8c1df05f0849da73fbe61387c/docs/routes-review.md#the-learning-gap",
         "summary": "Fork the same actual pitches, then loosen and tighten to one destination name. Hear the two endpoints; transpose one and test every string. The exact frequency gap belongs to an explicit modern realization of the reconstructed procedure.",
         "searchTerms": [
           "two roads",
@@ -1060,13 +1060,13 @@
     "name": "seked",
     "description": "Dissect a square frustum into nine pieces; keep the Moscow papyrus calculation separate from the modern proof. Read six Rhind slope exercises, compare face and corner sections, and inspect the printed sources.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/seked",
-    "demoUrl": "https://antonsoo.github.io/seked/frustum.html?a=4&b=2&h=6&spread=80&turn=35&cut=50&part=all&step=1&source=102#pieces",
+    "repoUrl": "https://github.com/anthonymerx/seked",
+    "demoUrl": "https://anthonymerx.github.io/seked/frustum.html?a=4&b=2&h=6&spread=80&turn=35&cut=50&part=all&step=1&source=102#pieces",
     "thumbnail": "thumbs/seked-frustum.png",
     "status": "published",
     "study": {
       "finding": "Separate nine solid pieces: 4,2,6 gives 56. Averaging the end areas gives 60; the midpoint estimate gives 54.",
-      "url": "https://github.com/antonsoo/seked/blob/ba526b06e7d75a650529a20fa0fcc850c7e0c349/docs/frustum-review.md#result"
+      "url": "https://github.com/anthonymerx/seked/blob/ba526b06e7d75a650529a20fa0fcc850c7e0c349/docs/frustum-review.md#result"
     },
     "searchTerms": [
       "Egyptian mathematics",
@@ -1123,13 +1123,13 @@
     "name": "shiguzhai",
     "description": "Keep Chinese bell measurements separate from modern key labels. Cross exact reference boundaries in Shiguzhai, then explore Piao-shi bending patterns and a maker’s Chinese proportions.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/shiguzhai",
-    "demoUrl": "https://antonsoo.github.io/shiguzhai/shuang.html?bell=p08&strike=22&tuning=measured&rule=successive&read=4&scale=200#bench",
+    "repoUrl": "https://github.com/anthonymerx/shiguzhai",
+    "demoUrl": "https://anthonymerx.github.io/shiguzhai/shuang.html?bell=p08&strike=22&tuning=measured&rule=successive&read=4&scale=200#bench",
     "thumbnail": "thumbs/shiguzhai-shuang.png",
     "status": "published",
     "study": {
       "finding": "The model strike changes a mixture of 1214.1/1486.8 Hz; two readings predict a mouth depth of 6 or 6.4 for a ridge length of ten.",
-      "url": "https://github.com/antonsoo/shiguzhai/blob/fc13b9747b4ed34297697fff81809a0226312e1c/docs/shuang-review.md#what-a-learner-can-do"
+      "url": "https://github.com/anthonymerx/shiguzhai/blob/fc13b9747b4ed34297697fff81809a0226312e1c/docs/shuang-review.md#what-a-learner-can-do"
     },
     "searchTerms": [
       "music",
@@ -1158,8 +1158,8 @@
         "id": "reference-boundaries",
         "title": "Cross a label boundary; keep the bell pitches",
         "summary": "Compare the same 87 reported entries at A4 = 439.523 and 439.524 Hz: nine modern keys become ten. Hear the unchanged pitches and keep both references with the source table.",
-        "url": "https://antonsoo.github.io/shiguzhai/?bell=I&a=280&b=269&group=burial&values=all&reference=439.524&against=439.523#reference",
-        "reviewUrl": "https://github.com/antonsoo/shiguzhai/blob/fa723942669e0b9b18c2b1c5e214d16d6529a434/docs/reference-audit.md#what-a-learner-can-do",
+        "url": "https://anthonymerx.github.io/shiguzhai/?bell=I&a=280&b=269&group=burial&values=all&reference=439.524&against=439.523#reference",
+        "reviewUrl": "https://github.com/anthonymerx/shiguzhai/blob/fa723942669e0b9b18c2b1c5e214d16d6529a434/docs/reference-audit.md#what-a-learner-can-do",
         "searchTerms": [
           "Shiguzhai",
           "石鼓寨",
@@ -1218,13 +1218,13 @@
     "name": "pyknon",
     "description": "Translate Greek musical signs without changing the notes. Compare two alphabets and two table functions; hear ancient musical arguments through explicit modern models and read their printed evidence.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/pyknon",
-    "demoUrl": "https://antonsoo.github.io/pyknon/notation.html#translation",
+    "repoUrl": "https://github.com/anthonymerx/pyknon",
+    "demoUrl": "https://anthonymerx.github.io/pyknon/notation.html#translation",
     "thumbnail": "thumbs/pyknon-notation.webp",
     "status": "published",
     "study": {
       "finding": "Two copied shapes change two notes. Hold both tables’ mesai at a modern 330 Hz: iota becomes 330 or 440 Hz. Both printed functions remain.",
-      "url": "https://github.com/antonsoo/pyknon/blob/ff79c6270ecec1b9adc570f429a0edf2ec05f5ef/docs/notation-review.md#try-the-translation"
+      "url": "https://github.com/anthonymerx/pyknon/blob/ff79c6270ecec1b9adc570f429a0edf2ec05f5ef/docs/notation-review.md#try-the-translation"
     },
     "searchTerms": [
       "Alypius",
@@ -1256,8 +1256,8 @@
       {
         "id": "helikon",
         "title": "One bridge. Four strings. · Ptolemy’s helikon",
-        "url": "https://antonsoo.github.io/pyknon/helikon.html?reading=4&page=100#hk-bench",
-        "reviewUrl": "https://github.com/antonsoo/pyknon/blob/d141e0dca839ac627fb50af52031283844a49f2e/docs/helikon-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/pyknon/helikon.html?reading=4&page=100#hk-bench",
+        "reviewUrl": "https://github.com/anthonymerx/pyknon/blob/d141e0dca839ac627fb50af52031283844a49f2e/docs/helikon-review.md#try-the-actual-work",
         "searchTerms": [
           "helikon",
           "helicon",
@@ -1280,8 +1280,8 @@
       {
         "id": "notation",
         "title": "Keep the notes. Change the signs. · Alypius",
-        "url": "https://antonsoo.github.io/pyknon/notation.html#translation",
-        "reviewUrl": "https://github.com/antonsoo/pyknon/blob/ff79c6270ecec1b9adc570f429a0edf2ec05f5ef/docs/notation-review.md#try-the-translation",
+        "url": "https://anthonymerx.github.io/pyknon/notation.html#translation",
+        "reviewUrl": "https://github.com/anthonymerx/pyknon/blob/ff79c6270ecec1b9adc570f429a0edf2ec05f5ef/docs/notation-review.md#try-the-translation",
         "searchTerms": [
           "κρούσεως",
           "σημεῖα",
@@ -1305,8 +1305,8 @@
       {
         "id": "canon",
         "title": "Six tones and an octave · Sectio canonis",
-        "url": "https://antonsoo.github.io/pyknon/canon.html?n=6&a=220&sound=beat&p=1&page=174#canon",
-        "reviewUrl": "https://github.com/antonsoo/pyknon/blob/b49326e354d74c9c06583c8343357b2e88729192/docs/canon-review.md#try-the-result",
+        "url": "https://anthonymerx.github.io/pyknon/canon.html?n=6&a=220&sound=beat&p=1&page=174#canon",
+        "reviewUrl": "https://github.com/anthonymerx/pyknon/blob/b49326e354d74c9c06583c8343357b2e88729192/docs/canon-review.md#try-the-result",
         "searchTerms": [
           "six tones",
           "Sectio canonis",
@@ -1323,8 +1323,8 @@
       {
         "id": "trial",
         "title": "Equal lengths. Unequal notes. · Ptolemy",
-        "url": "https://antonsoo.github.io/pyknon/trial.html?string=outer&density=2.25&test=0&a=110&p=2&page=37#trial",
-        "reviewUrl": "https://github.com/antonsoo/pyknon/blob/b49326e354d74c9c06583c8343357b2e88729192/docs/trial-review.md#what-the-learner-can-do",
+        "url": "https://anthonymerx.github.io/pyknon/trial.html?string=outer&density=2.25&test=0&a=110&p=2&page=37#trial",
+        "reviewUrl": "https://github.com/anthonymerx/pyknon/blob/b49326e354d74c9c06583c8343357b2e88729192/docs/trial-review.md#what-the-learner-can-do",
         "searchTerms": [
           "string examination",
           "equal halves",
@@ -1341,8 +1341,8 @@
       {
         "id": "vina",
         "title": "Same matches. Different pitches. · Two vinas",
-        "url": "https://antonsoo.github.io/pyknon/vina.html?tuning=comma&tenth=215&position=2000&root=220&selected=2&sound=pair&reading=3&page=29#vn-bench",
-        "reviewUrl": "https://github.com/antonsoo/pyknon/blob/624cb6a79ae18c8547c6888687eb139a136fecd5/docs/vina-review.md#what-changed-for-the-learner",
+        "url": "https://anthonymerx.github.io/pyknon/vina.html?tuning=comma&tenth=215&position=2000&root=220&selected=2&sound=pair&reading=3&page=29#vn-bench",
+        "reviewUrl": "https://github.com/anthonymerx/pyknon/blob/624cb6a79ae18c8547c6888687eb139a136fecd5/docs/vina-review.md#what-changed-for-the-learner",
         "searchTerms": [
           "dve vīṇe",
           "two vinas",
@@ -1365,8 +1365,8 @@
       {
         "id": "halves",
         "title": "Three middles. One interval. · Sectio canonis III & XVI",
-        "url": "https://antonsoo.github.io/pyknon/halves.html#bench",
-        "reviewUrl": "https://github.com/antonsoo/pyknon/blob/35adb9fac29cfcda32c2334cfbd39004cc769481/docs/halves-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/pyknon/halves.html#bench",
+        "reviewUrl": "https://github.com/anthonymerx/pyknon/blob/35adb9fac29cfcda32c2334cfbd39004cc769481/docs/halves-review.md#try-the-actual-work",
         "searchTerms": [
           "superparticularis",
           "ἀνάλογον",
@@ -1463,13 +1463,13 @@
     "name": "grama",
     "description": "Change the starting note, then lower Pa in the Nāṭyaśāstra’s two grāmas. Separate twenty-two counted intervals from assumed pitches; hear both models and read Sanskrit beside complete printed evidence.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/grama",
-    "demoUrl": "https://antonsoo.github.io/grama/#g=sadja&s=0&m=ratios&hz=220",
+    "repoUrl": "https://github.com/anthonymerx/grama",
+    "demoUrl": "https://anthonymerx.github.io/grama/#g=sadja&s=0&m=ratios&hz=220",
     "thumbnail": "thumbs/grama.png",
     "status": "published",
     "study": {
       "finding": "The same count change lowers Pa by 21.506 cents in a modern ratio example, or 54.545 in equal division. The count row alone leaves pitches undetermined.",
-      "url": "https://github.com/antonsoo/grama/blob/433620732c1f4fef46947d38cdf677a821cd0102/docs/review.md#what-changed-for-a-learner"
+      "url": "https://github.com/anthonymerx/grama/blob/433620732c1f4fef46947d38cdf677a821cd0102/docs/review.md#what-changed-for-a-learner"
     },
     "searchTerms": [
       "Grāma",
@@ -1491,8 +1491,8 @@
       {
         "id": "listening",
         "title": "Same counts. Concealed sound. · Nāṭyaśāstra",
-        "url": "https://antonsoo.github.io/grama/tuning.html#listening",
-        "reviewUrl": "https://github.com/antonsoo/grama/blob/cdf94cece9811024263f6afadedf99d66a24886c/docs/listening-audit.md#what-changed-for-a-learner",
+        "url": "https://anthonymerx.github.io/grama/tuning.html#listening",
+        "reviewUrl": "https://github.com/anthonymerx/grama/blob/cdf94cece9811024263f6afadedf99d66a24886c/docs/listening-audit.md#what-changed-for-a-learner",
         "searchTerms": [
           "concealed listening",
           "A/B/X",
@@ -1513,8 +1513,8 @@
       {
         "id": "count-placement",
         "title": "The octave closes. The wrong note moves.",
-        "url": "https://antonsoo.github.io/grama/?attachment=leaving#attachment",
-        "reviewUrl": "https://github.com/antonsoo/grama/blob/cdf94cece9811024263f6afadedf99d66a24886c/docs/listening-audit.md#the-octave-can-close-while-the-wrong-note-moves",
+        "url": "https://anthonymerx.github.io/grama/?attachment=leaving#attachment",
+        "reviewUrl": "https://github.com/anthonymerx/grama/blob/cdf94cece9811024263f6afadedf99d66a24886c/docs/listening-audit.md#the-octave-can-close-while-the-wrong-note-moves",
         "searchTerms": [
           "count placement",
           "octave closes",
@@ -1556,13 +1556,13 @@
     "name": "zygon",
     "description": "Operate Archimedes’ balances, finite parabola bounds and floating bodies. Read the Greek and Latin conditions beside complete manuscript and printed sources.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/zygon",
-    "demoUrl": "https://antonsoo.github.io/zygon/?x=75&h=200&n=8&view=stack&read=8#workshop",
+    "repoUrl": "https://github.com/anthonymerx/zygon",
+    "demoUrl": "https://anthonymerx.github.io/zygon/?x=75&h=200&n=8&view=stack&read=8#workshop",
     "thumbnail": "thumbs/zygon.png",
     "status": "published",
     "study": {
       "finding": "Eight midpoint bands balance exactly, while the sphere estimate remains high by πr³/96; equal moments do not make each volume exact.",
-      "url": "https://github.com/antonsoo/zygon/blob/b945c7e017c70c9e82f11e8c82360084345ba00e/docs/review.md#what-a-learner-can-do"
+      "url": "https://github.com/anthonymerx/zygon/blob/b945c7e017c70c9e82f11e8c82360084345ba00e/docs/review.md#what-a-learner-can-do"
     },
     "searchTerms": [
       "Archimedes",
@@ -1584,8 +1584,8 @@
       {
         "id": "floating",
         "title": "It floats. Will it stay upright? · Archimedes’ floating solids",
-        "url": "https://antonsoo.github.io/zygon/float.html?a=1.5&density=16&tilt=10&reading=1#fl-bench",
-        "reviewUrl": "https://github.com/antonsoo/zygon/blob/576e538885cdc89128c508fa8997ddf5057262a6/docs/float-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/zygon/float.html?a=1.5&density=16&tilt=10&reading=1#fl-bench",
+        "reviewUrl": "https://github.com/anthonymerx/zygon/blob/576e538885cdc89128c508fa8997ddf5057262a6/docs/float-review.md#try-the-actual-work",
         "thumbnail": "thumbs/zygon-floating.png",
         "searchTerms": [
           "On Floating Bodies",
@@ -1608,8 +1608,8 @@
       {
         "id": "parabola",
         "title": "A third more · Archimedes’ parabola and its finite remainder",
-        "url": "https://antonsoo.github.io/zygon/parabola.html#pa-bench",
-        "reviewUrl": "https://github.com/antonsoo/zygon/blob/253e6d2da5fe63b25bf39433a84670ceb17a279a/docs/parabola-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/zygon/parabola.html#pa-bench",
+        "reviewUrl": "https://github.com/anthonymerx/zygon/blob/253e6d2da5fe63b25bf39433a84670ceb17a279a/docs/parabola-review.md#try-the-actual-work",
         "thumbnail": "thumbs/zygon-parabola.png",
         "searchTerms": [
           "parabola",
@@ -1697,13 +1697,13 @@
     "name": "dioptra",
     "description": "Calibrate Hero’s distance counter by trial: keep its pointers and change the distance scale. Compare Frontinus’s Latin pipe names, circular openings and relative delivery; also measure water supply and tunnel routes.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/dioptra",
-    "demoUrl": "https://antonsoo.github.io/dioptra/counter.html#ct-workshop",
+    "repoUrl": "https://github.com/anthonymerx/dioptra",
+    "demoUrl": "https://anthonymerx.github.io/dioptra/counter.html#ct-workshop",
     "thumbnail": "thumbs/dioptra-counter.png",
     "status": "published",
     "study": {
       "finding": "A completed twenty-turn trial changes the same fifteen dial divisions from 1,200 to 800 cubits, without moving either pointer.",
-      "url": "https://github.com/antonsoo/dioptra/blob/acb04bdd178d3befc427beb14edd04568391e814/docs/counter-review.md#what-a-learner-can-do"
+      "url": "https://github.com/anthonymerx/dioptra/blob/acb04bdd178d3befc427beb14edd04568391e814/docs/counter-review.md#what-a-learner-can-do"
     },
     "searchTerms": [
       "Hero",
@@ -1724,8 +1724,8 @@
       {
         "id": "calix",
         "title": "Double the bore · Frontinus’s pipe gauges",
-        "url": "https://antonsoo.github.io/dioptra/calix.html?rig=10.1.16.1&read=6#cx-workshop",
-        "reviewUrl": "https://github.com/antonsoo/dioptra/blob/d60abde570f3525890e1ff598acedac71b512fff/docs/calix-review.md#try-the-opening-experiment",
+        "url": "https://anthonymerx.github.io/dioptra/calix.html?rig=10.1.16.1&read=6#cx-workshop",
+        "reviewUrl": "https://github.com/anthonymerx/dioptra/blob/d60abde570f3525890e1ff598acedac71b512fff/docs/calix-review.md#try-the-opening-experiment",
         "searchTerms": [
           "Frontinus",
           "quinaria",
@@ -1792,13 +1792,13 @@
     "name": "gonia",
     "description": "Draw an Ionic scroll with twelve compass centres. Test why meeting the eye does not make a tangent, read Vitruvius’s Latin, and inspect the printed guide and surviving stone. Explore fourteen more architectural experiments.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/gonia",
-    "demoUrl": "https://antonsoo.github.io/gonia/volute.html?moves=1.2.3.4&pin=5&join=1&repair=0&eye=12&page=2#vo-bench",
+    "repoUrl": "https://github.com/anthonymerx/gonia",
+    "demoUrl": "https://anthonymerx.github.io/gonia/volute.html?moves=1.2.3.4&pin=5&join=1&repair=0&eye=12&page=2#vo-bench",
     "thumbnail": "thumbs/gonia-volute.webp",
     "status": "published",
     "study": {
       "finding": "Twelve compass arcs reach the eye but leave an 8.130102° turn. Aligning one tangent moves the next endpoint; the modern model is not an ancient drawing.",
-      "url": "https://github.com/antonsoo/gonia/blob/0d78aa24509f87b2fc3a9965473e3a73d522d29b/docs/volute-review.md#what-the-learner-can-do"
+      "url": "https://github.com/anthonymerx/gonia/blob/0d78aa24509f87b2fc3a9965473e3a73d522d29b/docs/volute-review.md#what-the-learner-can-do"
     },
     "searchTerms": [
       "trispastos pentaspaston religatur sucula pulley windlass",
@@ -1829,8 +1829,8 @@
       {
         "id": "arch",
         "title": "The arch and the pier: contact is not enough",
-        "url": "https://antonsoo.github.io/gonia/arch.html#ar-bench",
-        "reviewUrl": "https://github.com/antonsoo/gonia/blob/1ae2bf7915d2b303c57bcc4c3e175b739a85ce00/docs/arch-friction-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/gonia/arch.html#ar-bench",
+        "reviewUrl": "https://github.com/anthonymerx/gonia/blob/1ae2bf7915d2b303c57bcc4c3e175b739a85ce00/docs/arch-friction-review.md#try-the-actual-work",
         "summary": "Fit every contact, then test whether the joints and bases can carry the shear. Compare finite friction, a repaired force path and a sliding base beside Vitruvius’s Latin and whole source pages.",
         "thumbnail": "thumbs/gonia-arch.png",
         "searchTerms": [
@@ -1859,8 +1859,8 @@
       {
         "id": "hoist",
         "title": "The same rope. Unequal pulls · Hoist",
-        "url": "https://antonsoo.github.io/gonia/hoist.html?rig=three&anchor=moving&hold=rise&distance=1&weight=600&arm=2&efficiency=90#hw-losses",
-        "reviewUrl": "https://github.com/antonsoo/gonia/blob/e95faa0277497f1e57c601a1518277ad6f347e61/docs/hoist-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/gonia/hoist.html?rig=three&anchor=moving&hold=rise&distance=1&weight=600&arm=2&efficiency=90#hw-losses",
+        "reviewUrl": "https://github.com/anthonymerx/gonia/blob/e95faa0277497f1e57c601a1518277ad6f347e61/docs/hoist-audit.md#try-the-actual-work",
         "summary": "Keep Vitruvius’s rope route, then choose a modern loss assumption. Trace unequal tensions, compare hand effort with input work, and read the fastening clause beside its full printed page.",
         "searchTerms": [
           "trispastos",
@@ -1883,8 +1883,8 @@
       {
         "id": "fluting",
         "title": "The cut inside a column · Fluting",
-        "url": "https://antonsoo.github.io/gonia/fluting.html#fluting-workshop",
-        "reviewUrl": "https://github.com/antonsoo/gonia/blob/7fab06429b9834fd1b2bc8409067e3460112fb61/docs/fluting-review.md#what-can-be-learned",
+        "url": "https://anthonymerx.github.io/gonia/fluting.html#fluting-workshop",
+        "reviewUrl": "https://github.com/anthonymerx/gonia/blob/7fab06429b9834fd1b2bc8409067e3460112fb61/docs/fluting-review.md#what-can-be-learned",
         "searchTerms": [
           "column flute",
           "fluting",
@@ -1900,16 +1900,16 @@
       {
         "id": "entasis",
         "title": "The curve inside the taper · Entasis",
-        "url": "https://antonsoo.github.io/gonia/entasis.html#entasis-workshop",
-        "reviewUrl": "https://github.com/antonsoo/gonia/blob/7fab06429b9834fd1b2bc8409067e3460112fb61/docs/entasis-review.md#what-can-be-learned",
+        "url": "https://anthonymerx.github.io/gonia/entasis.html#entasis-workshop",
+        "reviewUrl": "https://github.com/anthonymerx/gonia/blob/7fab06429b9834fd1b2bc8409067e3460112fb61/docs/entasis-review.md#what-can-be-learned",
         "searchTerms": ["entasis", "Penrose", "Parthenon", "measured taper", "hyperbola", "true scale"],
         "summary": "Compare Penrose’s measured offsets with a straight taper. Enlarge the departure explicitly, inspect a station and read the surviving Latin without supplying its lost diagram."
       },
       {
         "id": "ledger",
         "title": "Seven names, one uneven obol · Building accounts",
-        "url": "https://antonsoo.github.io/gonia/ledger.html?entry=100&extra=0&person=0&record=0#lg-workshop",
-        "reviewUrl": "https://github.com/antonsoo/gonia/blob/1682b234f65db87f019e9ef2205837ee888e1842/docs/ledger-review.md#try-the-ledger",
+        "url": "https://anthonymerx.github.io/gonia/ledger.html?entry=100&extra=0&person=0&record=0#lg-workshop",
+        "reviewUrl": "https://github.com/anthonymerx/gonia/blob/1682b234f65db87f019e9ef2205837ee888e1842/docs/ledger-review.md#try-the-ledger",
         "searchTerms": [
           "Erechtheion",
           "building accounts",
@@ -1933,8 +1933,8 @@
       {
         "id": "babylon",
         "title": "A tower between two sources · Babylon",
-        "url": "https://antonsoo.github.io/gonia/babylon.html?supplied=0&selected=5&page=scheil-300#bb-bench",
-        "reviewUrl": "https://github.com/antonsoo/gonia/blob/39778411184c531547ab418968b581a2cbb9bd46/docs/babylon-review.md#what-changed-for-the-learner",
+        "url": "https://anthonymerx.github.io/gonia/babylon.html?supplied=0&selected=5&page=scheil-300#bb-bench",
+        "reviewUrl": "https://github.com/anthonymerx/gonia/blob/39778411184c531547ab418968b581a2cbb9bd46/docs/babylon-review.md#what-changed-for-the-learner",
         "searchTerms": [
           "Babylon",
           "Babylonian",
@@ -1958,9 +1958,9 @@
         "id": "volute",
         "title": "The compass changes centre: draw an Ionic volute",
         "summary": "Choose twelve compass pins, retain wrong turns and inspect the tangent at every join. Read the Latin beside complete pages; keep the later guide separate from the surviving capital.",
-        "reviewUrl": "https://github.com/antonsoo/gonia/blob/0d78aa24509f87b2fc3a9965473e3a73d522d29b/docs/volute-review.md#what-the-learner-can-do",
+        "reviewUrl": "https://github.com/anthonymerx/gonia/blob/0d78aa24509f87b2fc3a9965473e3a73d522d29b/docs/volute-review.md#what-the-learner-can-do",
         "thumbnail": "thumbs/gonia-volute.webp",
-        "url": "https://antonsoo.github.io/gonia/volute.html?moves=1.2.3.4&pin=5&join=1&repair=0&eye=12&page=2#vo-bench",
+        "url": "https://anthonymerx.github.io/gonia/volute.html?moves=1.2.3.4&pin=5&join=1&repair=0&eye=12&page=2#vo-bench",
         "searchTerms": [
           "Ionic volute",
           "oculus oculi",
@@ -2041,13 +2041,13 @@
     "name": "syngraphe",
     "description": "Read a Greek storehouse programme through measured drawings and moving sightlines. Test inclusive dimensions, exceptional segments and chests with different opening faces beside whole printed pages.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/syngraphe",
-    "demoUrl": "https://antonsoo.github.io/syngraphe/#width",
+    "repoUrl": "https://github.com/anthonymerx/syngraphe",
+    "demoUrl": "https://anthonymerx.github.io/syngraphe/#width",
     "thumbnail": "thumbs/syngraphe.png",
     "status": "published",
     "study": {
       "finding": "A design can expose both sample points somewhere along a chosen path while providing the wrong openable faces.",
-      "url": "https://github.com/antonsoo/syngraphe/blob/6e7f40dcfb12a2c1e73e0fb3d86d89b7fae82d77/docs/visibility-review.md#try-the-actual-work"
+      "url": "https://github.com/anthonymerx/syngraphe/blob/6e7f40dcfb12a2c1e73e0fb3d86d89b7fae82d77/docs/visibility-review.md#try-the-actual-work"
     },
     "searchTerms": [
       "IG II² 1668",
@@ -2076,8 +2076,8 @@
       {
         "id": "arsenal",
         "title": "A building in the words · Piraeus",
-        "url": "https://antonsoo.github.io/syngraphe/#width",
-        "reviewUrl": "https://github.com/antonsoo/syngraphe/blob/35dfbe6cda4f9456eb58e8b555101cfbf1950650/docs/review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/syngraphe/#width",
+        "reviewUrl": "https://github.com/anthonymerx/syngraphe/blob/35dfbe6cda4f9456eb58e8b555101cfbf1950650/docs/review.md#try-the-actual-work",
         "searchTerms": [
           "IG II² 1668",
           "Piraeus arsenal",
@@ -2098,8 +2098,8 @@
       {
         "id": "seeing",
         "title": "Seeing while passing · Piraeus",
-        "url": "https://antonsoo.github.io/syngraphe/seeing.html#sightline",
-        "reviewUrl": "https://github.com/antonsoo/syngraphe/blob/6e7f40dcfb12a2c1e73e0fb3d86d89b7fae82d77/docs/visibility-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/syngraphe/seeing.html#sightline",
+        "reviewUrl": "https://github.com/anthonymerx/syngraphe/blob/6e7f40dcfb12a2c1e73e0fb3d86d89b7fae82d77/docs/visibility-review.md#try-the-actual-work",
         "searchTerms": [
           "ἀμφοτέρους",
           "amphoterous",
@@ -2147,13 +2147,13 @@
     "name": "traditio",
     "description": "Change a fact in Gaius's Roman ownership cases, follow possession and civil title, and build a counterexample supported by the Latin and complete source pages.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/traditio",
-    "demoUrl": "https://antonsoo.github.io/traditio/",
+    "repoUrl": "https://github.com/anthonymerx/traditio",
+    "demoUrl": "https://anthonymerx.github.io/traditio/",
     "thumbnail": "thumbs/traditio.png",
     "status": "published",
     "study": {
       "finding": "A seller may know he is not the owner, yet an innocent later buyer can acquire. Test the exception in Gaius 2.51.",
-      "url": "https://github.com/antonsoo/traditio/blob/a6447b6e7647d3c28c721dceb20bac559d9b906c/docs/review.md#try-the-actual-work"
+      "url": "https://github.com/anthonymerx/traditio/blob/a6447b6e7647d3c28c721dceb20bac559d9b906c/docs/review.md#try-the-actual-work"
     },
     "searchTerms": [
       "Roman law",
@@ -2175,8 +2175,8 @@
       {
         "id": "counterexample",
         "title": "Build a counterexample in Gaius",
-        "url": "https://antonsoo.github.io/traditio/#argument",
-        "reviewUrl": "https://github.com/antonsoo/traditio/blob/a6447b6e7647d3c28c721dceb20bac559d9b906c/docs/review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/traditio/#argument",
+        "reviewUrl": "https://github.com/anthonymerx/traditio/blob/a6447b6e7647d3c28c721dceb20bac559d9b906c/docs/review.md#try-the-actual-work",
         "searchTerms": [
           "Gaius",
           "Roman law",
@@ -2198,8 +2198,8 @@
       {
         "id": "ceremony",
         "title": "Five witnesses, and another person",
-        "url": "https://antonsoo.github.io/traditio/ceremony.html",
-        "reviewUrl": "https://github.com/antonsoo/traditio/blob/ec81539b6e3dbd6d8db4a58ac80d57f56b69b915/docs/ceremony-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/traditio/ceremony.html",
+        "reviewUrl": "https://github.com/anthonymerx/traditio/blob/ec81539b6e3dbd6d8db4a58ac80d57f56b69b915/docs/ceremony-audit.md#try-the-actual-work",
         "searchTerms": [
           "mancipatio",
           "libripens",
@@ -2219,8 +2219,8 @@
       {
         "id": "river",
         "title": "The bank moved. Did the title?",
-        "url": "https://antonsoo.github.io/traditio/river.html#river-bench",
-        "reviewUrl": "https://github.com/antonsoo/traditio/blob/885ba4c0274cd09b4079012e060a079185ea4724/docs/river-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/traditio/river.html#river-bench",
+        "reviewUrl": "https://github.com/anthonymerx/traditio/blob/885ba4c0274cd09b4079012e060a079185ea4724/docs/river-audit.md#try-the-actual-work",
         "searchTerms": [
           "alluvion",
           "alluvio",
@@ -2243,8 +2243,8 @@
       {
         "id": "craft",
         "title": "Owning the picture. Recovering it.",
-        "url": "https://antonsoo.github.io/traditio/work.html#craft-recovery",
-        "reviewUrl": "https://github.com/antonsoo/traditio/blob/9c3e3072e91da7ed8f870857495afadc0d2f15c8/docs/craft-review.md#what-the-learner-can-do",
+        "url": "https://anthonymerx.github.io/traditio/work.html#craft-recovery",
+        "reviewUrl": "https://github.com/anthonymerx/traditio/blob/9c3e3072e91da7ed8f870857495afadc0d2f15c8/docs/craft-review.md#what-the-learner-can-do",
         "searchTerms": [
           "Gaius craft",
           "Roman manufacture",
@@ -2309,13 +2309,13 @@
     "name": "horos",
     "description": "Build Aristotle's counterexamples and test Sextus's disputed ‘if’. Change facts, expose assumptions, read Greek beside complete source pages, and keep the reasoning in a portable illustrated notebook.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/horos",
-    "demoUrl": "https://antonsoo.github.io/horos/",
+    "repoUrl": "https://github.com/anthonymerx/horos",
+    "demoUrl": "https://anthonymerx.github.io/horos/",
     "thumbnail": "thumbs/horos.png",
     "status": "published",
     "study": {
       "finding": "A true conclusion can fail to follow. Keep both premises true, move the witness, and see exactly where a counterexample can live.",
-      "url": "https://github.com/antonsoo/horos/blob/c614f494177bda02d2818c1eeb7bbe75cf1b7459/docs/audit.md#try-the-actual-work"
+      "url": "https://github.com/anthonymerx/horos/blob/c614f494177bda02d2818c1eeb7bbe75cf1b7459/docs/audit.md#try-the-actual-work"
     },
     "searchTerms": [
       "Aristotle",
@@ -2338,8 +2338,8 @@
       {
         "id": "two-worlds",
         "title": "Aristotle's horse and stone: build a counterexample",
-        "url": "https://antonsoo.github.io/horos/?investigation=two-worlds#workshop",
-        "reviewUrl": "https://github.com/antonsoo/horos/blob/c614f494177bda02d2818c1eeb7bbe75cf1b7459/docs/audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/horos/?investigation=two-worlds#workshop",
+        "reviewUrl": "https://github.com/anthonymerx/horos/blob/c614f494177bda02d2818c1eeb7bbe75cf1b7459/docs/audit.md#try-the-actual-work",
         "searchTerms": [
           "Aristotle",
           "horse and stone",
@@ -2357,8 +2357,8 @@
       {
         "id": "inhabitant",
         "title": "Which inhabitant does the work? Compare all eight requirements",
-        "url": "https://antonsoo.github.io/horos/?investigation=inhabitant#existence-map",
-        "reviewUrl": "https://github.com/antonsoo/horos/blob/5088c1a6351e75036baeec8f2a720adf5e588d50/docs/existence-audit.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/horos/?investigation=inhabitant#existence-map",
+        "reviewUrl": "https://github.com/anthonymerx/horos/blob/5088c1a6351e75036baeec8f2a720adf5e588d50/docs/existence-audit.md#try-the-actual-work",
         "searchTerms": [
           "Aristotle",
           "ekthesis",
@@ -2381,8 +2381,8 @@
       {
         "id": "conditionals",
         "title": "When is “if” true? Philo, Diodorus and the disputed connection",
-        "url": "https://antonsoo.github.io/horos/conditionals.html#experiment",
-        "reviewUrl": "https://github.com/antonsoo/horos/blob/fa9968e748f55644d5d6dd8c4cd8f58419154ceb/docs/conditional-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/horos/conditionals.html#experiment",
+        "reviewUrl": "https://github.com/anthonymerx/horos/blob/fa9968e748f55644d5d6dd8c4cd8f58419154ceb/docs/conditional-review.md#try-the-actual-work",
         "searchTerms": [
           "Sextus Empiricus",
           "Outlines of Pyrrhonism",
@@ -2451,13 +2451,13 @@
     "name": "stoicheia",
     "description": "Double a polygon’s sides, then change one root estimate: does Archimedes’ circle bound still have a proof? Read the Greek and Latin, inspect ten original pages and save the complete illustrated argument.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/stoicheia",
-    "demoUrl": "https://antonsoo.github.io/stoicheia/circle.html?stage=4&branch=outer&read=3&page=264",
+    "repoUrl": "https://github.com/anthonymerx/stoicheia",
+    "demoUrl": "https://anthonymerx.github.io/stoicheia/circle.html?stage=4&branch=outer&read=3&page=264",
     "thumbnail": "thumbs/stoicheia-circle.png",
     "status": "published",
     "study": {
       "finding": "A failed outer root estimate leaves its current perimeter bound intact, then breaks the next bisection’s proof. Exact fractions reveal why.",
-      "url": "https://github.com/antonsoo/stoicheia/blob/3ede643289b654c54701097b333bef283d5c9f4a/docs/circle-review.md#what-the-learner-can-do"
+      "url": "https://github.com/anthonymerx/stoicheia/blob/3ede643289b654c54701097b333bef283d5c9f4a/docs/circle-review.md#what-the-learner-can-do"
     },
     "searchTerms": [
       "cube duplication",
@@ -2489,8 +2489,8 @@
       {
         "id": "intersection",
         "title": "Both read 1.00. Only one is exact. · Euclid I.1",
-        "url": "https://antonsoo.github.io/stoicheia/#p=1&s=3&intersection=1",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/9d28d614d686f6d760be2478d23235b9de7fa001/docs/intersection-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/stoicheia/#p=1&s=3&intersection=1",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/9d28d614d686f6d760be2478d23235b9de7fa001/docs/intersection-review.md#try-the-actual-work",
         "searchTerms": [
           "Euclid I.1",
           "rational circle intersection",
@@ -2515,8 +2515,8 @@
       {
         "id": "areas",
         "title": "Two fits. One limit. · Euclid’s application of areas",
-        "url": "https://antonsoo.github.io/stoicheia/areas.html#ar-bench",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/2bb7c8d48e406dcccacdee8f0b1f86b7a39ebd37/docs/areas-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/stoicheia/areas.html#ar-bench",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/2bb7c8d48e406dcccacdee8f0b1f86b7a39ebd37/docs/areas-review.md#try-the-actual-work",
         "searchTerms": [
           "application of areas",
           "Euclid VI.27",
@@ -2544,8 +2544,8 @@
       {
         "id": "primes",
         "title": "Euclid’s extra prime · IX.20 and the composite case",
-        "url": "https://antonsoo.github.io/stoicheia/primes.html#pr-bench",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/0e8659039ecdd706bb1827f990d2f5c4d66fcc13/docs/primes-witness-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/stoicheia/primes.html#pr-bench",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/0e8659039ecdd706bb1827f990d2f5c4d66fcc13/docs/primes-witness-review.md#try-the-actual-work",
         "searchTerms": [
           "Euclid IX.20",
           "Euclid IX20",
@@ -2575,8 +2575,8 @@
       {
         "id": "solids",
         "title": "Six faces. Still not one of five. · Euclid’s solid corners",
-        "url": "https://antonsoo.github.io/stoicheia/solids.html?p=3&q=3&example=uniform&reading=0&page=336#sl-bench",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/276131d7b17a61db2cd2a48fab92aba2de3f72ab/docs/solids-review.md#try-the-actual-work",
+        "url": "https://anthonymerx.github.io/stoicheia/solids.html?p=3&q=3&example=uniform&reading=0&page=336#sl-bench",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/276131d7b17a61db2cd2a48fab92aba2de3f72ab/docs/solids-review.md#try-the-actual-work",
         "searchTerms": [
           "solid corners",
           "Euclid XIII.18",
@@ -2596,8 +2596,8 @@
       {
         "id": "ratios",
         "title": "Thousands agree. One can disagree. · Euclid V.5",
-        "url": "https://antonsoo.github.io/stoicheia/ratios.html?kind=fraction&p=99&q=70&m=7&n=10&bound=69&reading=3&page=2#rt-bench",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/7082a2edabff8e6f9c24db82cc484bc9c5d4a7f8/docs/ratios-review.md#direct-review-of-the-book-v-ratio-workshop",
+        "url": "https://anthonymerx.github.io/stoicheia/ratios.html?kind=fraction&p=99&q=70&m=7&n=10&bound=69&reading=3&page=2#rt-bench",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/7082a2edabff8e6f9c24db82cc484bc9c5d4a7f8/docs/ratios-review.md#direct-review-of-the-book-v-ratio-workshop",
         "searchTerms": [
           "Euclid V.5 V.7 equimultiples",
           "ἰσάκις",
@@ -2616,8 +2616,8 @@
       {
         "id": "quadratrix",
         "title": "The point the motion cannot draw · Pappus",
-        "url": "https://antonsoo.github.io/stoicheia/quadratrix.html?tick=999999&timing=together&limit=1&reading=6&page=254#qx-bench",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/3168a3ee3390d44a5fda26be5acd052f1bb0fab4/docs/quadratrix-review.md#what-changed-for-the-learner",
+        "url": "https://anthonymerx.github.io/stoicheia/quadratrix.html?tick=999999&timing=together&limit=1&reading=6&page=254#qx-bench",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/3168a3ee3390d44a5fda26be5acd052f1bb0fab4/docs/quadratrix-review.md#what-changed-for-the-learner",
         "searchTerms": [
           "quadratrix",
           "Pappus",
@@ -2634,8 +2634,8 @@
       {
         "id": "horn",
         "title": "A line that will not fit · Euclid III.16",
-        "url": "https://antonsoo.github.io/stoicheia/horn.html?rise=1&run=1000000&focus=foot&read=3&page=210#hn-bench",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/115c3f3e55f22da1d1b1eb39c7900da864c71243/docs/horn-review.md#what-the-learner-can-do",
+        "url": "https://anthonymerx.github.io/stoicheia/horn.html?rise=1&run=1000000&focus=foot&read=3&page=210#hn-bench",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/115c3f3e55f22da1d1b1eb39c7900da864c71243/docs/horn-review.md#what-the-learner-can-do",
         "searchTerms": [
           "horn angle",
           "circle tangent",
@@ -2650,8 +2650,8 @@
       {
         "id": "circle",
         "title": "Keep the safe side · Archimedes",
-        "url": "https://antonsoo.github.io/stoicheia/circle.html?stage=4&branch=outer&read=0&page=263#ci-readings",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/115c3f3e55f22da1d1b1eb39c7900da864c71243/docs/circle-review.md#what-the-learner-can-do",
+        "url": "https://anthonymerx.github.io/stoicheia/circle.html?stage=4&branch=outer&read=0&page=263#ci-readings",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/115c3f3e55f22da1d1b1eb39c7900da864c71243/docs/circle-review.md#what-the-learner-can-do",
         "searchTerms": [
           "circle measurement",
           "Archimedes",
@@ -2666,8 +2666,8 @@
       {
         "id": "measure",
         "title": "A common measure · Euclid X.2–3",
-        "url": "https://antonsoo.github.io/stoicheia/measure.html#kind=fraction&n=577&d=408&row=0&copies=0&passage=3&page=6",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/115c3f3e55f22da1d1b1eb39c7900da864c71243/docs/measure-review.md#what-the-learner-can-do",
+        "url": "https://anthonymerx.github.io/stoicheia/measure.html#kind=fraction&n=577&d=408&row=0&copies=0&passage=3&page=6",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/115c3f3e55f22da1d1b1eb39c7900da864c71243/docs/measure-review.md#what-the-learner-can-do",
         "searchTerms": [
           "common measure",
           "Book X",
@@ -2689,8 +2689,8 @@
       {
         "id": "desk",
         "title": "Make I.2 yourself · Construction desk",
-        "url": "https://antonsoo.github.io/stoicheia/desk.html",
-        "reviewUrl": "https://github.com/antonsoo/stoicheia/blob/115c3f3e55f22da1d1b1eb39c7900da864c71243/docs/desk-review.md#try-an-actual-construction",
+        "url": "https://anthonymerx.github.io/stoicheia/desk.html",
+        "reviewUrl": "https://github.com/anthonymerx/stoicheia/blob/115c3f3e55f22da1d1b1eb39c7900da864c71243/docs/desk-review.md#try-an-actual-construction",
         "searchTerms": [
           "restricted compass",
           "Euclid I.2",
@@ -2785,8 +2785,8 @@
     "name": "horologium",
     "description": "Explore 13 calendars, ancient planets checked against DE441, and local sunrise and sunset; marginal polar events stay unresolved.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/horologium",
-    "demoUrl": "https://antonsoo.github.io/horologium/",
+    "repoUrl": "https://github.com/anthonymerx/horologium",
+    "demoUrl": "https://anthonymerx.github.io/horologium/",
     "thumbnail": "thumbs/horologium.webp",
     "status": "published",
     "package": {
@@ -2795,7 +2795,7 @@
     },
     "study": {
       "finding": "74 sites across 2026: 90 false solar crossings removed; marginal polar events withheld. Terrain and weather remain outside the model.",
-      "url": "https://github.com/antonsoo/horologium/tree/122639f874a8f218dfe96894314ca9855a78b04d/studies/solar-events"
+      "url": "https://github.com/anthonymerx/horologium/tree/122639f874a8f218dfe96894314ca9855a78b04d/studies/solar-events"
     },
     "tagline": "What time is it in Babylon? A clock for old calendars",
     "subjects": ["time", "astronomy"],
@@ -2825,8 +2825,8 @@
       {
         "id": "keepers",
         "title": "The Athenian court water clock: stop the water for the law",
-        "url": "https://antonsoo.github.io/horologium/keepers.html",
-        "reviewUrl": "https://github.com/antonsoo/horologium#time-keepers-the-athenian-court-water-clock",
+        "url": "https://anthonymerx.github.io/horologium/keepers.html",
+        "reviewUrl": "https://github.com/anthonymerx/horologium#time-keepers-the-athenian-court-water-clock",
         "searchTerms": [
           "klepsydra",
           "clepsydra",
@@ -2848,13 +2848,13 @@
     "name": "gnomon",
     "description": "Design horizontal, wall, equatorial and analemmatic sundials; preview either equatorial face and print a full-scale kit with a shared mirrored cut.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/gnomon",
-    "demoUrl": "https://antonsoo.github.io/gnomon/",
+    "repoUrl": "https://github.com/anthonymerx/gnomon",
+    "demoUrl": "https://anthonymerx.github.io/gnomon/",
     "thumbnail": "thumbs/gnomon.webp",
     "status": "published",
     "study": {
       "finding": "Pole-facing and opposite faces share one cut; polar azimuth corrected. Native checks: 1,383 SVG rays, 3,521 PDF ray copies. Physical assembly unverified.",
-      "url": "https://github.com/antonsoo/gnomon/tree/2ce34ef5829c8b5ab45d5ff97232f5b19626b017/studies/equatorial-faces"
+      "url": "https://github.com/anthonymerx/gnomon/tree/2ce34ef5829c8b5ab45d5ff97232f5b19626b017/studies/equatorial-faces"
     },
     "tagline": "Design a sundial for your place and print it",
     "subjects": ["time", "astronomy"],
@@ -2866,13 +2866,13 @@
     "name": "planisphere",
     "description": "Build a printable star wheel for either hemisphere, check southern sky orientation, and compare stellar epochs from 3000 BCE to 3000 CE.",
     "group": "Ancient world",
-    "repoUrl": "https://github.com/antonsoo/planisphere",
-    "demoUrl": "https://antonsoo.github.io/planisphere/",
+    "repoUrl": "https://github.com/anthonymerx/planisphere",
+    "demoUrl": "https://anthonymerx.github.io/planisphere/",
     "thumbnail": "thumbs/planisphere.webp",
     "status": "published",
     "study": {
       "finding": "2,668 printable star positions: 1,164 mirrored positions corrected against independent outward-view geometry. Physical printing remains unverified.",
-      "url": "https://github.com/antonsoo/planisphere/tree/1fef7f63e01f89297563746a983b0545e045ab5f/studies/sky-handedness"
+      "url": "https://github.com/anthonymerx/planisphere/tree/1fef7f63e01f89297563746a983b0545e045ab5f/studies/sky-handedness"
     },
     "tagline": "Print a star wheel for any epoch and latitude",
     "subjects": ["astronomy", "time"],
@@ -2902,13 +2902,13 @@
     "name": "tonemirror",
     "description": "Practice with recorded Mandarin; preserve unvoiced gaps and choose separate stereo channels and a pitch search floor for each voice.",
     "group": "Language practice",
-    "repoUrl": "https://github.com/antonsoo/tonemirror",
-    "demoUrl": "https://antonsoo.github.io/tonemirror/",
+    "repoUrl": "https://github.com/anthonymerx/tonemirror",
+    "demoUrl": "https://anthonymerx.github.io/tonemirror/",
     "thumbnail": "thumbs/tonemirror.webp",
     "status": "published",
     "study": {
       "finding": "580 recordings: 40 Hz improves reference agreement below 60 Hz but adds false voicing. Separate voice floors; default 60 Hz. Pronunciation untested.",
-      "url": "https://github.com/antonsoo/tonemirror/tree/83db3423af49dcfac7c9b3ed5c2518c9a8a1a956/studies/pitch-floor"
+      "url": "https://github.com/anthonymerx/tonemirror/tree/83db3423af49dcfac7c9b3ed5c2518c9a8a1a956/studies/pitch-floor"
     },
     "tagline": "See your Mandarin pitch contour beside a recording",
     "kinds": ["web app"]
@@ -2917,8 +2917,8 @@
     "name": "errorbars",
     "description": "Compare LLM evals on recorded task intersections, account for repository clusters, and inspect missing outcomes before ranking.",
     "group": "AI engineering",
-    "repoUrl": "https://github.com/antonsoo/errorbars",
-    "demoUrl": "https://antonsoo.github.io/errorbars/",
+    "repoUrl": "https://github.com/anthonymerx/errorbars",
+    "demoUrl": "https://anthonymerx.github.io/errorbars/",
     "thumbnail": "thumbs/errorbars.webp",
     "status": "published",
     "spaceUrl": "https://huggingface.co/spaces/tonymerx/errorbars",
@@ -2929,7 +2929,7 @@
     },
     "study": {
       "finding": "A public SWE-bench file records 441/500 tasks. Removing 59 invented failures changes paired-task p from 0.000060 to 0.644; official score unchanged.",
-      "url": "https://github.com/antonsoo/errorbars/tree/661ff9988b1bb8f78854b8068423a3b87045099e/studies/observed-cohorts"
+      "url": "https://github.com/anthonymerx/errorbars/tree/661ff9988b1bb8f78854b8068423a3b87045099e/studies/observed-cohorts"
     },
     "tagline": "Is model B better, or are you reading noise?",
     "kinds": ["CLI", "web app", "Space"],
@@ -2939,24 +2939,24 @@
     "name": "mergeglass",
     "description": "Source audit: saved LoRA/DoRA and BF16 merges, Conv1D, embedding adapters, scaled B bias and Qwen3 MoE expert parameters; full saved heads, learned row norms and partial observations without loading a model.",
     "group": "AI engineering",
-    "repoUrl": "https://github.com/antonsoo/mergeglass",
+    "repoUrl": "https://github.com/anthonymerx/mergeglass",
     "demoUrl": null,
     "thumbnail": "thumbs/mergeglass.webp",
     "status": "published",
     "study": {
       "finding": "44 native MoE saves: omitted experts give gain 0; wrong B order changes a zero-reference expert. Saved-head and bias controls stay replayable.",
-      "url": "https://github.com/antonsoo/mergeglass/tree/b4b3eea478dacbd4b0c6610bbdf00e2480a9e7c3/studies/expert-parameters"
+      "url": "https://github.com/anthonymerx/mergeglass/tree/b4b3eea478dacbd4b0c6610bbdf00e2480a9e7c3/studies/expert-parameters"
     },
     "tagline": "Audit saved adapter merges without loading a model",
     "kinds": ["CLI"],
-    "install": "python -m pip install \"mergeglass @ git+https://github.com/antonsoo/mergeglass\""
+    "install": "python -m pip install \"mergeglass @ git+https://github.com/anthonymerx/mergeglass\""
   },
   {
     "name": "contextscope",
     "description": "Diagnose prompt-cache misses from captured Anthropic/OpenAI requests; MCP tools, media and stored history keep unresolved token counts explicit.",
     "group": "AI engineering",
-    "repoUrl": "https://github.com/antonsoo/contextscope",
-    "demoUrl": "https://antonsoo.github.io/contextscope/",
+    "repoUrl": "https://github.com/anthonymerx/contextscope",
+    "demoUrl": "https://anthonymerx.github.io/contextscope/",
     "thumbnail": "thumbs/contextscope.webp",
     "status": "published",
     "package": {
@@ -2966,7 +2966,7 @@
     },
     "study": {
       "finding": "MCP URLs do not reveal model-visible tools: 11 SDK workflows now keep token/cache totals unknown; two local-tool controls retain known totals.",
-      "url": "https://github.com/antonsoo/contextscope/tree/16d98ecf53f38287e0bb019b2fdd0c767036a45d/studies/mcp-context"
+      "url": "https://github.com/anthonymerx/contextscope/tree/16d98ecf53f38287e0bb019b2fdd0c767036a45d/studies/mcp-context"
     },
     "tagline": "Find out why a prompt cache missed",
     "kinds": ["CLI", "web app"],
@@ -2976,8 +2976,8 @@
     "name": "fieldproof",
     "description": "Review scanned receipt PDFs locally, inspect native and OCR words beside page images, and keep evidence provenance through corrections, exports and archived reviews.",
     "group": "AI engineering",
-    "repoUrl": "https://github.com/antonsoo/fieldproof",
-    "demoUrl": "https://antonsoo.github.io/fieldproof/",
+    "repoUrl": "https://github.com/anthonymerx/fieldproof",
+    "demoUrl": "https://anthonymerx.github.io/fieldproof/",
     "thumbnail": "thumbs/fieldproof.webp",
     "status": "published",
     "package": {
@@ -2987,7 +2987,7 @@
     },
     "study": {
       "finding": "Source upgrade: a scanned CORD receipt opens locally; 12 API cases retain OCR provenance and eight archives. Hosted example is precomputed.",
-      "url": "https://github.com/antonsoo/fieldproof/tree/0504f8e85cd783554d7f0a9a9f8c0800b00590ad/studies/server-ocr"
+      "url": "https://github.com/anthonymerx/fieldproof/tree/0504f8e85cd783554d7f0a9a9f8c0800b00590ad/studies/server-ocr"
     },
     "tagline": "Review receipt fields against the words on the page",
     "kinds": ["CLI", "web app"],
@@ -2997,8 +2997,8 @@
     "name": "mcplint",
     "description": "Capture and compare actual MCP tool contracts: enum/type contradictions, dependency drift, token estimates, descriptions and hidden-instruction heuristics.",
     "group": "AI engineering",
-    "repoUrl": "https://github.com/antonsoo/mcplint",
-    "demoUrl": "https://antonsoo.github.io/mcplint/filesystem-dependencies.html",
+    "repoUrl": "https://github.com/anthonymerx/mcplint",
+    "demoUrl": "https://anthonymerx.github.io/mcplint/filesystem-dependencies.html",
     "thumbnail": "thumbs/mcplint.webp",
     "status": "published",
     "package": {
@@ -3008,7 +3008,7 @@
     },
     "study": {
       "finding": "Four native enum/type contradictions across three SVGverseAI tools; empty calls stay valid. Retained 25,799-tool audits preserve previous findings.",
-      "url": "https://github.com/antonsoo/mcplint/tree/49e98dcb9fba7b560a1e1a8010e85b2febcb793e/studies/finite-choices"
+      "url": "https://github.com/anthonymerx/mcplint/tree/49e98dcb9fba7b560a1e1a8010e85b2febcb793e/studies/finite-choices"
     },
     "tagline": "Capture an MCP server's real tool contracts",
     "kinds": ["CLI", "web app"],
@@ -3018,8 +3018,8 @@
     "name": "veil",
     "description": "Mask detected personal data and credentials in native HAR exports and ordinary URLs; keep a local vault and restore exact values across reply chunks.",
     "group": "AI engineering",
-    "repoUrl": "https://github.com/antonsoo/veil",
-    "demoUrl": "https://antonsoo.github.io/veil/",
+    "repoUrl": "https://github.com/anthonymerx/veil",
+    "demoUrl": "https://anthonymerx.github.io/veil/",
     "thumbnail": "thumbs/veil.webp",
     "status": "published",
     "spaceUrl": "https://huggingface.co/spaces/tonymerx/veil",
@@ -3030,7 +3030,7 @@
     },
     "study": {
       "finding": "16,082 held-out phone numbers with a +: masking rose from 53.9% to 99.3%. International numbers without + remain a detection gap.",
-      "url": "https://github.com/antonsoo/veil/tree/4a404a632f94892aef6af0e39d5985fe99d4a984/studies/real-text"
+      "url": "https://github.com/anthonymerx/veil/tree/4a404a632f94892aef6af0e39d5985fe99d4a984/studies/real-text"
     },
     "tagline": "Mask personal data before an LLM call, then restore it",
     "kinds": ["library", "CLI", "web app", "Space"],
@@ -3040,8 +3040,8 @@
     "name": "tracelens",
     "description": "Open local OTLP or Jaeger traces, including Zstandard Collector JSON/protobuf; follow span evidence, compare runs and reconcile recorded token costs.",
     "group": "AI engineering",
-    "repoUrl": "https://github.com/antonsoo/tracelens",
-    "demoUrl": "https://antonsoo.github.io/tracelens/?example=collector-zstd",
+    "repoUrl": "https://github.com/anthonymerx/tracelens",
+    "demoUrl": "https://anthonymerx.github.io/tracelens/?example=collector-zstd",
     "thumbnail": "thumbs/tracelens.webp",
     "status": "published",
     "package": {
@@ -3051,7 +3051,7 @@
     },
     "study": {
       "finding": "Native Collector exports: all 5,001 SDK spans survive compressed imports offline. Damaged streams refuse; this is a controlled local workload.",
-      "url": "https://github.com/antonsoo/tracelens/tree/1e67140e7f08f08b87ede5facc145809d0539c53/studies/zstd-collector"
+      "url": "https://github.com/anthonymerx/tracelens/tree/1e67140e7f08f08b87ede5facc145809d0539c53/studies/zstd-collector"
     },
     "tagline": "Read OTLP and Jaeger traces and their token costs",
     "kinds": ["web app", "CLI"],
@@ -3061,8 +3061,8 @@
     "name": "trainspotter",
     "description": "Source/live workbench: native binary .wandb logs, quoted W&B CSV and MLflow histories, typed gaps, explicit model/dataset scopes, and offline charts with source/axis context.",
     "group": "AI engineering",
-    "repoUrl": "https://github.com/antonsoo/trainspotter",
-    "demoUrl": "https://antonsoo.github.io/trainspotter/",
+    "repoUrl": "https://github.com/anthonymerx/trainspotter",
+    "demoUrl": "https://anthonymerx.github.io/trainspotter/",
     "thumbnail": "thumbs/trainspotter.webp",
     "status": "published",
     "spaceUrl": "https://huggingface.co/spaces/tonymerx/trainspotter",
@@ -3083,8 +3083,8 @@
     "name": "ghostchars",
     "description": "See the characters you can't: catch Trojan Source bidi tricks, invisible and lookalike Unicode, and ASCII smuggling in code and LLM prompts.",
     "group": "Developer tools",
-    "repoUrl": "https://github.com/antonsoo/ghostchars",
-    "demoUrl": "https://antonsoo.github.io/ghostchars/",
+    "repoUrl": "https://github.com/anthonymerx/ghostchars",
+    "demoUrl": "https://anthonymerx.github.io/ghostchars/",
     "thumbnail": "thumbs/ghostchars.webp",
     "status": "published",
     "package": {
@@ -3094,7 +3094,7 @@
     },
     "study": {
       "finding": "Source upgrade: 31 JavaScript controls with escaped identifiers expose 124 missed confusable spans; parsing checks names without resolving scope.",
-      "url": "https://github.com/antonsoo/ghostchars/blob/3c95cad49cb464b4bf5e9795f6b618415985b63f/studies/javascript-names/README.md"
+      "url": "https://github.com/anthonymerx/ghostchars/blob/3c95cad49cb464b4bf5e9795f6b618415985b63f/studies/javascript-names/README.md"
     },
     "tagline": "See the characters you can't",
     "kinds": ["CLI", "library", "web app"],
@@ -3104,8 +3104,8 @@
     "name": "logdelta",
     "description": "Diff logs by meaning, not by bytes: masks variables, mines templates, and shows what's new in the failing run.",
     "group": "Developer tools",
-    "repoUrl": "https://github.com/antonsoo/logdelta",
-    "demoUrl": "https://antonsoo.github.io/logdelta/",
+    "repoUrl": "https://github.com/anthonymerx/logdelta",
+    "demoUrl": "https://anthonymerx.github.io/logdelta/",
     "thumbnail": "thumbs/logdelta.webp",
     "status": "published",
     "package": {
@@ -3115,7 +3115,7 @@
     },
     "study": {
       "finding": "264 failed Kubernetes builds: excerpts show the recorded reason in 212/239 eligible cases, at 40.5 median lines. The rule was tuned on these logs.",
-      "url": "https://github.com/antonsoo/logdelta/tree/1baa53b7dcab2631a420bf7710c44e78aca45d3d/studies/kubernetes-ci"
+      "url": "https://github.com/anthonymerx/logdelta/tree/1baa53b7dcab2631a420bf7710c44e78aca45d3d/studies/kubernetes-ci"
     },
     "tagline": "Diff logs by meaning, not by bytes",
     "kinds": ["CLI", "library", "web app"],
@@ -3125,8 +3125,8 @@
     "name": "flakemap",
     "description": "Read JUnit, native NUnit XML or .NET TRX histories. Inspect distinct fixtures, retry evidence and uncertain outcomes in a ranked CI report.",
     "group": "Developer tools",
-    "repoUrl": "https://github.com/antonsoo/flakemap",
-    "demoUrl": "https://antonsoo.github.io/flakemap/",
+    "repoUrl": "https://github.com/anthonymerx/flakemap",
+    "demoUrl": "https://anthonymerx.github.io/flakemap/",
     "thumbnail": "thumbs/flakemap.webp",
     "status": "published",
     "spaceUrl": "https://huggingface.co/spaces/tonymerx/flakemap",
@@ -3137,7 +3137,7 @@
     },
     "study": {
       "finding": "44,724 native NUnit case records from unchanged NodaTime and Math.NET suites match an independent identity/outcome oracle.",
-      "url": "https://github.com/antonsoo/flakemap/tree/0ba3d6e5e64dd6fd6ef097a4e81587c41d645bb0/studies/nunit3"
+      "url": "https://github.com/anthonymerx/flakemap/tree/0ba3d6e5e64dd6fd6ef097a4e81587c41d645bb0/studies/nunit3"
     },
     "tagline": "Find the failures that green retries hide",
     "kinds": ["CLI", "web app", "Space"],
@@ -3147,8 +3147,8 @@
     "name": "stutterscope",
     "description": "Open native CapFrameX JSON or PresentMon 2.6 CSV, select a recording, and inspect frame-time gaps with CPU, GPU and latency source evidence.",
     "group": "Games",
-    "repoUrl": "https://github.com/antonsoo/stutterscope",
-    "demoUrl": "https://antonsoo.github.io/stutterscope/?example=presentmon-default",
+    "repoUrl": "https://github.com/anthonymerx/stutterscope",
+    "demoUrl": "https://anthonymerx.github.io/stutterscope/?example=presentmon-default",
     "thumbnail": "thumbs/stutterscope-presentmon-default.webp",
     "status": "published",
     "package": {
@@ -3158,7 +3158,7 @@
     },
     "study": {
       "finding": "Native PresentMon 2.6: 174 filtered frames retain CPU/GPU and latency; 83 clock gaps leave 90 observed pacing pairs.",
-      "url": "https://github.com/antonsoo/stutterscope/tree/070ccc1b1e76ebc05478a6057b04099152177655/studies/presentmon-default"
+      "url": "https://github.com/anthonymerx/stutterscope/tree/070ccc1b1e76ebc05478a6057b04099152177655/studies/presentmon-default"
     },
     "tagline": "Find the frame-time gaps in a capture",
     "kinds": ["web app", "CLI"],
@@ -3168,13 +3168,13 @@
     "name": "splitscope",
     "description": "Compare completed attempts and reset segments by count or elapsed attempt time; inspect linked LiveSplit attempts and unavailable clocks in your browser.",
     "group": "Games",
-    "repoUrl": "https://github.com/antonsoo/splitscope",
-    "demoUrl": "https://antonsoo.github.io/splitscope/",
+    "repoUrl": "https://github.com/anthonymerx/splitscope",
+    "demoUrl": "https://anthonymerx.github.io/splitscope/",
     "thumbnail": "thumbs/splitscope.webp",
     "status": "published",
     "study": {
       "finding": "Re-Loaded: 10 Desert resets total 3:56; four Monestary resets total 48:18. Elapsed clocks include pauses; missing and overlapping clocks stay explicit.",
-      "url": "https://github.com/antonsoo/splitscope/tree/e1f31bbd4efcf6b2b4d71b68a7f47d05f360503b/studies/time-budget"
+      "url": "https://github.com/anthonymerx/splitscope/tree/e1f31bbd4efcf6b2b4d71b68a7f47d05f360503b/studies/time-budget"
     },
     "tagline": "See the attempts behind your speedrun splits",
     "kinds": ["web app"]
@@ -3183,13 +3183,13 @@
     "name": "am-i-unlucky",
     "description": "Plan explicit drop batches from the next weekly reset; inspect community-logged Genshin pity rates and collection odds, and share luck cards with ties visible.",
     "group": "Games",
-    "repoUrl": "https://github.com/antonsoo/am-i-unlucky",
-    "demoUrl": "https://antonsoo.github.io/am-i-unlucky/?mode=time&sources=%5B%7B%22name%22%3A%22Weekly+raid%22%2C%22rate%22%3A%2250%25%22%2C%22attempts%22%3A1%2C%22everyDays%22%3A7%2C%22firstDay%22%3A2%7D%5D&k=1&days=2",
+    "repoUrl": "https://github.com/anthonymerx/am-i-unlucky",
+    "demoUrl": "https://anthonymerx.github.io/am-i-unlucky/?mode=time&sources=%5B%7B%22name%22%3A%22Weekly+raid%22%2C%22rate%22%3A%2250%25%22%2C%22attempts%22%3A1%2C%22everyDays%22%3A7%2C%22firstDay%22%3A2%7D%5D&k=1&days=2",
     "thumbnail": "thumbs/am-i-unlucky.webp",
     "status": "published",
     "study": {
       "finding": "Weekly 50% attempt starting on day 2: 9-day mean; day 7: 14 days. Checked against 134 rational models; calendar-time forecasts omitted.",
-      "url": "https://github.com/antonsoo/am-i-unlucky/tree/7d3404163a60edec86ebbd179e1643bdd045785a/studies/next-batch"
+      "url": "https://github.com/anthonymerx/am-i-unlucky/tree/7d3404163a60edec86ebbd179e1643bdd045785a/studies/next-batch"
     },
     "tagline": "Exact drop-rate odds: unlucky, or the system?",
     "kinds": ["web app"]
@@ -3198,8 +3198,8 @@
     "name": "trivia",
     "description": "Two evidence-linked trivia games: MINDMESH asks how well you read people and how sure you should be; The Human Edge tests the judgment behind strategy, learning, probability and money.",
     "group": "Games",
-    "repoUrl": "https://github.com/antonsoo/trivia",
-    "demoUrl": "https://antonsoo.github.io/trivia/",
+    "repoUrl": "https://github.com/anthonymerx/trivia",
+    "demoUrl": "https://anthonymerx.github.io/trivia/",
     "thumbnail": "thumbs/trivia.webp",
     "status": "published",
     "searchTerms": [
@@ -3222,8 +3222,8 @@
       {
         "id": "mindmesh",
         "title": "MINDMESH: how well do you read people?",
-        "url": "https://antonsoo.github.io/trivia/mind_mesh/mindmesh_field_atlas_v3.html",
-        "reviewUrl": "https://github.com/antonsoo/trivia/blob/main/mind_mesh/MINDMESH_V3_AUDIT.md",
+        "url": "https://anthonymerx.github.io/trivia/mind_mesh/mindmesh_field_atlas_v3.html",
+        "reviewUrl": "https://github.com/anthonymerx/trivia/blob/main/mind_mesh/MINDMESH_V3_AUDIT.md",
         "searchTerms": [
           "MINDMESH",
           "field atlas",
@@ -3240,8 +3240,8 @@
       {
         "id": "human-edge",
         "title": "The Human Edge: knowledge that changes decisions",
-        "url": "https://antonsoo.github.io/trivia/the_human_edge/",
-        "reviewUrl": "https://github.com/antonsoo/trivia/blob/main/the_human_edge/docs/editorial-audit.md",
+        "url": "https://anthonymerx.github.io/trivia/the_human_edge/",
+        "reviewUrl": "https://github.com/anthonymerx/trivia/blob/main/the_human_edge/docs/editorial-audit.md",
         "searchTerms": [
           "Human Edge",
           "strategy",
