@@ -1,15 +1,15 @@
 {
   "note": "Written by .tools/kit_sync.py from showcases/workshop-kit. Do not edit; npm run kit:check verifies it.",
   "version": "0.1.0",
-  "commit": "7160fed",
+  "commit": "2433637",
   "workshop": "officina",
   "files": {
-    "LICENSE": "f4cec46403514e2601f3b917ad36bfc8cd9a6d97359ac2f9bb554d2062a251eb",
+    "LICENSE": "fc075662a44e1405b8787a5ee4ad8d868f9ce25d45bc4d6a7ef33117c70c8c19",
     "boot.ts": "7f5a4b43d8cbe87de953e70b5a37f42fff41fb2597b78581ac926173a5317350",
     "dom.ts": "9d2459febd22f2bc0e0fef9321d3a757d009fb8d48cc8c68f81d0668816e3406",
     "drag.ts": "d41db426f4ea30a20242f519b8200db4e5892af3c3454e38c701ccda9ec02f22",
     "index.ts": "2a2fd4de8b36503524d2bd5ebb747f69c4a3a80c5ea2a3ed8f1b48bd9d9b999d",
-    "kit-browser-check.mjs": "e147fbc147ee9bc29736bfd63c7c6a4e95e84cfc29ae4378400aae23d31ede6e",
+    "kit-browser-check.mjs": "41eab93c29a23d3cf17fb3592e97624169cc53ce511a561bc89db7d2ae6646d9",
     "kit-check.mjs": "2aaa7846be3cf4bddbe52f4417939c0470bd89edd6bf43859cc8cf0461f38b57",
     "kit.css": "61c71ab600dc7eb6d55966897c6442ada0179d879a54f0a8e958270c476b0e81",
     "motion.ts": "c6b74dcc127ec958befe8b2c3c577a4b4086981409385436cbda89aacf265aa2",

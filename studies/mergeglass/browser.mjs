@@ -4,7 +4,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { chromium, firefox } from "playwright";
 
-const baseURL = process.argv[2] ?? "https://antonsoo.github.io/officina/";
+const baseURL = process.argv[2] ?? "https://anthonymerx.github.io/officina/";
 const output = process.argv[3];
 if (!output) throw new Error("Usage: node studies/mergeglass/browser.mjs URL OUTPUT_DIRECTORY");
 await mkdir(output, { recursive: true });

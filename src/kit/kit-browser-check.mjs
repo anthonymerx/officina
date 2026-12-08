@@ -17,8 +17,10 @@ const pkg = JSON.parse(readFileSync("package.json", "utf8"));
 const base = pkg.homepage ? new URL(pkg.homepage).pathname : "/";
 const pages = process.argv.slice(2).length ? process.argv.slice(2) : ["index.html"];
 const SHOTS = process.env.SHOTS;
-if (!existsSync("dist/index.html")) {
-  console.error("kit browser check: build first (dist/index.html is missing)");
+// The build's output directory, for a workshop whose vite outDir is not dist/.
+const DIST = process.env.KIT_DIST ?? "dist";
+if (!existsSync(`${DIST}/index.html`)) {
+  console.error(`kit browser check: build first (${DIST}/index.html is missing)`);
   process.exit(1);
 }
 

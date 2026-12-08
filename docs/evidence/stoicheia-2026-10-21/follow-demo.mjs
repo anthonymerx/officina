@@ -3,7 +3,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { chromium, firefox } from "@playwright/test";
 
 const [
-  base = "https://antonsoo.github.io/officina/",
+  base = "https://anthonymerx.github.io/officina/",
   output = "docs/evidence/stoicheia-2026-10-21/demo.json",
 ] = process.argv.slice(2);
 const catalogue = JSON.parse(

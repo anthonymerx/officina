@@ -12,7 +12,7 @@ assert(base && outputArg, "CATALOGUE_URL OUTPUT_DIR");
 const output = resolve(outputArg); await mkdir(output, { recursive: true });
 const hash = bytes => createHash("sha256").update(bytes).digest("hex");
 const tracePin = "411b2e5c625de23aa9b3fed06c068d32b998faf6";
-const traceRoot = `https://raw.githubusercontent.com/antonsoo/tracelens/${tracePin}/studies/usage-conflicts/`;
+const traceRoot = `https://raw.githubusercontent.com/anthonymerx/tracelens/${tracePin}/studies/usage-conflicts/`;
 async function source(url) {
   const response = await fetch(url); assert(response.ok, url);
   const bytes = Buffer.from(await response.arrayBuffer()); return { url, bytes, sha256: hash(bytes) };
@@ -74,7 +74,7 @@ for (const [engine, launcher] of Object.entries({ chromium, firefox })) {
           await selected.waitFor(); await expect(selected.locator(".card-desc")).toContainText(text);
           await selected.locator("img").evaluate(async image => { await image.decode(); }); await settled(); await checkPage();
           const link = selected.getByRole("link", { name: "Live demo", exact: true });
-          assert.equal(await link.getAttribute("href"), `https://antonsoo.github.io/${name}/${name === "tracelens" ? "?example=compare" : ""}`);
+          assert.equal(await link.getAttribute("href"), `https://anthonymerx.github.io/${name}/${name === "tracelens" ? "?example=compare" : ""}`);
           await selected.screenshot({ path: resolve(output, `${engine}-${width}-${name}-card.png`) });
           cards.push({ name, query, description: await selected.locator(".card-desc").innerText(), study: await selected.locator(".card-study").innerText(), followedUrl: await link.getAttribute("href") });
           await link.click(); await settled();

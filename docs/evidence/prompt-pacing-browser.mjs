@@ -9,7 +9,7 @@ import AxeBuilder from "@axe-core/playwright";
 
 const [base, output] = process.argv.slice(2);
 await mkdir(output, { recursive: true });
-const expectedUrl = "https://raw.githubusercontent.com/antonsoo/stutterscope/a66f2cbe27fd410fc41d0900c4d62cd89e46c298/studies/present-clock/results/after.json";
+const expectedUrl = "https://raw.githubusercontent.com/anthonymerx/stutterscope/a66f2cbe27fd410fc41d0900c4d62cd89e46c298/studies/present-clock/results/after.json";
 const response = await fetch(expectedUrl); assert(response.ok);
 const expectedBytes = Buffer.from(await response.arrayBuffer());
 const expected = JSON.parse(expectedBytes).cases.find(c => c.name === "test_case_5_v1-exclude-dropped").report;
@@ -30,7 +30,7 @@ for (const [engine, type] of [["chromium", chromium], ["firefox", firefox]]) {
     await page.locator("#tool-search").fill("filtered");
     const card = page.locator('[data-project="stutterscope"]');
     await card.waitFor(); await page.evaluate(() => document.fonts.ready);
-    assert.equal(await card.getByRole("link", { name: "Live demo", exact: true }).getAttribute("href"), "https://antonsoo.github.io/stutterscope/?example=filtered-presents");
+    assert.equal(await card.getByRole("link", { name: "Live demo", exact: true }).getAttribute("href"), "https://anthonymerx.github.io/stutterscope/?example=filtered-presents");
     await card.screenshot({ path: resolve(output, `${engine}-${width}-catalogue.png`) });
     assert.deepEqual((await new AxeBuilder({ page }).analyze()).violations.map(v => v.id), []);
     csp.push(...await page.evaluate(() => window.__cspErrors ?? []));

@@ -3,7 +3,7 @@ https://github.com/anthonymerx/akzent/blob/cc1ba2d99ddabb0325a4dad91dde277e32cd5
 
 Officina's MIT license does not replace the source license for this image.
 
-Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/akzent)
+Required Notice: Copyright (c) 2026-2027 Anthony Mercer (https://github.com/anthonymerx/akzent)
 
 # PolyForm Noncommercial License 1.0.0
 

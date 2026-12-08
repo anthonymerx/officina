@@ -4,7 +4,7 @@ import { chromium, firefox } from "@playwright/test";
 import { resolve } from "node:path";
 const root = new URL("../../", import.meta.url);
 // Optional arguments let later catalogue studies reuse the actual keyboard flow.
-const [base = "https://antonsoo.github.io/officina/", output, headingsFile] = process.argv.slice(2);
+const [base = "https://anthonymerx.github.io/officina/", output, headingsFile] = process.argv.slice(2);
 const headings = headingsFile
   ? JSON.parse(await readFile(resolve(headingsFile), "utf8"))
   : {

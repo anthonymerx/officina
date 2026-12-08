@@ -5,7 +5,7 @@ import { writeFile } from 'node:fs/promises';
 import { chromium } from '@playwright/test';
 const [imageOutput, receiptOutput] = process.argv.slice(2);
 assert.ok(imageOutput && receiptOutput, 'IMAGE_OUTPUT RECEIPT_OUTPUT');
-const url = 'https://raw.githubusercontent.com/antonsoo/tonemirror/fe8c07dd7d5e9c7e38c5c2d40c44f6054cded5db/docs/assets/paired-listening/paired-listening.png';
+const url = 'https://raw.githubusercontent.com/anthonymerx/tonemirror/fe8c07dd7d5e9c7e38c5c2d40c44f6054cded5db/docs/assets/paired-listening/paired-listening.png';
 const response = await fetch(url); assert.equal(response.status, 200);
 const bytes = Buffer.from(await response.arrayBuffer());
 const sha = data => createHash('sha256').update(data).digest('hex');
