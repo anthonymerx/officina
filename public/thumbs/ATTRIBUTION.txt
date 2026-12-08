@@ -110,10 +110,10 @@ is public domain. These screenshots contain no museum photography. Exact URLs,
 framing selectors and SHA-256 identities are retained in the examination review.
 
 Operated lessons, 2026-10-24
-- grama.png: actual Grama count-row bench, public demo; MIT code and diagrams, Anthony Mercer, 2026.
-- pyknon-rhythm.png: actual Pyknon rhythm bench, public demo; MIT code and diagrams, Anthony Mercer, 2026.
-- gonia-hoist.png: actual Gonia hoist bench, public demo; MIT code and diagrams, Anthony Mercer, 2026.
-- stoicheia-desk.png: actual Stoicheia construction desk after six learner commands, with two possible crossings awaiting a choice; MIT code and diagrams, Anthony Mercer, 2026.
+- grama.png: actual Grama count-row bench, public demo; MIT code and diagrams, Anthony Mercer, 2026-2027.
+- pyknon-rhythm.png: actual Pyknon rhythm bench, public demo; MIT code and diagrams, Anthony Mercer, 2026-2027.
+- gonia-hoist.png: actual Gonia hoist bench, public demo; MIT code and diagrams, Anthony Mercer, 2026-2027.
+- stoicheia-desk.png: actual Stoicheia construction desk after six learner commands, with two possible crossings awaiting a choice; MIT code and diagrams, Anthony Mercer, 2026-2027.
 Exact URLs, captured state URLs, framing, dimensions and SHA-256 identities: docs/evidence/operated-lessons-2026-10-24/thumbnails.json.
 
 Water screw and Book X measurement (2026-10-25)
@@ -121,7 +121,7 @@ Files: gonia-screw.png, stoicheia-measure.png.
 Actual Chromium screenshots at 1200 by 750 pixels from the public workshops.
 Gonia shows its transparent eight-start screw at the source 3-4-5 slope;
 Stoicheia shows the initial 577/408 length and side before a copy is fitted.
-Original interface and diagrams: Anthony Mercer, 2026, MIT.
+Original interface and diagrams: Anthony Mercer, 2026-2027, MIT.
 The captures contain no reconstructed historical photograph or generated art.
 Capture URLs, framing and SHA-256 identities are retained in
 docs/evidence/measure-and-water-2026-10-25/thumbnails.json.
@@ -132,7 +132,7 @@ Original modern geometry and interface, MIT, Anthony Mercer. No historical lands
 Weighted-string and square-frustum thumbnails, added 2026-10-25:
 - pyknon-tension.png: actual published Nicomachus ideal-string comparison.
 - seked-frustum.png: actual published nine-piece square-frustum dissection.
-Both are original MIT code/diagrams, Anthony Mercer, 2026. No source-page
+Both are original MIT code/diagrams, Anthony Mercer, 2026-2027. No source-page
 photographs appear in these frames. Exact capture URLs, viewport and hashes
 are retained in studies/weight-and-volume-discovery/results/thumbnails.json.
 
@@ -153,6 +153,6 @@ SIL OFL 1.1. No historical source scan appears in the thumbnail.
 
 Rajju cord-error thumbnail (rajju-errors.png, 2026-11-02)
 Native Chromium capture of the published modern four-procedure comparison,
-1440 x 1000. Original interface and diagrams by Anthony Mercer, 2026.
+1440 x 1000. Original interface and diagrams by Anthony Mercer, 2026-2027.
 PolyForm Noncommercial License 1.0.0; the required notice and full terms are
 in rajju-errors-LICENSE.txt. No historical source image appears in this frame.
