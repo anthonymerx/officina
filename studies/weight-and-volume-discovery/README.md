@@ -65,7 +65,7 @@ was overlaid with the reviewed build and pushed normally as
 canonical public files** returned their exact expected hashes and HTTP 200.
 [Hosted file identities](results/hosted-files.json). No CI result is asserted.
 
-The actual [public catalogue](https://antonsoo.github.io/officina/) then passed
+The actual [public catalogue](https://anthonymerx.github.io/officina/) then passed
 all **24 new search cases** and **eight complete keyboard journeys** in Chromium
 and Firefox at 1280 and 375 px. The destinations operated the hosted lessons,
 saved their actual native packets, retained earlier lessons and reached their
@@ -74,7 +74,7 @@ pinned GitHub evidence headings without manual scroll correction.
 
 ## Course navigation after I.22–23
 
-The [expanded Stoicheia course](https://antonsoo.github.io/stoicheia/#p=23&s=5)
+The [expanded Stoicheia course](https://anthonymerx.github.io/stoicheia/#p=23&s=5)
 now collapses companion workshops on phones. The catalogue journey opens that
 native disclosure before following the construction-desk link. It waits for
 the reader to render before deciding whether the disclosure exists: Firefox

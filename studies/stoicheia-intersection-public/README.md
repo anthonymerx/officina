@@ -1,6 +1,6 @@
 # Public discovery: both read 1.00
 
-[Open the source-word search](https://antonsoo.github.io/officina/?q=inter+se+secant#tools).
+[Open the source-word search](https://anthonymerx.github.io/officina/?q=inter+se+secant#tools).
 
 Catalogue source `e2af600` and Pages `09186dd` add the I.1 investigation to the
 existing Stoicheia workshop index. The recorded review is pinned to source

@@ -5,7 +5,7 @@ absent from the catalogue's workshop results. The catalogue now exposes the
 specific experiment, a real screenshot and a source-pinned review, alongside
 the existing Dorian and unequal-lowering routes.
 
-Search [trite hyperbolaion](https://antonsoo.github.io/officina/?q=trite+hyperbolaion#tools).
+Search [trite hyperbolaion](https://anthonymerx.github.io/officina/?q=trite+hyperbolaion#tools).
 The Greek τρίτη ὑπερβολαίων, its transliteration with or without macrons,
 “reference pitch” and “23.460 cents” reach the same workshop. Keep mesē at
 330 Hz: the selected named string measures 521.4815 Hz in the ratio model and

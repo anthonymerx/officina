@@ -1,6 +1,6 @@
 # Find the condition behind five solids
 
-The [source-word search](https://antonsoo.github.io/officina/?q=aequiangulis)
+The [source-word search](https://anthonymerx.github.io/officina/?q=aequiangulis)
 leads directly to **Six faces. Still not one of five.** The route starts with
 three triangles at a vertex, so a learner can add the sixth, see the flat
 obstruction, then inspect the three-face tips and four-face belt vertices of

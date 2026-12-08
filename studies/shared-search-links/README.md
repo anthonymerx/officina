@@ -14,8 +14,8 @@ reload stays clear. Repeated parameters, unknown audiences and queries over 512
 characters identify a complete reset rather than a partly applied filter.
 
 The link uses the existing catalogue fragment, for example
-[Frontinus’s pressure qualification](https://antonsoo.github.io/officina/?q=minore+pressura&audience=Ancient+world#catalogue)
-or [a Greek worker’s name](https://antonsoo.github.io/officina/?q=σιμιο#catalogue).
+[Frontinus’s pressure qualification](https://anthonymerx.github.io/officina/?q=minore+pressura&audience=Ancient+world#catalogue)
+or [a Greek worker’s name](https://anthonymerx.github.io/officina/?q=σιμιο#catalogue).
 The query is only put in a shareable URL when the user asks; incoming links
 already contain their deliberately shared query.
 

@@ -40,5 +40,5 @@ and after the browser journeys: [before](hosted-before.json),
 The [public journeys](public-journeys.json) repeat the complete search,
 keyboard operation, verified source plate and native immutable-review
 heading in both engines and widths. No remote source-CI success is inferred.
-The actual [public search](https://antonsoo.github.io/officina/?q=minuatur#catalogue)
+The actual [public search](https://anthonymerx.github.io/officina/?q=minuatur#catalogue)
 opens the matching room.

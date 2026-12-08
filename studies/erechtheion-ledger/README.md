@@ -19,5 +19,5 @@ inspect Sosandros’s source page, and follow the immutable GitHub review link t
 its visible heading. A successful catalogue response alone would not establish
 that sequence.
 
-Try [the public catalogue](https://antonsoo.github.io/officina/?q=σιμιο), then
-[the ledger](https://antonsoo.github.io/gonia/ledger.html).
+Try [the public catalogue](https://anthonymerx.github.io/officina/?q=σιμιο), then
+[the ledger](https://anthonymerx.github.io/gonia/ledger.html).

@@ -56,7 +56,7 @@ The branch control file was preserved separately.
 The [public journeys](public-journeys.json) repeat the complete Greek query,
 keyboard writing, pitch-reference comparison, local stop, verified whole-page
 blob and native immutable-review heading in both engines and widths. The actual
-[public search](https://antonsoo.github.io/officina/?q=κρουσεως#catalogue)
+[public search](https://anthonymerx.github.io/officina/?q=κρουσεως#catalogue)
 opens this matching workshop. Public search captures were visually reviewed.
 The [final lesson entries](final-lesson-entries.json) re-check Gonia and Pyknon
 entries, workers and the notation manifest against their reviewed builds after

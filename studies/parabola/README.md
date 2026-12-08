@@ -1,7 +1,7 @@
 # Find Archimedes' finite remainder
 
 The Zygon entry now has a dedicated **A third more** workshop at
-[`parabola.html#pa-bench`](https://antonsoo.github.io/zygon/parabola.html#pa-bench).
+[`parabola.html#pa-bench`](https://anthonymerx.github.io/zygon/parabola.html#pa-bench).
 It connects the mechanical discovery to the finite triangle identity and its
 proof qualification. The sphere and floating-body routes retain their own pins.
 
